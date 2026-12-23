@@ -1635,7 +1635,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎭</span></div>
 <div class="event-body">
 <h3><a href="https://tickets.barbican.org.uk/choose-seats/3763448">Hamlet Champagne Treat</a></h3>
-<div class="meta">7:45 PM · Barbican Centre, City of London · ↻ Also on other days <span class="occtag occ-out">Para salir</span></div>
+<div class="meta">7:45 PM · Barbican Centre, City of London · ↻ Most days <span class="occtag occ-out">Para salir</span></div>
 <p>Access to the Members&#x27; lounge, savoury nibbles, two drinks and ice cream.</p>
 <a class="tickets" href="https://tickets.barbican.org.uk/choose-seats/3763448">Boletos e info →</a>
 
@@ -1725,7 +1725,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459">Creative Upcycling Workshop</a></h3>
-<div class="meta">10:00 AM – 12:00 PM · Redlees Studios, Syon Green</div>
+<div class="meta">10:00 AM – 12:00 PM · Redlees Studios, Syon Green · ↻ Also on other days</div>
 <p>Upcycle workshop with Tina Aileen</p>
 <a class="tickets" href="https://www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459">Boletos e info →</a>
 
@@ -1733,7 +1733,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Creative%20Upcycling%20Workshop&dates=20261225T100000Z/20261225T120000Z&details=Upcycle%20workshop%20with%20Tina%20Aileen%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459&location=Redlees%20Studios%2C%20Syon%20Green" target="_blank" rel="noopener">Google Calendar</a>
 <button class="cal-link ics-btn" data-idx="7">Apple / Outlook</button>
 <button class="cal-link share-ev" data-idx="7">Compartir</button>
-<button class="cal-link going-btn" data-idx="7" aria-pressed="false">Voy</button><span class="going-count" data-idx="7" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="7">Reportar un problema</button>
+<button class="cal-link going-btn" data-idx="7" aria-pressed="false">Voy</button><span class="going-count" data-idx="7" hidden></span><button class="cal-link regular-btn" data-series="13c2983a47" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="7">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-56db4afb">Salsa &amp; Bachata in Soho</a> <a href="#e-486776f8">Paint &amp; Sip: Swan Season by the Lake</a> <a href="#e-f0e8f84c">Capoeira Class for Kids (Ages 5–12)</a></div></article>
@@ -1930,15 +1930,15 @@ const NAMES = ["Twist Museum - London's Home of Illusions PEAK", "The Barbican B
 const EIDS = ["aec015d2", "3a26f398", "4516b101", "2e8bf262", "cdacef94", "081fc3a4", "7ed332cf", "e46a579c", "56db4afb", "d255aafb", "486776f8", "f0e8f84c", "5a78d89d", "44314d5a", "3fe6cb01", "452e4e9b", "fb8c1149", "2fd25fdd"];  // permanent ids (index -> id)
 const VENUES = ["Twist Museum", "Barbican Centre", "Barbican Centre", "Palm Greens - Shoreditch", "Restaurant of the Week", "La Biblioth\u00e8que", "DNDLounge", "Redlees Studios", "30 Dean Street Bar & Club", "Elm Wood Primary School", "KOPPEL Heights (Art Hub & Studios)", "Croydon Youth Theatre Organisation", "Harrow Leisure Centre", "W London", "Illusions the Drag Queen Show London England", "The Trinity, Borough", "W London", "E17 Breakfast House"];
 const SERIES = ["c8103ff47b", "5e14acd0f7", "0566419b7a", "042981e66a", "6700c5fd6b", "3f7feee281", "6acb1ecba9", "13c2983a47", "876a52aebe", "df6f131c98", "2c2dc9addd", "afb799a047", "bae64d8322", "c54fe7ca1b", "141194e255", "f74050f8b4", "d3b0592a00", "27bab3df00"];  // same show + place on any day
-const FAM = ["twist museum: museum admission", "", "", "palm greens: food and drinks night", "restaurant of the week: supper club", "la biblioth\u00e8que: whisky tasting", "dnd lounge: shisha and pizza night", "", "30 dean street bar & club: salsa and bachata night", "elm wood primary school: family yoga", "koppel heights: paint and sip", "croydon youth theatre organisation: capoeira class", "", "w film club: film screening", "", "", "w london: film club", ""];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
+const FAM = ["twist museum: museum admission", "", "", "palm greens: food and drinks night", "restaurant of the week: supper club", "la biblioth\u00e8que: whisky tasting", "dnd lounge: shisha and pizza night", "", "30 dean street bar & club: salsa and bachata night", "elm wood primary school: family yoga", "koppel heights: paint and sip", "croydon youth theatre organisation: capoeira class", "", "w film club: film screening", "", "", "w london: film club", "e17 breakfast house: watch party"];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
 // weekend page: each event's own day (ticks are saved on that day, so the day pages show them too)
 const EDATE = null;
 const EDAYS = EDATE ? [...new Set(EDATE)] : null;
-const RECUR = ["Most days", "Most days", "Also on other days", "Every Friday", "Also on other days", "Also on other days", "", "", "Every Friday", "", "Also on other days", "", "", "", "Also on other days", "Every Friday", "", ""];
+const RECUR = ["Most days", "Most days", "Most days", "Every Friday", "Also on other days", "Also on other days", "", "Also on other days", "Every Friday", "", "Also on other days", "", "", "", "Also on other days", "Every Friday", "", ""];
 const KIDS = [false, false, false, false, false, false, false, false, false, true, false, true, false, false, false, false, false, false];
 const PRICES = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
 // how good each event is for anyone (1-10, null = not scored) + why, and its flags (ingest/quality.py)
-const QUAL = [3, 3, 4, 4, 2, 5, 3, 4, 3, 2, 3, 2, 6, 6, 5, 4, 4, null];
+const QUAL = [3, 3, 4, 4, 2, 5, 3, 4, 3, 2, 3, 2, 6, 6, 5, 4, 4, 3];
 const WHY = ["", "", "Hamlet show paired with Members' lounge champagne and ice cream.", "Plant-led small plates with vinyl and cocktails on Fridays.", "", "Nikka and Suntory Japanese whisky tasting with guided insights and food.", "", "One-off upcycling workshop led by Tina Aileen.", "", "", "", "", "Singers Memozan and \u015eah\u00ea Bedo plus comedian Kemal Ulusoy, one night.", "Richard Curtis's Christmas ensemble romance screened at W London.", "Celebrity impersonation drag show with a strong London reputation.", "Free weekly night showcasing emerging London stand-ups.", "Elf screened as a festive afternoon at W London.", ""];
 const FLAGS = ["flex_entry", "", "", "", "networking", "", "", "", "class_slot", "kids,class_slot", "class_slot", "kids,class_slot", "", "", "", "", "", ""];
 // false = the ticket link is dead or reported (ingest/linkcheck.py); reports on this page can add more
@@ -1947,7 +1947,7 @@ const LINKOK = [true, true, true, true, true, true, true, true, true, true, true
 // a big box-office listing, topics; and each event's picture (ingest/images.py) with its credit
 const PRICEN = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
 const BIGTIX = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-const TOPICS = [["illusions", "attraction", "tourist"], ["books", "barbican"], ["hamlet", "theatre", "hospitality"], ["small plates", "vinyl", "cocktails"], ["dinner", "new friends", "social"], ["japanese whisky", "tasting", "food pairing"], ["shisha", "pizza", "lounge"], ["upcycling", "crafts", "reuse"], ["salsa", "bachata", "social dance"], ["yoga", "families", "children"], ["paint and sip", "swans", "painting"], ["capoeira", "kids", "martial arts"], ["kurdish music", "comedy", "community night"], ["christmas film", "romcom", "hotel screening"], ["drag", "celebrity impersonation", "cabaret"], ["comedy", "up-and-coming comics", "london bridge"], ["christmas", "family film", "hotel screening"], []];
+const TOPICS = [["illusions", "attraction", "tourist"], ["books", "barbican"], ["hamlet", "theatre", "hospitality"], ["small plates", "vinyl", "cocktails"], ["dinner", "new friends", "social"], ["japanese whisky", "tasting", "food pairing"], ["shisha", "pizza", "lounge"], ["upcycling", "crafts", "reuse"], ["salsa", "bachata", "social dance"], ["yoga", "families", "children"], ["paint and sip", "swans", "painting"], ["capoeira", "kids", "martial arts"], ["kurdish music", "comedy", "community night"], ["christmas film", "romcom", "hotel screening"], ["drag", "celebrity impersonation", "cabaret"], ["comedy", "up-and-coming comics", "london bridge"], ["christmas", "family film", "hotel screening"], ["watch party", "drama", "community"]];
 const IMGS = ["https://images.universe.com/9405b976-166f-47fe-a185-af0921c98cdc/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
 const ICREDIT = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
 const CAT_ICON = {"Music": "♪", "Comedy": "☺", "Talks": "❝", "Theater": "🎭", "Film": "🎬", "Arts & Play": "✦", "Food & Drink": "🍷", "Classes & Workshops": "✎", "Tours": "➜", "Meetups & Mixers": "☕", "Tech": "⌘", "Fitness & Outdoors": "☀", "Trivia & Games": "?", "Sports": "⚑"};
