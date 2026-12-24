@@ -2709,7 +2709,7 @@ return {profile: profile, hasSettings: hasSettings, exclude: exclude, score: sco
 /* Tonight taste: onboarding quiz, profile, personalized ranking */
 (function(){
 "use strict";
-var CATS_ALL = ["Tours", "Theater", "Comedy", "Food & Drink", "Sports", "Music", "Film", "Arts & Play", "Trivia & Games", "Fitness & Outdoors", "Classes & Workshops", "Meetups & Mixers", "Talks", "Tech"];
+var CATS_ALL = ["Food & Drink", "Theater", "Comedy", "Music", "Arts & Play", "Trivia & Games", "Fitness & Outdoors", "Film", "Tours", "Classes & Workshops", "Meetups & Mixers", "Tech", "Talks", "Sports"];
 var CITY = "london";
 var CITIES_ALL = ["nyc", "london", "la"];
 var TKEY = "tonight-taste";
@@ -3238,7 +3238,7 @@ document.addEventListener("DOMContentLoaded", function(){
 </div>
 </details>
 </div>
-</header><section id="dayLead" aria-label="Lo mejor para hacer en Londres el viernes."><h2 class="dl-h">Lo mejor para hacer en Londres el viernes.</h2><p class="dl-p">Elegido entre 19 eventos del viernes.</p></section><nav class="daystrip" aria-label="Pick a day"><a class="ds" href="2026-12-24.html"><b>Hoy</b><span>Jue 24</span></a><a class="ds cur" href="2026-12-25.html" aria-current="page"><b>Mañana</b><span>Vie 25</span></a><a class="ds" href="2026-12-26.html"><b>Sáb</b><span>26</span></a><a class="ds" href="2026-12-27.html"><b>Dom</b><span>27</span></a><a class="ds ds-x" href="2026-12-28.html"><b>Lun</b><span>28</span></a><a class="ds ds-x" href="2026-12-29.html"><b>Mar</b><span>29</span></a><a class="ds ds-x" href="2026-12-30.html"><b>Mié</b><span>30</span></a><a class="ds wk" href="weekend-2026-12-25.html">Este fin de semana →</a><button type="button" class="ds ds-more" aria-expanded="false" onclick="var s=this.parentNode;s.classList.toggle('open');this.setAttribute('aria-expanded',s.classList.contains('open'))">Más ▾</button></nav><p class="ds-note">Se agregan más planes a medida que se acerca el día (algunas comedias y charlas se publican uno o dos días antes).</p><section id="luPoster" aria-labelledby="luDate"><span class="lu-blob lu-b1" aria-hidden="true"></span><span class="lu-blob lu-b2" aria-hidden="true"></span><span class="lu-blob lu-b3" aria-hidden="true"></span><span class="lu-blob lu-b4" aria-hidden="true"></span><div class="lu-eye"><span>El cartel del viernes</span> · Londres</div><h2 class="lu-date" id="luDate">vie 25 dic</h2><p class="lu-from">Elegido entre 19 eventos del viernes.</p><h3 class="sr-only">Lo principal</h3><div class="lu-hls"></div><h3 class="sr-only">También en cartel</h3><div class="lu-lines"></div><p class="lu-none" hidden>Noche tranquila por ahora. Todo lo que hay está abajo.</p><a class="lu-cta" href="#allEvents">Ver el cartel completo →</a></section><div id="conciergeNote" aria-live="polite"></div>
+</header><section id="dayLead" aria-label="Lo mejor para hacer en Londres el viernes."><h2 class="dl-h">Lo mejor para hacer en Londres el viernes.</h2><p class="dl-p">Elegido entre 24 eventos del viernes.</p></section><nav class="daystrip" aria-label="Pick a day"><a class="ds" href="2026-12-24.html"><b>Hoy</b><span>Jue 24</span></a><a class="ds cur" href="2026-12-25.html" aria-current="page"><b>Mañana</b><span>Vie 25</span></a><a class="ds" href="2026-12-26.html"><b>Sáb</b><span>26</span></a><a class="ds" href="2026-12-27.html"><b>Dom</b><span>27</span></a><a class="ds ds-x" href="2026-12-28.html"><b>Lun</b><span>28</span></a><a class="ds ds-x" href="2026-12-29.html"><b>Mar</b><span>29</span></a><a class="ds ds-x" href="2026-12-30.html"><b>Mié</b><span>30</span></a><a class="ds wk" href="weekend-2026-12-25.html">Este fin de semana →</a><button type="button" class="ds ds-more" aria-expanded="false" onclick="var s=this.parentNode;s.classList.toggle('open');this.setAttribute('aria-expanded',s.classList.contains('open'))">Más ▾</button></nav><p class="ds-note">Se agregan más planes a medida que se acerca el día (algunas comedias y charlas se publican uno o dos días antes).</p><section id="luPoster" aria-labelledby="luDate"><span class="lu-blob lu-b1" aria-hidden="true"></span><span class="lu-blob lu-b2" aria-hidden="true"></span><span class="lu-blob lu-b3" aria-hidden="true"></span><span class="lu-blob lu-b4" aria-hidden="true"></span><div class="lu-eye"><span>El cartel del viernes</span> · Londres</div><h2 class="lu-date" id="luDate">vie 25 dic</h2><p class="lu-from">Elegido entre 24 eventos del viernes.</p><h3 class="sr-only">Lo principal</h3><div class="lu-hls"></div><h3 class="sr-only">También en cartel</h3><div class="lu-lines"></div><p class="lu-none" hidden>Noche tranquila por ahora. Todo lo que hay está abajo.</p><a class="lu-cta" href="#allEvents">Ver el cartel completo →</a></section><div id="conciergeNote" aria-live="polite"></div>
 
 <div id="fsLayout"><aside id="fside" aria-label="Filtros"></aside><div id="fsCol"><div class="filters" id="filterBar">
 <div class="frow fchips">
@@ -3247,9 +3247,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <div class="seg" id="ftod">
 <button data-t="evening">Noche 5pm+</button><button data-t="day">De día</button><button data-t="all" class="on">Todo</button>
 </div>
-<select id="fhood" autocomplete="off" aria-label="Barrio"><option value="">Todos los barrios</option><option value="Strand, St James &amp; Mayfair">Strand, St James &amp; Mayfair (4)</option><option value="City of London">City of London (2)</option><option value="Fitzrovia West &amp; Soho">Fitzrovia West &amp; Soho (2)</option><option value="Angel">Angel (1)</option><option value="Borough &amp; Southwark Street">Borough &amp; Southwark Street (1)</option><option value="Brick Lane North">Brick Lane North (1)</option><option value="Elephant &amp; Castle">Elephant &amp; Castle (1)</option><option value="Haggerston West &amp; Kingsland Basin">Haggerston West &amp; Kingsland Basin (1)</option><option value="Shoreditch">Shoreditch (1)</option><option value="Syon Green">Syon Green (1)</option><option value="Walthamstow Market &amp; South Grove">Walthamstow Market &amp; South Grove (1)</option><option value="Wealdstone South">Wealdstone South (1)</option><option value="West Green &amp; St Ann&#x27;s">West Green &amp; St Ann&#x27;s (1)</option><option value="West Norwood South">West Norwood South (1)</option></select>
-<select id="fsrc" autocomplete="off" aria-label="Fuente"><option value="">Todas las fuentes</option><option value="eventbrite">Eventbrite (16)</option><option value="universe">Universe (1)</option><option value="venue">Sitios de los locales (2)</option></select>
-<select id="fcat" autocomplete="off" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option value="Arts &amp; Play">Arte y juego</option><option value="Theater">Teatro</option><option value="Food &amp; Drink">Comida y bebida</option><option value="Classes &amp; Workshops">Clases y talleres</option><option value="Fitness &amp; Outdoors">Ejercicio y aire libre</option><option value="Tours">Recorridos</option><option value="Music">Música</option><option value="Comedy">Comedia</option><option value="Film">Cine</option></select>
+<select id="fhood" autocomplete="off" aria-label="Barrio"><option value="">Todos los barrios</option><option value="City of London">City of London (3)</option><option value="Fitzrovia West &amp; Soho">Fitzrovia West &amp; Soho (3)</option><option value="Strand, St James &amp; Mayfair">Strand, St James &amp; Mayfair (3)</option><option value="Greenwich &amp; Deptford Creekside">Greenwich &amp; Deptford Creekside (2)</option><option value="Angel">Angel (1)</option><option value="Borough &amp; Southwark Street">Borough &amp; Southwark Street (1)</option><option value="Brick Lane North">Brick Lane North (1)</option><option value="Camberwell North">Camberwell North (1)</option><option value="Elephant &amp; Castle">Elephant &amp; Castle (1)</option><option value="Greenwich Town &amp; Park">Greenwich Town &amp; Park (1)</option><option value="Haggerston West &amp; Kingsland Basin">Haggerston West &amp; Kingsland Basin (1)</option><option value="Marylebone &amp; Park Lane">Marylebone &amp; Park Lane (1)</option><option value="Shoreditch">Shoreditch (1)</option><option value="Wealdstone South">Wealdstone South (1)</option><option value="West Green &amp; St Ann&#x27;s">West Green &amp; St Ann&#x27;s (1)</option><option value="West Norwood South">West Norwood South (1)</option><option value="Woodford Green">Woodford Green (1)</option></select>
+<select id="fsrc" autocomplete="off" aria-label="Fuente"><option value="">Todas las fuentes</option><option value="eventbrite">Eventbrite (21)</option><option value="universe">Universe (1)</option><option value="venue">Sitios de los locales (2)</option></select>
+<select id="fcat" autocomplete="off" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option value="Arts &amp; Play">Arte y juego</option><option value="Theater">Teatro</option><option value="Food &amp; Drink">Comida y bebida</option><option value="Classes &amp; Workshops">Clases y talleres</option><option value="Tours">Recorridos</option><option value="Fitness &amp; Outdoors">Ejercicio y aire libre</option><option value="Music">Música</option><option value="Comedy">Comedia</option><option value="Film">Cine</option></select>
 <button class="fbtn" id="ffree" aria-pressed="false">✨ Solo gratis</button>
 <button class="fbtn" id="nextHourBtn" type="button" aria-pressed="false">⏱ Empieza pronto</button>
 <button class="fbtn fmore" id="fmore" type="button" aria-expanded="false" aria-controls="fextra">Más filtros</button>
@@ -3267,7 +3267,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <button class="fclear" id="fclear" type="button" hidden>Borrar filtros</button>
 </div>
 </div>
-<section id="topTonight" aria-labelledby="ttHead"><h2 id="ttHead"><span class="tt-hd">Lo mejor del viernes</span><span class="tt-hl">Elige tu noche</span></h2><ol class="tt-list"></ol><p class="tt-empty" hidden>Nada más que destacar con estos filtros. Todo está abajo.</p><a class="tt-all" href="#allEvents">Ver los 11 eventos →</a></section><section class="occ-strip os-date" id="occDate" aria-label="♥ Ideas para una cita el viernes"><div class="os-top"><h2 class="os-h">♥ Ideas para una cita el viernes</h2><a class="os-all" href="date-ideas.html">Ver los 4 →</a></div><div class="os-row"><a class="os-card" href="#e-34d36fb3" data-occ="date"><span class="os-mini t-tour" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197244337%252F338202133225%252F1%252Foriginal.20261104-094832%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D3d681ce7c8560daa0fbb7628b330300a&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>11:00 AM</span><span class="os-v">Nelsons Column</span></span><b class="os-name">The Big Christmas Day Walk (with leading London historian Ed Glinert)</b><small>Ideal primera cita</small></a><a class="os-card" href="#e-081fc3a4" data-occ="date"><span class="os-mini t-drink" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1172418148%252F2189973712213%252F1%252Foriginal.20251205-222220%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D268df1dcfd683d28a797dda58c61eee2&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>6:00 PM</span><span class="os-v">La Bibliothèque</span></span><b class="os-name">Whisky Tasting Experience with Food</b><small>Algo especial</small></a><a class="os-card" href="#e-3fe6cb01" data-occ="date"><span class="os-mini t-comedy" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F263755029%252F280273325350%252F1%252Foriginal.20220409-115620%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D93d1a330af91bdf0d8864b543749a6f8&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>7:00 PM</span><span class="os-v">Illusions the Drag Queen Sho</span></span><b class="os-name">Illusions The Drag Queen Show London - Drag Queen Show - London, England</b><small>Para salir</small></a><a class="os-card" href="#e-4516b101" data-occ="date"><span class="os-mini t-show"><span>7:45 PM</span><span class="os-v">Barbican Centre</span></span><b class="os-name">Hamlet Champagne Treat</b><small>Para salir</small></a></div></section><section class="occ-strip os-meet" id="occMeet" aria-label="Conocer a alguien este fin de semana"><div class="os-top"><h2 class="os-h">Conocer a alguien este fin de semana</h2><a class="os-all" href="singles.html">Ver los 1 →</a></div><div class="os-row"><a class="os-card" href="2026-12-26.html#e-2baa0248" data-occ="singles"><span class="os-mini t-meet"><span>Sáb · 6:00 PM</span><span class="os-v">St Bride&#x27;s Church</span></span><b class="os-name">Hidden Streets of London Walking Tour for Singles</b><small>St Bride&#x27;s Church</small></a></div></section><div class="picks" id="picksBar"><strong>★ Mis planes: <span id="pickCount">0</span></strong><br>
+<section id="topTonight" aria-labelledby="ttHead"><h2 id="ttHead"><span class="tt-hd">Lo mejor del viernes</span><span class="tt-hl">Elige tu noche</span></h2><ol class="tt-list"></ol><p class="tt-empty" hidden>Nada más que destacar con estos filtros. Todo está abajo.</p><a class="tt-all" href="#allEvents">Ver los 14 eventos →</a></section><section class="occ-strip os-date" id="occDate" aria-label="♥ Ideas para una cita el viernes"><div class="os-top"><h2 class="os-h">♥ Ideas para una cita el viernes</h2><a class="os-all" href="date-ideas.html">Ver los 6 →</a></div><div class="os-row"><a class="os-card" href="#e-e2ff8812" data-occ="date"><span class="os-mini t-tour" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F603230029%252F301927176646%252F1%252Foriginal.20230921-132757%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C218%252C1600%252C800%26s%3D39f2f5832e62a5c5e27c0aa0ea13e901&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>2:00 PM</span><span class="os-v">Cheapside</span></span><b class="os-name">Historic London Pub Tour</b><small>Ideal primera cita</small></a><a class="os-card" href="#e-081fc3a4" data-occ="date"><span class="os-mini t-drink" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1172418148%252F2189973712213%252F1%252Foriginal.20251205-222220%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D268df1dcfd683d28a797dda58c61eee2&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>6:00 PM</span><span class="os-v">La Bibliothèque</span></span><b class="os-name">Whisky Tasting Experience with Food</b><small>Algo especial</small></a><a class="os-card" href="#e-3fe6cb01" data-occ="date"><span class="os-mini t-comedy" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72)),url(&quot;https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F263755029%252F280273325350%252F1%252Foriginal.20220409-115620%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D93d1a330af91bdf0d8864b543749a6f8&amp;w=940&amp;q=75&quot;);background-size:cover;background-position:center"><span>7:00 PM</span><span class="os-v">Illusions the Drag Queen Sho</span></span><b class="os-name">Illusions The Drag Queen Show London - Drag Queen Show - London, England</b><small>Para salir</small></a><a class="os-card" href="#e-4516b101" data-occ="date"><span class="os-mini t-show"><span>7:45 PM</span><span class="os-v">Barbican Centre</span></span><b class="os-name">Hamlet Champagne Treat</b><small>Para salir</small></a></div></section><section class="occ-strip os-meet" id="occMeet" aria-label="Conocer a alguien este fin de semana"><div class="os-top"><h2 class="os-h">Conocer a alguien este fin de semana</h2><a class="os-all" href="singles.html">Ver los 2 →</a></div><div class="os-row"><a class="os-card" href="2026-12-26.html#e-2baa0248" data-occ="singles"><span class="os-mini t-meet"><span>Sáb · 6:00 PM</span><span class="os-v">St Bride&#x27;s Church</span></span><b class="os-name">Hidden Streets of London Walking Tour for Singles</b><small>St Bride&#x27;s Church</small></a></div></section><div class="picks" id="picksBar"><strong>★ Mis planes: <span id="pickCount">0</span></strong><br>
 <span style="font-size:13px;color:#6b6b6b;">Las marcas se guardan solas y dan forma a lo de mañana. ¿Vas con amigos? Mándales tu lista.</span><br><br>
 <button class="btn btn-gold" id="textGroupBtn">💬 Mandar al grupo →</button>
 <a class="btn" id="makeNightBtn" href="/plan.html#mine">★ Make a night of these →</a>
@@ -3345,27 +3345,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Comida y bebida</h2>
 
-<article class="event" id="e-2e8bf262" data-idx="3" data-eid="2e8bf262" data-name="Atmosfer | Fridays - Vinyl, Feasting, Cocktails" data-series="042981e66a" data-start-local="2026-12-25T18:30:00" data-cal-start="20261225T183000Z" data-cal-end="20261225T203000Z" data-loc="Palm Greens - Shoreditch, Brick Lane North" data-url="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540" data-weekly="1" data-lat="51.5238936" data-lng="-0.0666577">
+<article class="event" id="e-cdacef94" data-idx="3" data-eid="cdacef94" data-name="Foodies + New Friends: Shoreditch" data-series="6700c5fd6b" data-start-local="2026-12-25T19:00:00" data-cal-start="20261225T190000Z" data-cal-end="20261225T210000Z" data-loc="Restaurant of the Week, Shoreditch" data-url="https://www.eventbrite.com/e/foodies-new-friends-shoreditch-tickets-1976258204489" data-lat="51.5272401" data-lng="-0.0796187">
 <button class="toggle" data-idx="3" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
 <button class="hide" data-idx="3" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540">Atmosfer | Fridays - Vinyl, Feasting, Cocktails</a></h3>
-<div class="meta">6:30 PM – 8:30 PM · Palm Greens - Shoreditch, Brick Lane North · ↻ Every Friday</div>
-<p>Palm Greens opens on Fridays with Atmosfer: plant-led small plates, curated cocktail list, natural wines and vinyl sounds.</p>
-<a class="tickets" href="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Atmosfer%20%7C%20Fridays%20-%20Vinyl%2C%20Feasting%2C%20Cocktails&dates=20261225T183000Z/20261225T203000Z&details=Palm%20Greens%20opens%20on%20Fridays%20with%20Atmosfer%3A%20plant-led%20small%20plates%2C%20curated%20cocktail%20list%2C%20natural%20wines%20and%20vinyl%20sounds.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540&location=Palm%20Greens%20-%20Shoreditch%2C%20Brick%20Lane%20North&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="3">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="3">Compartir</button>
-<button class="cal-link going-btn" data-idx="3" aria-pressed="false">Voy</button><span class="going-count" data-idx="3" hidden></span><button class="cal-link regular-btn" data-series="042981e66a" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="3">Reportar un problema</button>
-</div>
-</div>
-</article>
-<article class="event" id="e-cdacef94" data-idx="4" data-eid="cdacef94" data-name="Foodies + New Friends: Shoreditch" data-series="6700c5fd6b" data-start-local="2026-12-25T19:00:00" data-cal-start="20261225T190000Z" data-cal-end="20261225T210000Z" data-loc="Restaurant of the Week, Shoreditch" data-url="https://www.eventbrite.com/e/foodies-new-friends-shoreditch-tickets-1976258204489" data-lat="51.5272401" data-lng="-0.0796187">
-<button class="toggle" data-idx="4" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="4" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/foodies-new-friends-shoreditch-tickets-1976258204489">Foodies + New Friends: Shoreditch</a></h3>
@@ -3375,15 +3357,69 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Foodies%20%2B%20New%20Friends%3A%20Shoreditch&dates=20261225T190000Z/20261225T210000Z&details=You%20sign%20up.%20We%20book.%20Connect%20with%20new%20friends%20over%20dinner%20while%20supporting%20local%20businesses%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/foodies-new-friends-shoreditch-tickets-1976258204489&location=Restaurant%20of%20the%20Week%2C%20Shoreditch" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="4">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="4">Compartir</button>
-<button class="cal-link going-btn" data-idx="4" aria-pressed="false">Voy</button><span class="going-count" data-idx="4" hidden></span><button class="cal-link regular-btn" data-series="6700c5fd6b" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="4">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="3">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="3">Compartir</button>
+<button class="cal-link going-btn" data-idx="3" aria-pressed="false">Voy</button><span class="going-count" data-idx="3" hidden></span><button class="cal-link regular-btn" data-series="6700c5fd6b" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="3">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-081fc3a4" data-idx="5" data-eid="081fc3a4" data-name="Whisky Tasting Experience with Food" data-series="3f7feee281" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="La Bibliothèque, Haggerston West &amp; Kingsland Basin" data-url="https://www.eventbrite.co.uk/e/whisky-tasting-experience-with-food-tickets-1977031556606" data-lat="51.5387679" data-lng="-0.07685820000000002">
-<button class="toggle" data-idx="5" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="5" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-2e8bf262" data-idx="4" data-eid="2e8bf262" data-name="Atmosfer | Fridays - Vinyl, Feasting, Cocktails" data-series="042981e66a" data-start-local="2026-12-25T18:30:00" data-cal-start="20261225T183000Z" data-cal-end="20261225T203000Z" data-loc="Palm Greens - Shoreditch, Brick Lane North" data-url="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540" data-weekly="1" data-lat="51.5238936" data-lng="-0.0666577">
+<button class="toggle" data-idx="4" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="4" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540">Atmosfer | Fridays - Vinyl, Feasting, Cocktails</a></h3>
+<div class="meta">6:30 PM – 8:30 PM · Palm Greens - Shoreditch, Brick Lane North · ↻ Every Friday</div>
+<p>Palm Greens opens on Fridays with Atmosfer: plant-led small plates, curated cocktail list, natural wines and vinyl sounds.</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Atmosfer%20%7C%20Fridays%20-%20Vinyl%2C%20Feasting%2C%20Cocktails&dates=20261225T183000Z/20261225T203000Z&details=Palm%20Greens%20opens%20on%20Fridays%20with%20Atmosfer%3A%20plant-led%20small%20plates%2C%20curated%20cocktail%20list%2C%20natural%20wines%20and%20vinyl%20sounds.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/atmosfer-fridays-vinyl-feasting-cocktails-tickets-2003148651540&location=Palm%20Greens%20-%20Shoreditch%2C%20Brick%20Lane%20North&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="4">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="4">Compartir</button>
+<button class="cal-link going-btn" data-idx="4" aria-pressed="false">Voy</button><span class="going-count" data-idx="4" hidden></span><button class="cal-link regular-btn" data-series="042981e66a" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="4">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-57729327" data-idx="6" data-eid="57729327" data-name="Italian Wine Tasting with 4 Premium Wines in Mayfair" data-series="c66939baa9" data-start-local="2026-12-25T12:00:00" data-cal-start="20261225T120000Z" data-cal-end="20261225T140000Z" data-loc="Mercato Mayfair, Marylebone &amp; Park Lane" data-url="https://www.eventbrite.co.uk/e/italian-wine-tasting-with-4-premium-wines-in-mayfair-tickets-2004887321950" data-lat="51.5131568" data-lng="-0.1528891">
+<button class="toggle" data-idx="6" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="6" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/italian-wine-tasting-with-4-premium-wines-in-mayfair-tickets-2004887321950">Italian Wine Tasting with 4 Premium Wines in Mayfair</a></h3>
+<div class="meta">12:00 PM – 1:00 PM · Mercato Mayfair, Marylebone &amp; Park Lane · ↻ Most days <span class="occtag occ-special">Algo especial</span></div>
+<p>Explore four premium Italian wines through a guided tasting experience at the iconic Mercato Mayfair</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/italian-wine-tasting-with-4-premium-wines-in-mayfair-tickets-2004887321950">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Italian%20Wine%20Tasting%20with%204%20Premium%20Wines%20in%20Mayfair&dates=20261225T120000Z/20261225T140000Z&details=Explore%20four%20premium%20Italian%20wines%20through%20a%20guided%20tasting%20experience%20at%20the%20iconic%20Mercato%20Mayfair%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/italian-wine-tasting-with-4-premium-wines-in-mayfair-tickets-2004887321950&location=Mercato%20Mayfair%2C%20Marylebone%20%26%20Park%20Lane" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="6">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="6">Compartir</button>
+<button class="cal-link going-btn" data-idx="6" aria-pressed="false">Voy</button><span class="going-count" data-idx="6" hidden></span><button class="cal-link regular-btn" data-series="c66939baa9" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="6">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-b02c58dd" data-idx="7" data-eid="b02c58dd" data-name="Traditional Chinese Tea Tasting" data-series="b7e71acf2b" data-start-local="2026-12-25T13:00:00" data-cal-start="20261225T130000Z" data-cal-end="20261225T150000Z" data-loc="10 Wood Wharf, Greenwich &amp; Deptford Creekside" data-url="https://www.eventbrite.co.uk/e/traditional-chinese-tea-tasting-tickets-2004645760433" data-lat="51.4828483" data-lng="-0.0138249">
+<button class="toggle" data-idx="7" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="7" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/traditional-chinese-tea-tasting-tickets-2004645760433">Traditional Chinese Tea Tasting</a></h3>
+<div class="meta">1:00 PM – 1:45 PM · 10 Wood Wharf, Greenwich &amp; Deptford Creekside · ↻ Most days</div>
+<p>Join us for a cozy afternoon of sipping tea, catching up with friends, and getting work done in a relaxed setting.</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/traditional-chinese-tea-tasting-tickets-2004645760433">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Traditional%20Chinese%20Tea%20Tasting&dates=20261225T130000Z/20261225T150000Z&details=Join%20us%20for%20a%20cozy%20afternoon%20of%20sipping%20tea%2C%20catching%20up%20with%20friends%2C%20and%20getting%20work%20done%20in%20a%20relaxed%20setting.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/traditional-chinese-tea-tasting-tickets-2004645760433&location=10%20Wood%20Wharf%2C%20Greenwich%20%26%20Deptford%20Creekside" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="7">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="7">Compartir</button>
+<button class="cal-link going-btn" data-idx="7" aria-pressed="false">Voy</button><span class="going-count" data-idx="7" hidden></span><button class="cal-link regular-btn" data-series="b7e71acf2b" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="7">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-081fc3a4" data-idx="8" data-eid="081fc3a4" data-name="Whisky Tasting Experience with Food" data-series="3f7feee281" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="La Bibliothèque, Haggerston West &amp; Kingsland Basin" data-url="https://www.eventbrite.co.uk/e/whisky-tasting-experience-with-food-tickets-1977031556606" data-lat="51.5387679" data-lng="-0.07685820000000002">
+<button class="toggle" data-idx="8" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="8" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th"><span class="ev-ic" aria-hidden="true">🍷</span><img src="https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1172418148%252F2189973712213%252F1%252Foriginal.20251205-222220%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D268df1dcfd683d28a797dda58c61eee2&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/whisky-tasting-experience-with-food-tickets-1977031556606">Whisky Tasting Experience with Food</a></h3>
@@ -3393,15 +3429,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Whisky%20Tasting%20Experience%20with%20Food&dates=20261225T180000Z/20261225T200000Z&details=Japanese%20whisky%20experience%20with%20a%20Highball%2C%20tastings%20of%20Nikka%20%26%20Suntory%2C%20guided%20insights%2C%20and%20a%20food%20dish%20in%20a%20relaxed%20private%20setting.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/whisky-tasting-experience-with-food-tickets-1977031556606&location=La%20Biblioth%C3%A8que%2C%20Haggerston%20West%20%26%20Kingsland%20Basin" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="5">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="5">Compartir</button>
-<button class="cal-link going-btn" data-idx="5" aria-pressed="false">Voy</button><span class="going-count" data-idx="5" hidden></span><button class="cal-link regular-btn" data-series="3f7feee281" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="5">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="8">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="8">Compartir</button>
+<button class="cal-link going-btn" data-idx="8" aria-pressed="false">Voy</button><span class="going-count" data-idx="8" hidden></span><button class="cal-link regular-btn" data-series="3f7feee281" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="8">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-039b1592" data-idx="6" data-eid="039b1592" data-name="FlyDayNight | Friday Nights at DND Lounge" data-series="60ef1d6ab6" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="DNDLounge, West Green &amp; St Ann&#x27;s" data-url="https://www.eventbrite.co.uk/e/flydaynight-friday-nights-at-dnd-lounge-tickets-2004076767560" data-lat="51.5861586" data-lng="-0.0899435">
-<button class="toggle" data-idx="6" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="6" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-039b1592" data-idx="10" data-eid="039b1592" data-name="FlyDayNight | Friday Nights at DND Lounge" data-series="60ef1d6ab6" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="DNDLounge, West Green &amp; St Ann&#x27;s" data-url="https://www.eventbrite.co.uk/e/flydaynight-friday-nights-at-dnd-lounge-tickets-2004076767560" data-lat="51.5861586" data-lng="-0.0899435">
+<button class="toggle" data-idx="10" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="10" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/flydaynight-friday-nights-at-dnd-lounge-tickets-2004076767560">FlyDayNight | Friday Nights at DND Lounge</a></h3>
@@ -3411,9 +3447,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=FlyDayNight%20%7C%20Friday%20Nights%20at%20DND%20Lounge&dates=20261225T180000Z/20261225T200000Z&details=Freshly%20made%20pizza%2C%20premium%20shisha%2C%20signature%20cocktails%20and%20grown%20company.%20Fridays%20at%20DND%20Lounge%2C%20done%20differently.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/flydaynight-friday-nights-at-dnd-lounge-tickets-2004076767560&location=DNDLounge%2C%20West%20Green%20%26%20St%20Ann%27s" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="6">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="6">Compartir</button>
-<button class="cal-link going-btn" data-idx="6" aria-pressed="false">Voy</button><span class="going-count" data-idx="6" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="6">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="10">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="10">Compartir</button>
+<button class="cal-link going-btn" data-idx="10" aria-pressed="false">Voy</button><span class="going-count" data-idx="10" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="10">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3421,9 +3457,45 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Clases y talleres</h2>
 
-<article class="event" id="e-486776f8" data-idx="7" data-eid="486776f8" data-name="Paint &amp; Sip: Swan Season by the Lake" data-series="2c2dc9addd" data-start-local="2026-12-25T18:30:00" data-cal-start="20261225T183000Z" data-cal-end="20261225T203000Z" data-loc="KOPPEL Heights (Art Hub &amp; Studios), Elephant &amp; Castle" data-url="https://www.eventbrite.co.uk/e/paint-sip-swan-season-by-the-lake-tickets-1999784285631" data-lat="51.4966544" data-lng="-0.09938630000000001">
-<button class="toggle" data-idx="7" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="7" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-5bd69abe" data-idx="5" data-eid="5bd69abe" data-name="Indonesian and Thai Veggie Cooking Workshop" data-series="4ded35393a" data-start-local="2026-12-25T11:00:00" data-cal-start="20261225T110000Z" data-cal-end="20261225T130000Z" data-loc="25 The Rodings, Snakes Ln E, Woodford Green" data-url="https://www.eventbrite.com/e/indonesian-and-thai-veggie-cooking-workshop-tickets-1993209922534" data-lat="51.607001" data-lng="0.0405527">
+<button class="toggle" data-idx="5" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="5" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/indonesian-and-thai-veggie-cooking-workshop-tickets-1993209922534">Indonesian and Thai Veggie Cooking Workshop</a></h3>
+<div class="meta">11:00 AM – 12:50 PM · 25 The Rodings, Snakes Ln E, Woodford Green · ↻ Most days</div>
+<p>Learn to cook a duo of delectable dishes at this vegetarian Indonesian and Thai cooking class in Woodford Green</p>
+<a class="tickets" href="https://www.eventbrite.com/e/indonesian-and-thai-veggie-cooking-workshop-tickets-1993209922534">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Indonesian%20and%20Thai%20Veggie%20Cooking%20Workshop&dates=20261225T110000Z/20261225T130000Z&details=Learn%20to%20cook%20a%20duo%20of%20delectable%20dishes%20at%20this%20vegetarian%20Indonesian%20and%20Thai%20cooking%20class%20in%20Woodford%20Green%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/indonesian-and-thai-veggie-cooking-workshop-tickets-1993209922534&location=25%20The%20Rodings%2C%20Snakes%20Ln%20E%2C%20Woodford%20Green" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="5">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="5">Compartir</button>
+<button class="cal-link going-btn" data-idx="5" aria-pressed="false">Voy</button><span class="going-count" data-idx="5" hidden></span><button class="cal-link regular-btn" data-series="4ded35393a" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="5">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-42cd8cb1" data-idx="11" data-eid="42cd8cb1" data-name="Chill Out London VR/Digital Asset Creation Workshop" data-series="54c2e1d3b1" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="Camberwell Library, Camberwell North" data-url="https://www.eventbrite.co.uk/e/chill-out-london-vrdigital-asset-creation-workshop-tickets-1977784179722" data-weekly="1" data-lat="51.47570469999999" data-lng="-0.0920588">
+<button class="toggle" data-idx="11" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="11" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/chill-out-london-vrdigital-asset-creation-workshop-tickets-1977784179722">Chill Out London VR/Digital Asset Creation Workshop</a></h3>
+<div class="meta">6:00 PM – 7:30 PM · Camberwell Library, Camberwell North · ↻ Every Friday</div>
+<p>Join Us a in unique virtual reality world building experience in a chilled relaxing environment in London</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/chill-out-london-vrdigital-asset-creation-workshop-tickets-1977784179722">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Chill%20Out%20London%20VR/Digital%20Asset%20Creation%20Workshop&dates=20261225T180000Z/20261225T200000Z&details=Join%20Us%20a%20in%20unique%20virtual%20reality%20world%20building%20experience%20in%20a%20chilled%20relaxing%20environment%20in%20London%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/chill-out-london-vrdigital-asset-creation-workshop-tickets-1977784179722&location=Camberwell%20Library%2C%20Camberwell%20North&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="11">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="11">Compartir</button>
+<button class="cal-link going-btn" data-idx="11" aria-pressed="false">Voy</button><span class="going-count" data-idx="11" hidden></span><button class="cal-link regular-btn" data-series="54c2e1d3b1" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="11">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-486776f8" data-idx="13" data-eid="486776f8" data-name="Paint &amp; Sip: Swan Season by the Lake" data-series="2c2dc9addd" data-start-local="2026-12-25T18:30:00" data-cal-start="20261225T183000Z" data-cal-end="20261225T203000Z" data-loc="KOPPEL Heights (Art Hub &amp; Studios), Elephant &amp; Castle" data-url="https://www.eventbrite.co.uk/e/paint-sip-swan-season-by-the-lake-tickets-1999784285631" data-lat="51.4966544" data-lng="-0.09938630000000001">
+<button class="toggle" data-idx="13" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="13" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/paint-sip-swan-season-by-the-lake-tickets-1999784285631">Paint &amp; Sip: Swan Season by the Lake</a></h3>
@@ -3433,15 +3505,33 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Paint%20%26%20Sip%3A%20Swan%20Season%20by%20the%20Lake&dates=20261225T183000Z/20261225T203000Z&details=Celebrate%20swan%20season%20with%20a%20relaxing%20Paint%20%26%20Sip%21%20Create%20a%20beautiful%20lakeside%20painting%20with%20step-by-step%20guidance.%20No%20experience%20needed.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/paint-sip-swan-season-by-the-lake-tickets-1999784285631&location=KOPPEL%20Heights%20%28Art%20Hub%20%26%20Studios%29%2C%20Elephant%20%26%20Castle" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="7">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="7">Compartir</button>
-<button class="cal-link going-btn" data-idx="7" aria-pressed="false">Voy</button><span class="going-count" data-idx="7" hidden></span><button class="cal-link regular-btn" data-series="2c2dc9addd" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="7">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="13">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="13">Compartir</button>
+<button class="cal-link going-btn" data-idx="13" aria-pressed="false">Voy</button><span class="going-count" data-idx="13" hidden></span><button class="cal-link regular-btn" data-series="2c2dc9addd" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="13">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-56db4afb" data-idx="8" data-eid="56db4afb" data-name="Salsa &amp; Bachata in Soho" data-series="876a52aebe" data-start-local="2026-12-25T19:30:00" data-cal-start="20261225T193000Z" data-cal-end="20261225T213000Z" data-loc="30 Dean Street Bar &amp; Club, Fitzrovia West &amp; Soho" data-url="https://www.eventbrite.co.uk/e/salsa-bachata-in-soho-tickets-1988926572920" data-weekly="1" data-lat="51.5139314" data-lng="-0.1325214">
-<button class="toggle" data-idx="8" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="8" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-1331e5b5" data-idx="14" data-eid="1331e5b5" data-name="水晶手串工作坊 - Crystal Beading Workshop" data-series="0c80fe18b5" data-start-local="2026-12-25T11:00:00" data-cal-start="20261225T110000Z" data-cal-end="20261225T130000Z" data-loc="10 Wood Wharf, Greenwich &amp; Deptford Creekside" data-url="https://www.eventbrite.co.uk/e/-crystal-beading-workshop-tickets-2005467301685" data-lat="51.4828483" data-lng="-0.0138249">
+<button class="toggle" data-idx="14" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="14" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/-crystal-beading-workshop-tickets-2005467301685">水晶手串工作坊 - Crystal Beading Workshop</a></h3>
+<div class="meta">11:00 AM – 12:00 PM · 10 Wood Wharf, Greenwich &amp; Deptford Creekside · ↻ Also on other days</div>
+<p>Welcome to the Crystal Beading Workshop, where ancient wisdom meets personal well-being.</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/-crystal-beading-workshop-tickets-2005467301685">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E6%B0%B4%E6%99%B6%E6%89%8B%E4%B8%B2%E5%B7%A5%E4%BD%9C%E5%9D%8A%20-%20Crystal%20Beading%20Workshop&dates=20261225T110000Z/20261225T130000Z&details=Welcome%20to%20the%20Crystal%20Beading%20Workshop%2C%20where%20ancient%20wisdom%20meets%20personal%20well-being.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/-crystal-beading-workshop-tickets-2005467301685&location=10%20Wood%20Wharf%2C%20Greenwich%20%26%20Deptford%20Creekside" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="14">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="14">Compartir</button>
+<button class="cal-link going-btn" data-idx="14" aria-pressed="false">Voy</button><span class="going-count" data-idx="14" hidden></span><button class="cal-link regular-btn" data-series="0c80fe18b5" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="14">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-56db4afb" data-idx="15" data-eid="56db4afb" data-name="Salsa &amp; Bachata in Soho" data-series="876a52aebe" data-start-local="2026-12-25T19:30:00" data-cal-start="20261225T193000Z" data-cal-end="20261225T213000Z" data-loc="30 Dean Street Bar &amp; Club, Fitzrovia West &amp; Soho" data-url="https://www.eventbrite.co.uk/e/salsa-bachata-in-soho-tickets-1988926572920" data-weekly="1" data-lat="51.5139314" data-lng="-0.1325214">
+<button class="toggle" data-idx="15" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="15" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/salsa-bachata-in-soho-tickets-1988926572920">Salsa &amp; Bachata in Soho</a></h3>
@@ -3451,27 +3541,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Salsa%20%26%20Bachata%20in%20Soho&dates=20261225T193000Z/20261225T213000Z&details=Salsa%20%26%20Bachata%20in%20Heart%20of%20Central%20London%20Soho%20every%20Friday%20Latin%20Vibes%20with%20Cuban%20Music%20%26%20Dance.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/salsa-bachata-in-soho-tickets-1988926572920&location=30%20Dean%20Street%20Bar%20%26%20Club%2C%20Fitzrovia%20West%20%26%20Soho&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="8">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="8">Compartir</button>
-<button class="cal-link going-btn" data-idx="8" aria-pressed="false">Voy</button><span class="going-count" data-idx="8" hidden></span><button class="cal-link regular-btn" data-series="876a52aebe" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="8">Reportar un problema</button>
-</div>
-</div>
-</article>
-<article class="event" id="e-e46a579c" data-idx="10" data-eid="e46a579c" data-name="Creative Upcycling Workshop" data-series="13c2983a47" data-start-local="2026-12-25T10:00:00" data-cal-start="20261225T100000Z" data-cal-end="20261225T120000Z" data-loc="Redlees Studios, Syon Green" data-url="https://www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459" data-lat="51.4675668" data-lng="-0.3305587">
-<button class="toggle" data-idx="10" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="10" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459">Creative Upcycling Workshop</a></h3>
-<div class="meta">10:00 AM – 12:00 PM · Redlees Studios, Syon Green · ↻ Also on other days</div>
-<p>Upcycle workshop with Tina Aileen</p>
-<a class="tickets" href="https://www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Creative%20Upcycling%20Workshop&dates=20261225T100000Z/20261225T120000Z&details=Upcycle%20workshop%20with%20Tina%20Aileen%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/creative-upcycling-workshop-tickets-1217075458459&location=Redlees%20Studios%2C%20Syon%20Green" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="10">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="10">Compartir</button>
-<button class="cal-link going-btn" data-idx="10" aria-pressed="false">Voy</button><span class="going-count" data-idx="10" hidden></span><button class="cal-link regular-btn" data-series="13c2983a47" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="10">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="15">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="15">Compartir</button>
+<button class="cal-link going-btn" data-idx="15" aria-pressed="false">Voy</button><span class="going-count" data-idx="15" hidden></span><button class="cal-link regular-btn" data-series="876a52aebe" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="15">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3479,21 +3551,39 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Recorridos</h2>
 
-<article class="event" id="e-34d36fb3" data-idx="11" data-eid="34d36fb3" data-name="The Big Christmas Day Walk (with leading London historian Ed Glinert)" data-series="fd36d51ca5" data-start-local="2026-12-25T11:00:00" data-cal-start="20261225T110000Z" data-cal-end="20261225T130000Z" data-loc="Nelsons Column, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.co.uk/e/the-big-christmas-day-walk-with-leading-london-historian-ed-glinert-tickets-2004357691812" data-lat="51.508039" data-lng="-0.128069">
-<button class="toggle" data-idx="11" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="11" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th"><span class="ev-ic" aria-hidden="true">➜</span><img src="https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197244337%252F338202133225%252F1%252Foriginal.20261104-094832%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D3d681ce7c8560daa0fbb7628b330300a&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
+<article class="event" id="e-e2ff8812" data-idx="9" data-eid="e2ff8812" data-name="Historic London Pub Tour" data-series="faf0e53c2a" data-start-local="2026-12-25T14:00:00" data-cal-start="20261225T140000Z" data-cal-end="20261225T160000Z" data-loc="Cheapside, City of London" data-url="https://www.eventbrite.co.uk/e/historic-london-pub-tour-tickets-1976719175265" data-lat="51.5142026" data-lng="-0.0946099">
+<button class="toggle" data-idx="9" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="9" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th"><span class="ev-ic" aria-hidden="true">➜</span><img src="https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F603230029%252F301927176646%252F1%252Foriginal.20230921-132757%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C218%252C1600%252C800%26s%3D39f2f5832e62a5c5e27c0aa0ea13e901&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
 <div class="event-body">
-<h3><a href="https://www.eventbrite.co.uk/e/the-big-christmas-day-walk-with-leading-london-historian-ed-glinert-tickets-2004357691812">The Big Christmas Day Walk (with leading London historian Ed Glinert)</a></h3>
-<div class="meta">11:00 AM – 2:00 PM · Nelsons Column, Strand, St James &amp; Mayfair <span class="occtag occ-first">Ideal primera cita</span></div>
-<p>Join Ed Glinert, leading London historian and tour guide on a fascinating and hilarious Christmas Day Walk around London &amp; Westminster.</p>
-<a class="tickets" href="https://www.eventbrite.co.uk/e/the-big-christmas-day-walk-with-leading-london-historian-ed-glinert-tickets-2004357691812">Boletos e info →</a>
+<h3><a href="https://www.eventbrite.co.uk/e/historic-london-pub-tour-tickets-1976719175265">Historic London Pub Tour</a></h3>
+<div class="meta">2:00 PM – 5:00 PM · Cheapside, City of London · ↻ Most days <span class="occtag occ-first">Ideal primera cita</span></div>
+<p>An atmospheric and historical tour through the streets and lanes of the City of London. Follow Romans, Shakespeare, Dickens, Pepys and Pubs!</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/historic-london-pub-tour-tickets-1976719175265">Boletos e info →</a>
 
 <div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Big%20Christmas%20Day%20Walk%20%28with%20leading%20London%20historian%20Ed%20Glinert%29&dates=20261225T110000Z/20261225T130000Z&details=Join%20Ed%20Glinert%2C%20leading%20London%20historian%20and%20tour%20guide%20on%20a%20fascinating%20and%20hilarious%20Christmas%20Day%20Walk%20around%20London%20%26%20Westminster.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/the-big-christmas-day-walk-with-leading-london-historian-ed-glinert-tickets-2004357691812&location=Nelsons%20Column%2C%20Strand%2C%20St%20James%20%26%20Mayfair" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="11">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="11">Compartir</button>
-<button class="cal-link going-btn" data-idx="11" aria-pressed="false">Voy</button><span class="going-count" data-idx="11" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="11">Reportar un problema</button>
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Historic%20London%20Pub%20Tour&dates=20261225T140000Z/20261225T160000Z&details=An%20atmospheric%20and%20historical%20tour%20through%20the%20streets%20and%20lanes%20of%20the%20City%20of%20London.%20Follow%20Romans%2C%20Shakespeare%2C%20Dickens%2C%20Pepys%20and%20Pubs%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/historic-london-pub-tour-tickets-1976719175265&location=Cheapside%2C%20City%20of%20London" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="9">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="9">Compartir</button>
+<button class="cal-link going-btn" data-idx="9" aria-pressed="false">Voy</button><span class="going-count" data-idx="9" hidden></span><button class="cal-link regular-btn" data-series="faf0e53c2a" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="9">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-ca754f99" data-idx="16" data-eid="ca754f99" data-name="Treasure hunt/scavenger trail walk Greenwich London" data-series="e18b130859" data-start-local="2026-12-25T09:00:00" data-cal-start="20261225T090000Z" data-cal-end="20261225T110000Z" data-loc="Cutty Sark, Greenwich Town &amp; Park" data-url="https://www.eventbrite.co.uk/e/treasure-huntscavenger-trail-walk-greenwich-london-tickets-2005480366763" data-lat="51.4809647" data-lng="-0.0079126">
+<button class="toggle" data-idx="16" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="16" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th"><span class="ev-ic" aria-hidden="true">➜</span><img src="https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198698294%252F3014489399599%252F1%252Foriginal.20261125-183739%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Db48690c5796231487c3fc3549e23954a&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/treasure-huntscavenger-trail-walk-greenwich-london-tickets-2005480366763">Treasure hunt/scavenger trail walk Greenwich London</a></h3>
+<div class="meta">9:00 AM – 11:00 AM · Cutty Sark, Greenwich Town &amp; Park · ↻ Most days <span class="occtag occ-first">Ideal primera cita</span></div>
+<p>Get ready to explore hidden gems and solve clues on a fun outdoor adventure through Greenwich London.</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/treasure-huntscavenger-trail-walk-greenwich-london-tickets-2005480366763">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Treasure%20hunt/scavenger%20trail%20walk%20Greenwich%20London&dates=20261225T090000Z/20261225T110000Z&details=Get%20ready%20to%20explore%20hidden%20gems%20and%20solve%20clues%20on%20a%20fun%20outdoor%20adventure%20through%20Greenwich%20London.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/treasure-huntscavenger-trail-walk-greenwich-london-tickets-2005480366763&location=Cutty%20Sark%2C%20Greenwich%20Town%20%26%20Park" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="16">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="16">Compartir</button>
+<button class="cal-link going-btn" data-idx="16" aria-pressed="false">Voy</button><span class="going-count" data-idx="16" hidden></span><button class="cal-link regular-btn" data-series="e18b130859" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="16">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3501,9 +3591,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Música</h2>
 
-<article class="event" id="e-5a78d89d" data-idx="12" data-eid="5a78d89d" data-name="Karakoçan Geleneksel Gaxend Gecemiz" data-series="bae64d8322" data-start-local="2026-12-25T16:00:00" data-cal-start="20261225T160000Z" data-cal-end="20261225T180000Z" data-loc="Harrow Leisure Centre, Wealdstone South" data-url="https://www.eventbrite.com/e/karakocan-geleneksel-gaxend-gecemiz-tickets-2004517742528" data-lat="51.5926986" data-lng="-0.3275773">
-<button class="toggle" data-idx="12" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="12" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-5a78d89d" data-idx="17" data-eid="5a78d89d" data-name="Karakoçan Geleneksel Gaxend Gecemiz" data-series="bae64d8322" data-start-local="2026-12-25T16:00:00" data-cal-start="20261225T160000Z" data-cal-end="20261225T180000Z" data-loc="Harrow Leisure Centre, Wealdstone South" data-url="https://www.eventbrite.com/e/karakocan-geleneksel-gaxend-gecemiz-tickets-2004517742528" data-lat="51.5926986" data-lng="-0.3275773">
+<button class="toggle" data-idx="17" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="17" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th"><span class="ev-ic" aria-hidden="true">♪</span><img src="https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197489611%252F2976595169901%252F1%252Foriginal.20261107-133235%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dc6e620c638a1c8dc58bd3e0ec9e40d52&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/karakocan-geleneksel-gaxend-gecemiz-tickets-2004517742528">Karakoçan Geleneksel Gaxend Gecemiz</a></h3>
@@ -3513,9 +3603,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Karako%C3%A7an%20Geleneksel%20Gaxend%20Gecemiz&dates=20261225T160000Z/20261225T180000Z&details=Karako%C3%A7an%20Londra%E2%80%99da%21%20Memozan%2C%20%C5%9Eah%C3%AA%20Bedo%2C%20Suna%20Alan%20ve%20komedyen%20Kemal%20Ulusoy%20ile%20unutulmaz%20Gaxend%20gecesi%21%20Biletinizi%20al%C4%B1n%21%20%EF%B8%8F%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/karakocan-geleneksel-gaxend-gecemiz-tickets-2004517742528&location=Harrow%20Leisure%20Centre%2C%20Wealdstone%20South" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="12">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="12">Compartir</button>
-<button class="cal-link going-btn" data-idx="12" aria-pressed="false">Voy</button><span class="going-count" data-idx="12" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="12">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="17">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="17">Compartir</button>
+<button class="cal-link going-btn" data-idx="17" aria-pressed="false">Voy</button><span class="going-count" data-idx="17" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="17">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3523,9 +3613,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Comedia</h2>
 
-<article class="event" id="e-3fe6cb01" data-idx="13" data-eid="3fe6cb01" data-name="Illusions The Drag Queen Show London - Drag Queen Show - London, England" data-series="141194e255" data-start-local="2026-12-25T19:00:00" data-cal-start="20261225T190000Z" data-cal-end="20261225T210000Z" data-loc="Illusions the Drag Queen Show London England, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.com/e/illusions-the-drag-queen-show-london-drag-queen-show-london-england-tickets-711373747027" data-lat="51.51106170000001" data-lng="-0.130171">
-<button class="toggle" data-idx="13" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="13" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-3fe6cb01" data-idx="18" data-eid="3fe6cb01" data-name="Illusions The Drag Queen Show London - Drag Queen Show - London, England" data-series="141194e255" data-start-local="2026-12-25T19:00:00" data-cal-start="20261225T190000Z" data-cal-end="20261225T210000Z" data-loc="Illusions the Drag Queen Show London England, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.com/e/illusions-the-drag-queen-show-london-drag-queen-show-london-england-tickets-711373747027" data-lat="51.51106170000001" data-lng="-0.130171">
+<button class="toggle" data-idx="18" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="18" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th"><span class="ev-ic" aria-hidden="true">☺</span><img src="https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F263755029%252F280273325350%252F1%252Foriginal.20220409-115620%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D93d1a330af91bdf0d8864b543749a6f8&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/illusions-the-drag-queen-show-london-drag-queen-show-london-england-tickets-711373747027">Illusions The Drag Queen Show London - Drag Queen Show - London, England</a></h3>
@@ -3535,15 +3625,33 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illusions%20The%20Drag%20Queen%20Show%20London%20-%20Drag%20Queen%20Show%20-%20London%2C%20England&dates=20261225T190000Z/20261225T210000Z&details=Illusions%20The%20Drag%20Queen%20Show%21%20The%20most%20amazing%20celebrity%20impersonation%20drag%20queen%20show%20in%20London%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/illusions-the-drag-queen-show-london-drag-queen-show-london-england-tickets-711373747027&location=Illusions%20the%20Drag%20Queen%20Show%20London%20England%2C%20Strand%2C%20St%20James%20%26%20Mayfair" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="13">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="13">Compartir</button>
-<button class="cal-link going-btn" data-idx="13" aria-pressed="false">Voy</button><span class="going-count" data-idx="13" hidden></span><button class="cal-link regular-btn" data-series="141194e255" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="13">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="18">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="18">Compartir</button>
+<button class="cal-link going-btn" data-idx="18" aria-pressed="false">Voy</button><span class="going-count" data-idx="18" hidden></span><button class="cal-link regular-btn" data-series="141194e255" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="18">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-452e4e9b" data-idx="14" data-eid="452e4e9b" data-name="Comedy Oxygen - Free Stand-Up Comedy Night" data-series="f74050f8b4" data-start-local="2026-12-25T19:45:00" data-cal-start="20261225T194500Z" data-cal-end="20261225T214500Z" data-loc="The Trinity, Borough, Borough &amp; Southwark Street" data-url="https://www.eventbrite.co.uk/e/comedy-oxygen-free-stand-up-comedy-night-tickets-754551613187" data-weekly="1" data-lat="51.5011047" data-lng="-0.0937387">
-<button class="toggle" data-idx="14" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="14" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-de9959f9" data-idx="19" data-eid="de9959f9" data-name="Christmas Party Comedy Nights at Soho Comedy House | 30 Dean Street" data-series="05309161f4" data-start-local="2026-12-25T19:30:00" data-cal-start="20261225T193000Z" data-cal-end="20261225T213000Z" data-loc="Soho Comedy House, Fitzrovia West &amp; Soho" data-url="https://www.eventbrite.co.uk/e/christmas-party-comedy-nights-at-soho-comedy-house-30-dean-street-tickets-2003962210918" data-lat="51.5139314" data-lng="-0.1325214">
+<button class="toggle" data-idx="19" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="19" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.co.uk/e/christmas-party-comedy-nights-at-soho-comedy-house-30-dean-street-tickets-2003962210918">Christmas Party Comedy Nights at Soho Comedy House | 30 Dean Street</a></h3>
+<div class="meta">7:30 PM – 9:30 PM · Soho Comedy House, Fitzrovia West &amp; Soho · ↻ Most days</div>
+<p>Planning a Christmas party? Bring your crew to Soho for live stand-up, big laughs and festive night-out energy at 30 Dean Street.</p>
+<a class="tickets" href="https://www.eventbrite.co.uk/e/christmas-party-comedy-nights-at-soho-comedy-house-30-dean-street-tickets-2003962210918">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas%20Party%20Comedy%20Nights%20at%20Soho%20Comedy%20House%20%7C%2030%20Dean%20Street&dates=20261225T193000Z/20261225T213000Z&details=Planning%20a%20Christmas%20party%3F%20Bring%20your%20crew%20to%20Soho%20for%20live%20stand-up%2C%20big%20laughs%20and%20festive%20night-out%20energy%20at%2030%20Dean%20Street.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/christmas-party-comedy-nights-at-soho-comedy-house-30-dean-street-tickets-2003962210918&location=Soho%20Comedy%20House%2C%20Fitzrovia%20West%20%26%20Soho" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="19">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="19">Compartir</button>
+<button class="cal-link going-btn" data-idx="19" aria-pressed="false">Voy</button><span class="going-count" data-idx="19" hidden></span><button class="cal-link regular-btn" data-series="05309161f4" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="19">Reportar un problema</button>
+</div>
+</div>
+</article>
+<article class="event" id="e-452e4e9b" data-idx="20" data-eid="452e4e9b" data-name="Comedy Oxygen - Free Stand-Up Comedy Night" data-series="f74050f8b4" data-start-local="2026-12-25T19:45:00" data-cal-start="20261225T194500Z" data-cal-end="20261225T214500Z" data-loc="The Trinity, Borough, Borough &amp; Southwark Street" data-url="https://www.eventbrite.co.uk/e/comedy-oxygen-free-stand-up-comedy-night-tickets-754551613187" data-weekly="1" data-lat="51.5011047" data-lng="-0.0937387">
+<button class="toggle" data-idx="20" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="20" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/comedy-oxygen-free-stand-up-comedy-night-tickets-754551613187">Comedy Oxygen - Free Stand-Up Comedy Night</a></h3>
@@ -3553,15 +3661,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Comedy%20Oxygen%20-%20Free%20Stand-Up%20Comedy%20Night&dates=20261225T194500Z/20261225T214500Z&details=Free%20stand-up%20comedy%20night%20featuring%20the%20best%20up-and-coming%20comedians%20in%20London%2C%20every%20Friday%20night%20in%20London%20Bridge.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/comedy-oxygen-free-stand-up-comedy-night-tickets-754551613187&location=The%20Trinity%2C%20Borough%2C%20Borough%20%26%20Southwark%20Street&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="14">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="14">Compartir</button>
-<button class="cal-link going-btn" data-idx="14" aria-pressed="false">Voy</button><span class="going-count" data-idx="14" hidden></span><button class="cal-link regular-btn" data-series="f74050f8b4" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="14">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="20">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="20">Compartir</button>
+<button class="cal-link going-btn" data-idx="20" aria-pressed="false">Voy</button><span class="going-count" data-idx="20" hidden></span><button class="cal-link regular-btn" data-series="f74050f8b4" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="20">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-0dd8ed7e" data-idx="15" data-eid="0dd8ed7e" data-name="Average Joe&#x27;s Free Comedy Night" data-series="471eb1c273" data-start-local="2026-12-25T20:00:00" data-cal-start="20261225T200000Z" data-cal-end="20261225T220000Z" data-loc="The Brougham, Angel" data-url="https://www.eventbrite.com.au/e/average-joes-free-comedy-night-tickets-1990885420887" data-weekly="1" data-lat="51.5363085" data-lng="-0.1017568">
-<button class="toggle" data-idx="15" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="15" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-0dd8ed7e" data-idx="21" data-eid="0dd8ed7e" data-name="Average Joe&#x27;s Free Comedy Night" data-series="471eb1c273" data-start-local="2026-12-25T20:00:00" data-cal-start="20261225T200000Z" data-cal-end="20261225T220000Z" data-loc="The Brougham, Angel" data-url="https://www.eventbrite.com.au/e/average-joes-free-comedy-night-tickets-1990885420887" data-weekly="1" data-lat="51.5363085" data-lng="-0.1017568">
+<button class="toggle" data-idx="21" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="21" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com.au/e/average-joes-free-comedy-night-tickets-1990885420887">Average Joe&#x27;s Free Comedy Night</a></h3>
@@ -3571,9 +3679,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Average%20Joe%27s%20Free%20Comedy%20Night&dates=20261225T200000Z/20261225T220000Z&details=Start%20your%20weekend%20with%20a%20Bang%20at%20the%20Brougham%21%20A%20new%20comedy%20night%20in%20the%20heart%20of%20Angel%20showcasing%20some%20of%20Londons%20best%20up%20%26%20coming%20comics.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com.au/e/average-joes-free-comedy-night-tickets-1990885420887&location=The%20Brougham%2C%20Angel&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="15">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="15">Compartir</button>
-<button class="cal-link going-btn" data-idx="15" aria-pressed="false">Voy</button><span class="going-count" data-idx="15" hidden></span><button class="cal-link regular-btn" data-series="471eb1c273" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="15">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="21">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="21">Compartir</button>
+<button class="cal-link going-btn" data-idx="21" aria-pressed="false">Voy</button><span class="going-count" data-idx="21" hidden></span><button class="cal-link regular-btn" data-series="471eb1c273" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="21">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3581,9 +3689,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <section class="cat">
 <h2>Cine</h2>
 
-<article class="event" id="e-44314d5a" data-idx="16" data-eid="44314d5a" data-name="Love Actually | W Film Club" data-series="c54fe7ca1b" data-start-local="2026-12-25T21:00:00" data-cal-start="20261225T210000Z" data-cal-end="20261225T230000Z" data-loc="W London, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.co.uk/e/love-actually-w-film-club-tickets-2003403939112" data-lat="51.51084299999999" data-lng="-0.1314287">
-<button class="toggle" data-idx="16" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="16" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-44314d5a" data-idx="22" data-eid="44314d5a" data-name="Love Actually | W Film Club" data-series="c54fe7ca1b" data-start-local="2026-12-25T21:00:00" data-cal-start="20261225T210000Z" data-cal-end="20261225T230000Z" data-loc="W London, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.co.uk/e/love-actually-w-film-club-tickets-2003403939112" data-lat="51.51084299999999" data-lng="-0.1314287">
+<button class="toggle" data-idx="22" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="22" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th"><span class="ev-ic" aria-hidden="true">🎬</span><img src="https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195774028%252F52019146808%252F1%252Foriginal.20261014-124027%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.82%26fp-y%3D0.466%26s%3D0641b73b68de0d3f47127eebeeeb83c0&amp;w=940&amp;q=75" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('ph');this.remove()"></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/love-actually-w-film-club-tickets-2003403939112">Love Actually | W Film Club</a></h3>
@@ -3593,15 +3701,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Love%20Actually%20%7C%20W%20Film%20Club&dates=20261225T210000Z/20261225T230000Z&details=Nine%20intertwined%20stories%20explore%20the%20complexities%2C%20comedy%2C%20and%20heartbreak%20of%20love%20in%20London%20during%20the%20weeks%20before%20Christmas.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/love-actually-w-film-club-tickets-2003403939112&location=W%20London%2C%20Strand%2C%20St%20James%20%26%20Mayfair" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="16">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="16">Compartir</button>
-<button class="cal-link going-btn" data-idx="16" aria-pressed="false">Voy</button><span class="going-count" data-idx="16" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="16">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="22">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="22">Compartir</button>
+<button class="cal-link going-btn" data-idx="22" aria-pressed="false">Voy</button><span class="going-count" data-idx="22" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="22">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-fb8c1149" data-idx="17" data-eid="fb8c1149" data-name="Elf | W Film Club" data-series="d3b0592a00" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="W London, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.co.uk/e/elf-w-film-club-tickets-2003402978238" data-lat="51.51084299999999" data-lng="-0.1314287">
-<button class="toggle" data-idx="17" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="17" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-fb8c1149" data-idx="23" data-eid="fb8c1149" data-name="Elf | W Film Club" data-series="d3b0592a00" data-start-local="2026-12-25T18:00:00" data-cal-start="20261225T180000Z" data-cal-end="20261225T200000Z" data-loc="W London, Strand, St James &amp; Mayfair" data-url="https://www.eventbrite.co.uk/e/elf-w-film-club-tickets-2003402978238" data-lat="51.51084299999999" data-lng="-0.1314287">
+<button class="toggle" data-idx="23" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="23" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/elf-w-film-club-tickets-2003402978238">Elf | W Film Club</a></h3>
@@ -3611,27 +3719,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Elf%20%7C%20W%20Film%20Club&dates=20261225T180000Z/20261225T200000Z&details=Raised%20as%20an%20oversized%20elf%20at%20the%20North%20Pole%2C%20Buddy%20travels%20to%20New%20York%20City%20to%20find%20his%20biological%20father%20and%20spread%20holiday%20cheer.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/elf-w-film-club-tickets-2003402978238&location=W%20London%2C%20Strand%2C%20St%20James%20%26%20Mayfair" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="17">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="17">Compartir</button>
-<button class="cal-link going-btn" data-idx="17" aria-pressed="false">Voy</button><span class="going-count" data-idx="17" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="17">Reportar un problema</button>
-</div>
-</div>
-</article>
-<article class="event" id="e-2fd25fdd" data-idx="18" data-eid="2fd25fdd" data-name="Dar-e-Nijaat Watch Party Ep 41 at E17 Breakfast House" data-series="27bab3df00" data-start-local="2026-12-25T19:30:00" data-cal-start="20261225T193000Z" data-cal-end="20261225T213000Z" data-loc="E17 Breakfast House, Walthamstow Market &amp; South Grove" data-url="https://www.eventbrite.co.uk/e/dar-e-nijaat-watch-party-ep-41-at-e17-breakfast-house-tickets-2007183890047" data-lat="51.5831995" data-lng="-0.0265895">
-<button class="toggle" data-idx="18" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="18" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.co.uk/e/dar-e-nijaat-watch-party-ep-41-at-e17-breakfast-house-tickets-2007183890047">Dar-e-Nijaat Watch Party Ep 41 at E17 Breakfast House</a></h3>
-<div class="meta">7:30 PM – 9:00 PM · E17 Breakfast House, Walthamstow Market &amp; South Grove</div>
-<p>Dar-e-Nijaat ki Ep 41 saath dekhne aur E17 Breakfast House mein chill karne aa jao!</p>
-<a class="tickets" href="https://www.eventbrite.co.uk/e/dar-e-nijaat-watch-party-ep-41-at-e17-breakfast-house-tickets-2007183890047">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dar-e-Nijaat%20Watch%20Party%20Ep%2041%20at%20E17%20Breakfast%20House&dates=20261225T193000Z/20261225T213000Z&details=Dar-e-Nijaat%20ki%20Ep%2041%20saath%20dekhne%20aur%20E17%20Breakfast%20House%20mein%20chill%20karne%20aa%20jao%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/dar-e-nijaat-watch-party-ep-41-at-e17-breakfast-house-tickets-2007183890047&location=E17%20Breakfast%20House%2C%20Walthamstow%20Market%20%26%20South%20Grove" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="18">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="18">Compartir</button>
-<button class="cal-link going-btn" data-idx="18" aria-pressed="false">Voy</button><span class="going-count" data-idx="18" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="18">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="23">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="23">Compartir</button>
+<button class="cal-link going-btn" data-idx="23" aria-pressed="false">Voy</button><span class="going-count" data-idx="23" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="23">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3640,9 +3730,9 @@ document.addEventListener("DOMContentLoaded", function(){
 <h2>👪 Niños y familia</h2>
 <p class="kids-note">Events for children and families. <button type="button" id="kidsToggle">Incluirlos en mis planes</button></p>
 
-<article class="event" id="e-d255aafb" data-idx="9" data-eid="d255aafb" data-name="Morning Yoga for Families" data-series="df6f131c98" data-start-local="2026-12-25T08:00:00" data-cal-start="20261225T080000Z" data-cal-end="20261225T100000Z" data-loc="Elm Wood Primary School, West Norwood South" data-url="https://www.eventbrite.co.uk/e/morning-yoga-for-families-tickets-1373535604969" data-lat="51.4319521" data-lng="-0.0919381">
-<button class="toggle" data-idx="9" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="9" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-d255aafb" data-idx="12" data-eid="d255aafb" data-name="Morning Yoga for Families" data-series="df6f131c98" data-start-local="2026-12-25T08:00:00" data-cal-start="20261225T080000Z" data-cal-end="20261225T100000Z" data-loc="Elm Wood Primary School, West Norwood South" data-url="https://www.eventbrite.co.uk/e/morning-yoga-for-families-tickets-1373535604969" data-lat="51.4319521" data-lng="-0.0919381">
+<button class="toggle" data-idx="12" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="12" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☀</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.co.uk/e/morning-yoga-for-families-tickets-1373535604969">Morning Yoga for Families</a></h3>
@@ -3652,9 +3742,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Morning%20Yoga%20for%20Families&dates=20261225T080000Z/20261225T100000Z&details=Yoga%20classes%20designed%20to%20uplift%2C%20relax%20and%20refresh%3ASuitable%20for%203%20years%20upwards.%20Children%20must%20be%20accompanied%20by%201%20adult.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.co.uk/e/morning-yoga-for-families-tickets-1373535604969&location=Elm%20Wood%20Primary%20School%2C%20West%20Norwood%20South" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="9">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="9">Compartir</button>
-<button class="cal-link going-btn" data-idx="9" aria-pressed="false">Voy</button><span class="going-count" data-idx="9" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="9">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="12">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="12">Compartir</button>
+<button class="cal-link going-btn" data-idx="12" aria-pressed="false">Voy</button><span class="going-count" data-idx="12" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="12">Reportar un problema</button>
 </div>
 </div>
 </article>
@@ -3671,34 +3761,34 @@ document.addEventListener("DOMContentLoaded", function(){
 const TRAVEL_MINUTES = 30;  // default buffer before an event's start time
 const CITY = "london";
 const DATE = "2026-12-25";
-const NAMES = ["Twist Museum - London's Home of Illusions PEAK", "The Barbican Book", "Hamlet Champagne Treat", "Atmosfer | Fridays - Vinyl, Feasting, Cocktails", "Foodies + New Friends: Shoreditch", "Whisky Tasting Experience with Food", "FlyDayNight | Friday Nights at DND Lounge", "Paint & Sip: Swan Season by the Lake", "Salsa & Bachata in Soho", "Morning Yoga for Families", "Creative Upcycling Workshop", "The Big Christmas Day Walk (with leading London historian Ed Glinert)", "Karako\u00e7an Geleneksel Gaxend Gecemiz", "Illusions The Drag Queen Show London - Drag Queen Show - London, England", "Comedy Oxygen - Free Stand-Up Comedy Night", "Average Joe's Free Comedy Night", "Love Actually | W Film Club", "Elf | W Film Club", "Dar-e-Nijaat Watch Party Ep 41 at E17 Breakfast House"];
-const EIDS = ["aec015d2", "3a26f398", "4516b101", "2e8bf262", "cdacef94", "081fc3a4", "039b1592", "486776f8", "56db4afb", "d255aafb", "e46a579c", "34d36fb3", "5a78d89d", "3fe6cb01", "452e4e9b", "0dd8ed7e", "44314d5a", "fb8c1149", "2fd25fdd"];  // permanent ids (index -> id)
-const VENUES = ["Twist Museum", "Barbican Centre", "Barbican Centre", "Palm Greens - Shoreditch", "Restaurant of the Week", "La Biblioth\u00e8que", "DNDLounge", "KOPPEL Heights (Art Hub & Studios)", "30 Dean Street Bar & Club", "Elm Wood Primary School", "Redlees Studios", "Nelsons Column", "Harrow Leisure Centre", "Illusions the Drag Queen Show London England", "The Trinity, Borough", "The Brougham", "W London", "W London", "E17 Breakfast House"];
-const SERIES = ["c8103ff47b", "5e14acd0f7", "0566419b7a", "042981e66a", "6700c5fd6b", "3f7feee281", "60ef1d6ab6", "2c2dc9addd", "876a52aebe", "df6f131c98", "13c2983a47", "fd36d51ca5", "bae64d8322", "141194e255", "f74050f8b4", "471eb1c273", "c54fe7ca1b", "d3b0592a00", "27bab3df00"];  // same show + place on any day
-const FAM = ["twist museum: museum admission", "", "", "palm greens: food and drinks night", "restaurant of the week: supper club", "la biblioth\u00e8que: whisky tasting", "dnd lounge: friday night", "koppel heights: paint and sip", "30 dean street bar & club: salsa and bachata night", "elm wood primary school: family yoga", "", "", "", "", "", "", "w film club: film screening", "w london: film club", "e17 breakfast house: watch party"];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
+const NAMES = ["Twist Museum - London's Home of Illusions PEAK", "The Barbican Book", "Hamlet Champagne Treat", "Foodies + New Friends: Shoreditch", "Atmosfer | Fridays - Vinyl, Feasting, Cocktails", "Indonesian and Thai Veggie Cooking Workshop", "Italian Wine Tasting with 4 Premium Wines in Mayfair", "Traditional Chinese Tea Tasting", "Whisky Tasting Experience with Food", "Historic London Pub Tour", "FlyDayNight | Friday Nights at DND Lounge", "Chill Out London VR/Digital Asset Creation Workshop", "Morning Yoga for Families", "Paint & Sip: Swan Season by the Lake", "\u6c34\u6676\u624b\u4e32\u5de5\u4f5c\u574a - Crystal Beading Workshop", "Salsa & Bachata in Soho", "Treasure hunt/scavenger trail walk Greenwich London", "Karako\u00e7an Geleneksel Gaxend Gecemiz", "Illusions The Drag Queen Show London - Drag Queen Show - London, England", "Christmas Party Comedy Nights at Soho Comedy House | 30 Dean Street", "Comedy Oxygen - Free Stand-Up Comedy Night", "Average Joe's Free Comedy Night", "Love Actually | W Film Club", "Elf | W Film Club"];
+const EIDS = ["aec015d2", "3a26f398", "4516b101", "cdacef94", "2e8bf262", "5bd69abe", "57729327", "b02c58dd", "081fc3a4", "e2ff8812", "039b1592", "42cd8cb1", "d255aafb", "486776f8", "1331e5b5", "56db4afb", "ca754f99", "5a78d89d", "3fe6cb01", "de9959f9", "452e4e9b", "0dd8ed7e", "44314d5a", "fb8c1149"];  // permanent ids (index -> id)
+const VENUES = ["Twist Museum", "Barbican Centre", "Barbican Centre", "Restaurant of the Week", "Palm Greens - Shoreditch", "25 The Rodings, Snakes Ln E", "Mercato Mayfair", "10 Wood Wharf", "La Biblioth\u00e8que", "Cheapside", "DNDLounge", "Camberwell Library", "Elm Wood Primary School", "KOPPEL Heights (Art Hub & Studios)", "10 Wood Wharf", "30 Dean Street Bar & Club", "Cutty Sark", "Harrow Leisure Centre", "Illusions the Drag Queen Show London England", "Soho Comedy House", "The Trinity, Borough", "The Brougham", "W London", "W London"];
+const SERIES = ["c8103ff47b", "5e14acd0f7", "0566419b7a", "6700c5fd6b", "042981e66a", "4ded35393a", "c66939baa9", "b7e71acf2b", "3f7feee281", "faf0e53c2a", "60ef1d6ab6", "54c2e1d3b1", "df6f131c98", "2c2dc9addd", "0c80fe18b5", "876a52aebe", "e18b130859", "bae64d8322", "141194e255", "05309161f4", "f74050f8b4", "471eb1c273", "c54fe7ca1b", "d3b0592a00"];  // same show + place on any day
+const FAM = ["twist museum: museum admission", "", "", "restaurant of the week: supper club", "palm greens: food and drinks night", "", "mercato mayfair: wine tasting", "10 wood wharf: tea tasting", "la biblioth\u00e8que: whisky tasting", "", "dnd lounge: friday night", "chill out london: vr workshop", "elm wood primary school: family yoga", "koppel heights: paint and sip", "", "30 dean street bar & club: salsa and bachata night", "", "", "", "soho comedy house: comedy night", "", "", "w film club: film screening", "w london: film club"];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
 // weekend page: each event's own day (ticks are saved on that day, so the day pages show them too)
 const EDATE = null;
 const EDAYS = EDATE ? [...new Set(EDATE)] : null;
-const RECUR = ["Most days", "Most days", "Most days", "Every Friday", "Also on other days", "Also on other days", "", "Also on other days", "Every Friday", "", "Also on other days", "", "", "Also on other days", "Every Friday", "Every Friday", "", "", ""];
-const KIDS = [false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false];
-const PRICES = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+const RECUR = ["Most days", "Most days", "Most days", "Also on other days", "Every Friday", "Most days", "Most days", "Most days", "Also on other days", "Most days", "", "Every Friday", "", "Also on other days", "Also on other days", "Every Friday", "Most days", "", "Also on other days", "Most days", "Every Friday", "Every Friday", "", ""];
+const KIDS = [false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false];
+const PRICES = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
 // how good each event is for anyone (1-10, null = not scored) + why, and its flags (ingest/quality.py)
-const QUAL = [3, 3, 4, 4, 2, 5, 3, 3, 3, 2, 4, 6, 6, 5, 4, 4, 6, 4, 3];
-const WHY = ["", "", "Hamlet show paired with Members' lounge champagne and ice cream.", "Plant-led small plates with vinyl and cocktails on Fridays.", "", "Nikka and Suntory Japanese whisky tasting with guided insights and food.", "", "", "", "", "One-off upcycling workshop led by Tina Aileen.", "Ed Glinert's hilarious Christmas Day walk through London and Westminster.", "Singers Memozan and \u015eah\u00ea Bedo plus comedian Kemal Ulusoy, one night.", "Celebrity impersonation drag show with a strong London reputation.", "Free weekly night showcasing emerging London stand-ups.", "New free comedy night showcasing up-and-coming London comics.", "Richard Curtis's Christmas ensemble romance screened at W London.", "Elf screened as a festive afternoon at W London.", ""];
-const FLAGS = ["flex_entry", "", "", "", "networking", "", "", "class_slot", "class_slot", "kids,class_slot", "", "", "", "", "", "", "", "", ""];
+const QUAL = [3, 3, 4, 2, 4, 3, 4, 3, 5, 6, 3, 4, 2, 3, 3, 3, 5, 6, 5, 4, 4, 4, 6, 4];
+const WHY = ["", "", "Hamlet show paired with Members' lounge champagne and ice cream.", "", "Plant-led small plates with vinyl and cocktails on Fridays.", "", "Guided tasting of four premium Italian wines at Mercato Mayfair.", "", "Nikka and Suntory Japanese whisky tasting with guided insights and food.", "Walking pub tour linking Romans, Shakespeare, Dickens and Pepys through the City.", "", "Hands-on VR world-building in a relaxed library session.", "", "", "", "", "Solve clues on an outdoor scavenger trail around Greenwich.", "Singers Memozan and \u015eah\u00ea Bedo plus comedian Kemal Ulusoy, one night.", "Celebrity impersonation drag show with a strong London reputation.", "Festive stand-up nights at Soho Comedy House.", "Free weekly night showcasing emerging London stand-ups.", "New free comedy night showcasing up-and-coming London comics.", "Richard Curtis's Christmas ensemble romance screened at W London.", "Elf screened as a festive afternoon at W London."];
+const FLAGS = ["flex_entry", "", "", "networking", "", "", "", "", "", "", "", "", "kids,class_slot", "class_slot", "", "class_slot", "", "", "", "", "", "", "", ""];
 // false = the ticket link is dead or reported (ingest/linkcheck.py); reports on this page can add more
-const LINKOK = [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true];
+const LINKOK = [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true];
 // for the personal ranking (site/build_site.py RANK_JS, ingest/ranking.py): numeric price (null = unknown),
 // a big box-office listing, topics; and each event's picture (ingest/images.py) with its credit
-const PRICEN = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
-const BIGTIX = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-const TOPICS = [["illusions", "attraction", "tourist"], ["books", "barbican"], ["hamlet", "theatre", "hospitality"], ["small plates", "vinyl", "cocktails"], ["dinner", "new friends", "social"], ["japanese whisky", "tasting", "food pairing"], ["pizza", "shisha", "cocktails"], ["paint and sip", "swans", "painting"], ["salsa", "bachata", "social dance"], ["yoga", "families", "children"], ["upcycling", "crafts", "reuse"], ["london history", "walking tour", "christmas"], ["kurdish music", "comedy", "community night"], ["drag", "celebrity impersonation", "cabaret"], ["comedy", "up-and-coming comics", "london bridge"], ["comedy", "up-and-coming comics", "angel"], ["christmas film", "romcom", "hotel screening"], ["christmas", "family film", "hotel screening"], ["watch party", "drama", "community"]];
-const IMGS = ["https://images.universe.com/9405b976-166f-47fe-a185-af0921c98cdc/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/", "", "", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1172418148%252F2189973712213%252F1%252Foriginal.20251205-222220%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D268df1dcfd683d28a797dda58c61eee2&w=940&q=75", "", "", "", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197244337%252F338202133225%252F1%252Foriginal.20261104-094832%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D3d681ce7c8560daa0fbb7628b330300a&w=940&q=75", "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197489611%252F2976595169901%252F1%252Foriginal.20261107-133235%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dc6e620c638a1c8dc58bd3e0ec9e40d52&w=940&q=75", "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F263755029%252F280273325350%252F1%252Foriginal.20220409-115620%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D93d1a330af91bdf0d8864b543749a6f8&w=940&q=75", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195774028%252F52019146808%252F1%252Foriginal.20261014-124027%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.82%26fp-y%3D0.466%26s%3D0641b73b68de0d3f47127eebeeeb83c0&w=940&q=75", "", ""];
-const ICREDIT = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
+const PRICEN = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
+const BIGTIX = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+const TOPICS = [["illusions", "attraction", "tourist"], ["books", "barbican"], ["hamlet", "theatre", "hospitality"], ["dinner", "new friends", "social"], ["small plates", "vinyl", "cocktails"], ["indonesian food", "thai food", "vegetarian cooking"], ["italian wine", "wine tasting", "mayfair"], ["chinese tea", "tasting", "afternoon"], ["japanese whisky", "tasting", "food pairing"], ["walking tour", "london history", "pubs"], ["pizza", "shisha", "cocktails"], ["vr", "world building", "library"], ["yoga", "families", "children"], ["paint and sip", "swans", "painting"], ["beading", "crafts", "workshop"], ["salsa", "bachata", "social dance"], ["walking", "treasure hunt", "greenwich"], ["kurdish music", "comedy", "community night"], ["drag", "celebrity impersonation", "cabaret"], ["stand-up", "christmas", "comedy club"], ["comedy", "up-and-coming comics", "london bridge"], ["comedy", "up-and-coming comics", "angel"], ["christmas film", "romcom", "hotel screening"], ["christmas", "family film", "hotel screening"]];
+const IMGS = ["https://images.universe.com/9405b976-166f-47fe-a185-af0921c98cdc/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/", "", "", "", "", "", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1172418148%252F2189973712213%252F1%252Foriginal.20251205-222220%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D268df1dcfd683d28a797dda58c61eee2&w=940&q=75", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F603230029%252F301927176646%252F1%252Foriginal.20230921-132757%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C218%252C1600%252C800%26s%3D39f2f5832e62a5c5e27c0aa0ea13e901&w=940&q=75", "", "", "", "", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198698294%252F3014489399599%252F1%252Foriginal.20261125-183739%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Db48690c5796231487c3fc3549e23954a&w=940&q=75", "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197489611%252F2976595169901%252F1%252Foriginal.20261107-133235%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dc6e620c638a1c8dc58bd3e0ec9e40d52&w=940&q=75", "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F263755029%252F280273325350%252F1%252Foriginal.20220409-115620%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D93d1a330af91bdf0d8864b543749a6f8&w=940&q=75", "", "", "", "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195774028%252F52019146808%252F1%252Foriginal.20261014-124027%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.82%26fp-y%3D0.466%26s%3D0641b73b68de0d3f47127eebeeeb83c0&w=940&q=75", ""];
+const ICREDIT = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
 const CAT_ICON = {"Music": "♪", "Comedy": "☺", "Talks": "❝", "Theater": "🎭", "Film": "🎬", "Arts & Play": "✦", "Food & Drink": "🍷", "Classes & Workshops": "✎", "Tours": "➜", "Meetups & Mixers": "☕", "Tech": "⌘", "Fitness & Outdoors": "☀", "Trivia & Games": "?", "Sports": "⚑"};
 const CURRENCY_SIGN = "£";
-const DATEV = ["", "", "out", "", "", "special", "", "", "", "", "", "first", "", "out", "", "", "", "", ""];  // date idea: "first" / "out" / "special" / "" (ingest/occasion.py)
-const SINGLE = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // a singles event (Meet someone)
+const DATEV = ["", "", "out", "", "", "", "special", "", "special", "first", "", "", "", "", "", "", "first", "", "out", "", "", "", "", ""];  // date idea: "first" / "out" / "special" / "" (ingest/occasion.py)
+const SINGLE = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // a singles event (Meet someone)
 // a photo's credit: the tiny i on a picture opens "Photo: <by> · <licence>", linked to its file page
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest(".ph-cr"), old = document.getElementById("phPop");
@@ -3957,18 +4047,18 @@ document.addEventListener("click", e => {
 });
 addEventListener("hashchange", () => revealCard(cardFor(location.hash)));
 addEventListener("load", () => setTimeout(() => revealCard(cardFor(location.hash)), 300));
-const CATS = ["Arts & Play", "Arts & Play", "Theater", "Food & Drink", "Food & Drink", "Food & Drink", "Food & Drink", "Classes & Workshops", "Classes & Workshops", "Fitness & Outdoors", "Classes & Workshops", "Tours", "Music", "Comedy", "Comedy", "Comedy", "Film", "Film", "Film"];
-const FREE = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-const HOODS = ["Fitzrovia West & Soho", "City of London", "City of London", "Brick Lane North", "Shoreditch", "Haggerston West & Kingsland Basin", "West Green & St Ann's", "Elephant & Castle", "Fitzrovia West & Soho", "West Norwood South", "Syon Green", "Strand, St James & Mayfair", "Wealdstone South", "Strand, St James & Mayfair", "Borough & Southwark Street", "Angel", "Strand, St James & Mayfair", "Strand, St James & Mayfair", "Walthamstow Market & South Grove"];
-const NEARBY = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // 1: an event in a nearby town (ingest/geo_scope.py), shown only with "Include nearby areas"
+const CATS = ["Arts & Play", "Arts & Play", "Theater", "Food & Drink", "Food & Drink", "Classes & Workshops", "Food & Drink", "Food & Drink", "Food & Drink", "Tours", "Food & Drink", "Classes & Workshops", "Fitness & Outdoors", "Classes & Workshops", "Classes & Workshops", "Classes & Workshops", "Tours", "Music", "Comedy", "Comedy", "Comedy", "Comedy", "Film", "Film"];
+const FREE = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+const HOODS = ["Fitzrovia West & Soho", "City of London", "City of London", "Shoreditch", "Brick Lane North", "Woodford Green", "Marylebone & Park Lane", "Greenwich & Deptford Creekside", "Haggerston West & Kingsland Basin", "City of London", "West Green & St Ann's", "Camberwell North", "West Norwood South", "Elephant & Castle", "Greenwich & Deptford Creekside", "Fitzrovia West & Soho", "Greenwich Town & Park", "Wealdstone South", "Strand, St James & Mayfair", "Fitzrovia West & Soho", "Borough & Southwark Street", "Angel", "Strand, St James & Mayfair", "Strand, St James & Mayfair"];
+const NEARBY = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // 1: an event in a nearby town (ingest/geo_scope.py), shown only with "Include nearby areas"
 function hoodShort(h){ var p = String(h || "").split("-"); return p.length >= 3 ? p[0].trim() : (h || ""); }  // display only (hood_short)
-const SRCS = ["universe", "venue", "venue", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite"];  // where each event is listed: "eventbrite", "luma" ... "venue" (its link's site, source_of)
+const SRCS = ["universe", "venue", "venue", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite"];  // where each event is listed: "eventbrite", "luma" ... "venue" (its link's site, source_of)
 const SRC_LABEL = {"eventbrite": "Eventbrite", "luma": "Luma", "ticketmaster": "Ticketmaster", "ticketweb": "TicketWeb", "universe": "Universe", "dice": "DICE", "nycparks": "NYC Parks", "geekswhodrink": "Geeks Who Drink", "venue": "Sitios de los locales"};
-const AREA_GROUP = ["Westminster", "City of London", "City of London", "Tower Hamlets", "Hackney", "Hackney", "Haringey", "Southwark", "Westminster", "Lambeth", "Hounslow", "Westminster", "Harrow", "Westminster", "Southwark", "Islington", "Westminster", "Westminster", "Waltham Forest"];  // each event's borough / region ("" = no neighbourhood)
-const AREA_ORDER = ["Westminster", "City of London", "Hackney", "Southwark", "Haringey", "Harrow", "Hounslow", "Islington", "Lambeth", "Tower Hamlets", "Waltham Forest", "Barking and Dagenham", "Barnet", "Bexley", "Brent", "Bromley", "Camden", "Croydon", "Ealing", "Enfield", "Greenwich", "Hammersmith and Fulham", "Havering", "Hillingdon", "Kensington and Chelsea", "Kingston upon Thames", "Lewisham", "Merton", "Newham", "Redbridge", "Richmond upon Thames", "Sutton", "Wandsworth", "Otros lugares"];
+const AREA_GROUP = ["Westminster", "City of London", "City of London", "Hackney", "Tower Hamlets", "Redbridge", "Westminster", "Greenwich", "Hackney", "City of London", "Haringey", "Southwark", "Lambeth", "Southwark", "Greenwich", "Westminster", "Greenwich", "Harrow", "Westminster", "Westminster", "Southwark", "Islington", "Westminster", "Westminster"];  // each event's borough / region ("" = no neighbourhood)
+const AREA_ORDER = ["Westminster", "City of London", "Greenwich", "Southwark", "Hackney", "Haringey", "Harrow", "Islington", "Lambeth", "Redbridge", "Tower Hamlets", "Barking and Dagenham", "Barnet", "Bexley", "Brent", "Bromley", "Camden", "Croydon", "Ealing", "Enfield", "Hammersmith and Fulham", "Havering", "Hillingdon", "Hounslow", "Kensington and Chelsea", "Kingston upon Thames", "Lewisham", "Merton", "Newham", "Richmond upon Thames", "Sutton", "Waltham Forest", "Wandsworth", "Otros lugares"];
 const TZ = "Europe/London";
-const STARTS = [0, 600, 1185, 1110, 1140, 1080, 1080, 1110, 1170, 480, 600, 660, 960, 1140, 1185, 1200, 1260, 1080, 1170];   // minutes since midnight, or null
-const ENDS = [null, null, null, 1230, 1320, 1200, 1410, 1230, null, 525, 720, 840, 1380, 1200, 1335, 1320, 1395, 1177, 1260];       // from end_time, or null (-> start + 2h)
+const STARTS = [0, 600, 1185, 1140, 1110, 660, 720, 780, 1080, 840, 1080, 1080, 480, 1110, 660, 1170, 540, 960, 1140, 1170, 1185, 1200, 1260, 1080];   // minutes since midnight, or null
+const ENDS = [null, null, null, 1320, 1230, 770, 780, 825, 1200, 1020, 1410, 1170, 525, 1230, 720, null, 660, 1380, 1200, 1290, 1335, 1320, 1395, 1177];       // from end_time, or null (-> start + 2h)
 const KEY = "tonight-picks-" + CITY + "-" + DATE;
 let picks = new Set(EDAYS ? EDAYS.flatMap(d => loadIds("tonight-picks-" + CITY + "-" + d)) : loadIds(KEY));
 function render() {
