@@ -1049,7 +1049,7 @@ return {profile: profile, hasSettings: hasSettings, exclude: exclude, score: sco
 /* Tonight taste: onboarding quiz, profile, personalized ranking */
 (function(){
 "use strict";
-var CATS_ALL = ["Music", "Arts & Play", "Sports", "Food & Drink", "Comedy", "Theater", "Film", "Classes & Workshops", "Tours", "Meetups & Mixers", "Fitness & Outdoors", "Talks", "Tech", "Trivia & Games"];
+var CATS_ALL = ["Arts & Play", "Sports", "Food & Drink", "Music", "Comedy", "Theater", "Film", "Classes & Workshops", "Tours", "Meetups & Mixers", "Fitness & Outdoors", "Talks", "Tech", "Trivia & Games"];
 var CITY = "la";
 var CITIES_ALL = ["nyc", "london", "la"];
 var TKEY = "tonight-taste";
@@ -1577,11 +1577,11 @@ document.addEventListener("DOMContentLoaded", function(){
 </div>
 <div class="filters">
 <input id="fq" type="search" placeholder="Busca eventos, lugares…" aria-label="Buscar eventos">
-<select id="fcat" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option value="Tours">Recorridos</option><option value="Sports">Deportes</option><option value="Music">Música</option><option value="Comedy">Comedia</option><option value="Trivia &amp; Games">Trivia y juegos</option><option value="Food &amp; Drink">Comida y bebida</option><option value="Film">Cine</option><option value="Classes &amp; Workshops">Clases y talleres</option><option value="Fitness &amp; Outdoors">Ejercicio y aire libre</option><option value="Talks">Charlas</option><option value="Meetups &amp; Mixers">Encuentros</option></select>
+<select id="fcat" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option value="Tours">Recorridos</option><option value="Sports">Deportes</option><option value="Music">Música</option><option value="Comedy">Comedia</option><option value="Trivia &amp; Games">Trivia y juegos</option><option value="Food &amp; Drink">Comida y bebida</option><option value="Film">Cine</option><option value="Fitness &amp; Outdoors">Ejercicio y aire libre</option><option value="Meetups &amp; Mixers">Encuentros</option><option value="Classes &amp; Workshops">Clases y talleres</option><option value="Talks">Charlas</option></select>
 <div class="seg" id="ftod">
 <button data-t="all" class="on">Cualquier hora</button><button data-t="morning">Mañana</button><button data-t="afternoon">Tarde</button><button data-t="evening">Noche</button>
 </div>
-<select id="fafter" autocomplete="off" aria-label="Empieza después de"><option value="">Empieza después de…</option><option value="540">9 AM</option><option value="720">12 PM</option><option value="900">3 PM</option><option value="1020">5 PM</option><option value="1080">6 PM</option><option value="1140">7 PM</option><option value="1200">8 PM</option><option value="1260">9 PM</option><option value="1320">10 PM</option><option value="1380">11 PM</option></select><select id="fbefore" autocomplete="off" aria-label="Empieza antes de"><option value="">Empieza antes de…</option><option value="540">9 AM</option><option value="720">12 PM</option><option value="900">3 PM</option><option value="1020">5 PM</option><option value="1080">6 PM</option><option value="1140">7 PM</option><option value="1200">8 PM</option><option value="1260">9 PM</option><option value="1320">10 PM</option><option value="1380">11 PM</option></select><select id="fhood" autocomplete="off" aria-label="Barrio"><option value="">Todos los barrios</option><option value="West Hollywood">West Hollywood (6)</option><option value="Beverly Grove">Beverly Grove (5)</option><option value="Hollywood">Hollywood (4)</option><option value="Inglewood">Inglewood (4)</option><option value="North Hollywood">North Hollywood (3)</option><option value="Silver Lake">Silver Lake (3)</option><option value="Fairfax">Fairfax (2)</option><option value="Los Feliz">Los Feliz (2)</option><option value="Mid-Wilshire">Mid-Wilshire (2)</option><option value="Westlake">Westlake (2)</option><option value="Chinatown">Chinatown (1)</option><option value="Downtown">Downtown (1)</option><option value="Eagle Rock">Eagle Rock (1)</option><option value="Echo Park">Echo Park (1)</option><option value="El Segundo">El Segundo (1)</option><option value="Exposition Park">Exposition Park (1)</option><option value="Glendale">Glendale (1)</option><option value="Hollywood Hills">Hollywood Hills (1)</option><option value="Hollywood Hills West">Hollywood Hills West (1)</option><option value="Manhattan Beach">Manhattan Beach (1)</option><option value="Northridge">Northridge (1)</option><option value="Santa Monica">Santa Monica (1)</option><option value="Sawtelle">Sawtelle (1)</option><option value="Sherman Oaks">Sherman Oaks (1)</option><option value="Temecula">Temecula (1)</option><option value="University Park">University Park (1)</option><option value="Venice">Venice (1)</option></select><select id="fsrc" autocomplete="off" aria-label="Fuente"><option value="">Todas las fuentes</option><option value="eventbrite">Eventbrite (20)</option><option value="geekswhodrink">Geeks Who Drink (4)</option><option value="ticketmaster">Ticketmaster (4)</option><option value="ticketweb">TicketWeb (3)</option><option value="luma">Luma (2)</option><option value="venue">Sitios de los locales (17)</option></select>
+<select id="fafter" autocomplete="off" aria-label="Empieza después de"><option value="">Empieza después de…</option><option value="540">9 AM</option><option value="720">12 PM</option><option value="900">3 PM</option><option value="1020">5 PM</option><option value="1080">6 PM</option><option value="1140">7 PM</option><option value="1200">8 PM</option><option value="1260">9 PM</option><option value="1320">10 PM</option><option value="1380">11 PM</option></select><select id="fbefore" autocomplete="off" aria-label="Empieza antes de"><option value="">Empieza antes de…</option><option value="540">9 AM</option><option value="720">12 PM</option><option value="900">3 PM</option><option value="1020">5 PM</option><option value="1080">6 PM</option><option value="1140">7 PM</option><option value="1200">8 PM</option><option value="1260">9 PM</option><option value="1320">10 PM</option><option value="1380">11 PM</option></select><select id="fhood" autocomplete="off" aria-label="Barrio"><option value="">Todos los barrios</option><option value="West Hollywood">West Hollywood (6)</option><option value="Beverly Grove">Beverly Grove (5)</option><option value="Hollywood">Hollywood (4)</option><option value="Inglewood">Inglewood (3)</option><option value="Fairfax">Fairfax (2)</option><option value="Los Feliz">Los Feliz (2)</option><option value="Mid-Wilshire">Mid-Wilshire (2)</option><option value="North Hollywood">North Hollywood (2)</option><option value="Silver Lake">Silver Lake (2)</option><option value="Westlake">Westlake (2)</option><option value="Chino Hills">Chino Hills (1)</option><option value="Downtown">Downtown (1)</option><option value="Eagle Rock">Eagle Rock (1)</option><option value="East Hollywood">East Hollywood (1)</option><option value="Echo Park">Echo Park (1)</option><option value="El Segundo">El Segundo (1)</option><option value="Exposition Park">Exposition Park (1)</option><option value="Glendale">Glendale (1)</option><option value="Griffith Park">Griffith Park (1)</option><option value="Hollywood Hills">Hollywood Hills (1)</option><option value="Hollywood Hills West">Hollywood Hills West (1)</option><option value="Manhattan Beach">Manhattan Beach (1)</option><option value="Northridge">Northridge (1)</option><option value="Santa Monica">Santa Monica (1)</option><option value="Sawtelle">Sawtelle (1)</option><option value="Sherman Oaks">Sherman Oaks (1)</option><option value="University Park">University Park (1)</option><option value="Venice">Venice (1)</option></select><select id="fsrc" autocomplete="off" aria-label="Fuente"><option value="">Todas las fuentes</option><option value="eventbrite">Eventbrite (19)</option><option value="ticketmaster">Ticketmaster (4)</option><option value="geekswhodrink">Geeks Who Drink (3)</option><option value="ticketweb">TicketWeb (3)</option><option value="luma">Luma (2)</option><option value="venue">Sitios de los locales (17)</option></select>
 <button class="fbtn" id="ffree" aria-pressed="false">Solo gratis</button>
 <span id="hiddenBar"><span id="hiddenN">0</span> ocultos · <button id="unhide">mostrarlos</button></span>
 <span id="resCount"></span>
@@ -1760,7 +1760,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <button class="cal-link going-btn" data-idx="9" aria-pressed="false">Voy</button><span class="going-count" data-idx="9" hidden></span><button class="cal-link regular-btn" data-series="626fda1c36" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="9">Reportar un problema</button>
 </div>
 </div>
-<div class="mlt"><span>More like this:</span><a href="#e-eb57f41e">Trivia Night at The Red Lion Tavern</a> <a href="#e-5a8070d7">Trivia Night at El Tejano Tex Mex</a> <a href="#e-65122565">Trivia Night at Brews Brothers</a></div></article>
+<div class="mlt"><span>More like this:</span><a href="#e-eb57f41e">Trivia Night at The Red Lion Tavern</a> <a href="#e-65122565">Trivia Night at Brews Brothers</a></div></article>
 <article class="event" id="e-eb57f41e" data-idx="10" data-eid="eb57f41e" data-name="Trivia Night at The Red Lion Tavern" data-series="8747c62e16" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="The Red Lion Tavern, Silver Lake" data-url="https://www.geekswhodrink.com/venues/597626299" data-weekly="1" data-lat="34.0992074" data-lng="-118.2589245">
 <button class="toggle" data-idx="10" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
 <button class="hide" data-idx="10" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
@@ -1778,28 +1778,10 @@ document.addEventListener("DOMContentLoaded", function(){
 <button class="cal-link going-btn" data-idx="10" aria-pressed="false">Voy</button><span class="going-count" data-idx="10" hidden></span><button class="cal-link regular-btn" data-series="8747c62e16" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="10">Reportar un problema</button>
 </div>
 </div>
-<div class="mlt"><span>More like this:</span><a href="#e-f95fae76">Trivia Night at Therapy at the Roar Room</a> <a href="#e-5a8070d7">Trivia Night at El Tejano Tex Mex</a> <a href="#e-65122565">Trivia Night at Brews Brothers</a></div></article>
-<article class="event" id="e-5a8070d7" data-idx="11" data-eid="5a8070d7" data-name="Trivia Night at El Tejano Tex Mex" data-series="d014ede9f9" data-start-local="2027-01-04T19:15:00" data-cal-start="20270105T031500Z" data-cal-end="20270105T051500Z" data-loc="El Tejano Tex Mex, North Hollywood" data-url="https://www.geekswhodrink.com/venues/844462918" data-lat="34.1646307" data-lng="-118.3732448">
+<div class="mlt"><span>More like this:</span><a href="#e-f95fae76">Trivia Night at Therapy at the Roar Room</a> <a href="#e-65122565">Trivia Night at Brews Brothers</a></div></article>
+<article class="event" id="e-65122565" data-idx="11" data-eid="65122565" data-name="Trivia Night at Brews Brothers" data-series="5f5557ab19" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="Brews Brothers, North Hollywood" data-url="https://www.geekswhodrink.com/venues/2549306044" data-weekly="1" data-lat="34.1640823" data-lng="-118.3738382">
 <button class="toggle" data-idx="11" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
 <button class="hide" data-idx="11" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">?</span></div>
-<div class="event-body">
-<h3><a href="https://www.geekswhodrink.com/venues/844462918">Trivia Night at El Tejano Tex Mex</a></h3>
-<div class="meta">7:15 PM · El Tejano Tex Mex, North Hollywood · ↻ Also on other days</div>
-<p>Weekly pub trivia hosted by Geeks Who Drink at El Tejano Tex Mex, 11122 W Magnolia Blvd North Hollywood, CA 91601. Teams of up to 6; all ages welcome, but check the venue&#x27;s own rules. Weekly event: check the venue page before you go.</p>
-<a class="tickets" href="https://www.geekswhodrink.com/venues/844462918">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Trivia%20Night%20at%20El%20Tejano%20Tex%20Mex&dates=20270105T031500Z/20270105T051500Z&details=Weekly%20pub%20trivia%20hosted%20by%20Geeks%20Who%20Drink%20at%20El%20Tejano%20Tex%20Mex%2C%2011122%20W%20Magnolia%20Blvd%20North%20Hollywood%2C%20CA%2091601.%20Teams%20of%20up%20to%206%3B%20all%20ages%20welcome%2C%20but%20check%20the%20venue%27s%20own%20rules.%20Weekly%20event%3A%20check%20the%20venue%20page%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//www.geekswhodrink.com/venues/844462918&location=El%20Tejano%20Tex%20Mex%2C%20North%20Hollywood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="11">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="11">Compartir</button>
-<button class="cal-link going-btn" data-idx="11" aria-pressed="false">Voy</button><span class="going-count" data-idx="11" hidden></span><button class="cal-link regular-btn" data-series="d014ede9f9" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="11">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-f95fae76">Trivia Night at Therapy at the Roar Room</a> <a href="#e-eb57f41e">Trivia Night at The Red Lion Tavern</a> <a href="#e-65122565">Trivia Night at Brews Brothers</a></div></article>
-<article class="event" id="e-65122565" data-idx="12" data-eid="65122565" data-name="Trivia Night at Brews Brothers" data-series="5f5557ab19" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="Brews Brothers, North Hollywood" data-url="https://www.geekswhodrink.com/venues/2549306044" data-weekly="1" data-lat="34.1640823" data-lng="-118.3738382">
-<button class="toggle" data-idx="12" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="12" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">?</span></div>
 <div class="event-body">
 <h3><a href="https://www.geekswhodrink.com/venues/2549306044">Trivia Night at Brews Brothers</a></h3>
@@ -1809,15 +1791,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Trivia%20Night%20at%20Brews%20Brothers&dates=20270105T020000Z/20270105T040000Z&details=Weekly%20pub%20trivia%20hosted%20by%20Geeks%20Who%20Drink%20at%20Brews%20Brothers%2C%205140%20Lankershim%20Blvd%20North%20Hollywood%2C%20CA%2091601.%20Teams%20of%20up%20to%206%3B%20all%20ages%20welcome%2C%20but%20check%20the%20venue%27s%20own%20rules.%20Weekly%20event%3A%20check%20the%20venue%20page%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//www.geekswhodrink.com/venues/2549306044&location=Brews%20Brothers%2C%20North%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="12">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="12">Compartir</button>
-<button class="cal-link going-btn" data-idx="12" aria-pressed="false">Voy</button><span class="going-count" data-idx="12" hidden></span><button class="cal-link regular-btn" data-series="5f5557ab19" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="12">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="11">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="11">Compartir</button>
+<button class="cal-link going-btn" data-idx="11" aria-pressed="false">Voy</button><span class="going-count" data-idx="11" hidden></span><button class="cal-link regular-btn" data-series="5f5557ab19" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="11">Reportar un problema</button>
 </div>
 </div>
-<div class="mlt"><span>More like this:</span><a href="#e-f95fae76">Trivia Night at Therapy at the Roar Room</a> <a href="#e-eb57f41e">Trivia Night at The Red Lion Tavern</a> <a href="#e-5a8070d7">Trivia Night at El Tejano Tex Mex</a></div></article>
-<article class="event" id="e-591f122e" data-idx="13" data-eid="591f122e" data-name="Dear Mama + Coffee" data-series="6ab1ae4d9a" data-start-local="2027-01-04T10:00:00" data-cal-start="20270104T180000Z" data-cal-end="20270104T200000Z" data-loc="8904 Reseda Blvd, Northridge" data-url="https://luma.com/03jjjjj9" data-lat="34.2321111" data-lng="-118.5358691">
-<button class="toggle" data-idx="13" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="13" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="mlt"><span>More like this:</span><a href="#e-f95fae76">Trivia Night at Therapy at the Roar Room</a> <a href="#e-eb57f41e">Trivia Night at The Red Lion Tavern</a></div></article>
+<article class="event" id="e-591f122e" data-idx="12" data-eid="591f122e" data-name="Dear Mama + Coffee" data-series="6ab1ae4d9a" data-start-local="2027-01-04T10:00:00" data-cal-start="20270104T180000Z" data-cal-end="20270104T200000Z" data-loc="8904 Reseda Blvd, Northridge" data-url="https://luma.com/03jjjjj9" data-lat="34.2321111" data-lng="-118.5358691">
+<button class="toggle" data-idx="12" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="12" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🍷</span></div>
 <div class="event-body"><span class="badge">Gratis</span>
 <h3><a href="https://luma.com/03jjjjj9">Dear Mama + Coffee</a></h3>
@@ -1827,15 +1809,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dear%20Mama%20%2B%20Coffee&dates=20270104T180000Z/20270104T200000Z&details=%20Tickets%20%26%20info%3A%20https%3A//luma.com/03jjjjj9&location=8904%20Reseda%20Blvd%2C%20Northridge" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="13">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="13">Compartir</button>
-<button class="cal-link going-btn" data-idx="13" aria-pressed="false">Voy</button><span class="going-count" data-idx="13" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="13">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="12">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="12">Compartir</button>
+<button class="cal-link going-btn" data-idx="12" aria-pressed="false">Voy</button><span class="going-count" data-idx="12" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="12">Reportar un problema</button>
 </div>
 </div>
 </article>
-<article class="event" id="e-8e04ac11" data-idx="14" data-eid="8e04ac11" data-name="Let’s Walk About It!" data-series="16f49fbc56" data-start-local="2027-01-04T14:00:00" data-cal-start="20270104T220000Z" data-cal-end="20270105T000000Z" data-loc="The KINN, Venice" data-url="https://luma.com/LetsWalkAboutItJan4" data-lat="33.9891503" data-lng="-118.4722678">
-<button class="toggle" data-idx="14" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="14" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-8e04ac11" data-idx="13" data-eid="8e04ac11" data-name="Let’s Walk About It!" data-series="16f49fbc56" data-start-local="2027-01-04T14:00:00" data-cal-start="20270104T220000Z" data-cal-end="20270105T000000Z" data-loc="The KINN, Venice" data-url="https://luma.com/LetsWalkAboutItJan4" data-lat="33.9891503" data-lng="-118.4722678">
+<button class="toggle" data-idx="13" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="13" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">➜</span></div>
 <div class="event-body"><span class="badge">Gratis</span>
 <h3><a href="https://luma.com/LetsWalkAboutItJan4">Let’s Walk About It!</a></h3>
@@ -1845,15 +1827,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Let%E2%80%99s%20Walk%20About%20It%21&dates=20270104T220000Z/20270105T000000Z&details=The%20KINN%20is%20a%20member-only%20workclub%20for%20entrepreneurs%2C%20operators%2C%20and%20visionaries%2C%20building%20what%20matters.%20Located%20in%20Venice%2C%20CA.%20Tickets%20%26%20info%3A%20https%3A//luma.com/LetsWalkAboutItJan4&location=The%20KINN%2C%20Venice" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="14">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="14">Compartir</button>
-<button class="cal-link going-btn" data-idx="14" aria-pressed="false">Voy</button><span class="going-count" data-idx="14" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="14">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="13">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="13">Compartir</button>
+<button class="cal-link going-btn" data-idx="13" aria-pressed="false">Voy</button><span class="going-count" data-idx="13" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="13">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-84a7df74">SoFi Stadium Tours</a> <a href="#e-13ed5842">Los Angeles Coliseum Historic Tours</a> <a href="#e-105d1a01">Dolby Theatre Guided Tour</a></div></article>
-<article class="event" id="e-0c4466b2" data-idx="15" data-eid="0c4466b2" data-name="Minotaur / Loveless" data-series="295cdcccb1" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Aero Theatre, Santa Monica" data-url="https://www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/" data-lat="34.0319" data-lng="-118.4953">
-<button class="toggle" data-idx="15" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="15" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-0c4466b2" data-idx="14" data-eid="0c4466b2" data-name="Minotaur / Loveless" data-series="295cdcccb1" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Aero Theatre, Santa Monica" data-url="https://www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/" data-lat="34.0319" data-lng="-118.4953">
+<button class="toggle" data-idx="14" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="14" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/">Minotaur / Loveless</a></h3>
@@ -1863,15 +1845,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minotaur%20/%20Loveless&dates=20270105T033000Z/20270105T053000Z&details=Q%26A%20with%20filmmaker%20Andrey%20Zvyagintsev%2C%20co-screewriter%20Simon%20Lyashenko%20and%20production%20designers%20Andrey%20Ponkratov%20and%20Masha%20Slavina%2010th%20Anniversary%20of%20LOVELESS.%20Showtimes%20today%3A%207%3A30%20PM.%20Tickets%20%26%20info%3A%20https%3A//www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/&location=Aero%20Theatre%2C%20Santa%20Monica" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="15">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="15">Compartir</button>
-<button class="cal-link going-btn" data-idx="15" aria-pressed="false">Voy</button><span class="going-count" data-idx="15" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="15">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="14">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="14">Compartir</button>
+<button class="cal-link going-btn" data-idx="14" aria-pressed="false">Voy</button><span class="going-count" data-idx="14" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="14">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a> <a href="#e-963d26bc">The Further Mis-Adventures of Cliff Booth</a></div></article>
-<article class="event" id="e-4667d511" data-idx="16" data-eid="4667d511" data-name="The Mist" data-series="6b8c2df822" data-start-local="2027-01-04T22:00:00" data-cal-start="20270105T060000Z" data-cal-end="20270105T080000Z" data-loc="Los Feliz 3, Los Feliz" data-url="https://www.americancinematheque.com/now-showing/the-mist-01-04-2027/" data-lat="34.1044" data-lng="-118.2916">
-<button class="toggle" data-idx="16" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="16" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-4667d511" data-idx="15" data-eid="4667d511" data-name="The Mist" data-series="6b8c2df822" data-start-local="2027-01-04T22:00:00" data-cal-start="20270105T060000Z" data-cal-end="20270105T080000Z" data-loc="Los Feliz 3, Los Feliz" data-url="https://www.americancinematheque.com/now-showing/the-mist-01-04-2027/" data-lat="34.1044" data-lng="-118.2916">
+<button class="toggle" data-idx="15" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="15" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.americancinematheque.com/now-showing/the-mist-01-04-2027/">The Mist</a></h3>
@@ -1881,15 +1863,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Mist&dates=20270105T060000Z/20270105T080000Z&details=%27You%20Can%27t%20See%20Everything%27.%20Showtimes%20today%3A%2010%3A00%20PM.%20Tickets%20%26%20info%3A%20https%3A//www.americancinematheque.com/now-showing/the-mist-01-04-2027/&location=Los%20Feliz%203%2C%20Los%20Feliz" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="16">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="16">Compartir</button>
-<button class="cal-link going-btn" data-idx="16" aria-pressed="false">Voy</button><span class="going-count" data-idx="16" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="16">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="15">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="15">Compartir</button>
+<button class="cal-link going-btn" data-idx="15" aria-pressed="false">Voy</button><span class="going-count" data-idx="15" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="15">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a> <a href="#e-963d26bc">The Further Mis-Adventures of Cliff Booth</a></div></article>
-<article class="event" id="e-ad0c8948" data-idx="17" data-eid="ad0c8948" data-name="Cinematic Void Presents COLD EYES OF FEAR" data-series="1b96894600" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Los Feliz 3, Los Feliz" data-url="https://www.americancinematheque.com/now-showing/cinematic-void-presents-cold-eyes-of-fear-01-04-2027/" data-lat="34.1044" data-lng="-118.2916">
-<button class="toggle" data-idx="17" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="17" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-ad0c8948" data-idx="16" data-eid="ad0c8948" data-name="Cinematic Void Presents COLD EYES OF FEAR" data-series="1b96894600" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Los Feliz 3, Los Feliz" data-url="https://www.americancinematheque.com/now-showing/cinematic-void-presents-cold-eyes-of-fear-01-04-2027/" data-lat="34.1044" data-lng="-118.2916">
+<button class="toggle" data-idx="16" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="16" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.americancinematheque.com/now-showing/cinematic-void-presents-cold-eyes-of-fear-01-04-2027/">Cinematic Void Presents COLD EYES OF FEAR</a></h3>
@@ -1899,15 +1881,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cinematic%20Void%20Presents%20COLD%20EYES%20OF%20FEAR&dates=20270105T030000Z/20270105T050000Z&details=Rare%20IB%20TECH%20print%20courtesy%20of%20Brian%20Darwas%2055th%20Anniversary%20%27Cinematic%20Void%27.%20Showtimes%20today%3A%207%3A00%20PM.%20Tickets%20%26%20info%3A%20https%3A//www.americancinematheque.com/now-showing/cinematic-void-presents-cold-eyes-of-fear-01-04-2027/&location=Los%20Feliz%203%2C%20Los%20Feliz" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="17">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="17">Compartir</button>
-<button class="cal-link going-btn" data-idx="17" aria-pressed="false">Voy</button><span class="going-count" data-idx="17" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="17">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="16">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="16">Compartir</button>
+<button class="cal-link going-btn" data-idx="16" aria-pressed="false">Voy</button><span class="going-count" data-idx="16" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="16">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-963d26bc">The Further Mis-Adventures of Cliff Booth</a></div></article>
-<article class="event" id="e-01fba6b0" data-idx="18" data-eid="01fba6b0" data-name="Superbloom Comedy" data-series="2765e0700e" data-start-local="2027-01-04T20:30:00" data-cal-start="20270105T043000Z" data-cal-end="20270105T063000Z" data-loc="The Elysian Theater, Echo Park" data-url="https://calendar.elysiantheater.com/shows/superbloom-comedy-january-04-2027-819217" data-weekly="1" data-lat="34.098" data-lng="-118.2481">
-<button class="toggle" data-idx="18" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="18" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-01fba6b0" data-idx="17" data-eid="01fba6b0" data-name="Superbloom Comedy" data-series="2765e0700e" data-start-local="2027-01-04T20:30:00" data-cal-start="20270105T043000Z" data-cal-end="20270105T063000Z" data-loc="The Elysian Theater, Echo Park" data-url="https://calendar.elysiantheater.com/shows/superbloom-comedy-january-04-2027-819217" data-weekly="1" data-lat="34.098" data-lng="-118.2481">
+<button class="toggle" data-idx="17" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="17" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://calendar.elysiantheater.com/shows/superbloom-comedy-january-04-2027-819217">Superbloom Comedy</a></h3>
@@ -1917,15 +1899,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Superbloom%20Comedy&dates=20270105T043000Z/20270105T063000Z&details=The%20Vault%20at%20the%20Elysian%20Theater.%208%3A15%20PM%20doors%20%C2%B7%208%3A30%20PM%20show.%20Tickets%20%26%20info%3A%20https%3A//calendar.elysiantheater.com/shows/superbloom-comedy-january-04-2027-819217&location=The%20Elysian%20Theater%2C%20Echo%20Park&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="18">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="18">Compartir</button>
-<button class="cal-link going-btn" data-idx="18" aria-pressed="false">Voy</button><span class="going-count" data-idx="18" hidden></span><button class="cal-link regular-btn" data-series="2765e0700e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="18">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="17">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="17">Compartir</button>
+<button class="cal-link going-btn" data-idx="17" aria-pressed="false">Voy</button><span class="going-count" data-idx="17" hidden></span><button class="cal-link regular-btn" data-series="2765e0700e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="17">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-fb5891d8" data-idx="19" data-eid="fb5891d8" data-name="Monday Potluck Hosted by Jeremiah Watkins" data-series="2ed073a95a" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4712/2027-01-04t180000-0800-monday-potluck" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="19" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="19" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-fb5891d8" data-idx="18" data-eid="fb5891d8" data-name="Monday Potluck Hosted by Jeremiah Watkins" data-series="2ed073a95a" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4712/2027-01-04t180000-0800-monday-potluck" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="18" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="18" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/4712/2027-01-04t180000-0800-monday-potluck">Monday Potluck Hosted by Jeremiah Watkins</a></h3>
@@ -1935,15 +1917,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Monday%20Potluck%20Hosted%20by%20Jeremiah%20Watkins&dates=20270105T020000Z/20270105T040000Z&details=Lineup%3A%20Jeremiah%20Watkins.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/4712/2027-01-04t180000-0800-monday-potluck&location=The%20Comedy%20Store%20%28Original%20Room%29%2C%20West%20Hollywood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="19">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="19">Compartir</button>
-<button class="cal-link going-btn" data-idx="19" aria-pressed="false">Voy</button><span class="going-count" data-idx="19" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="19">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="18">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="18">Compartir</button>
+<button class="cal-link going-btn" data-idx="18" aria-pressed="false">Voy</button><span class="going-count" data-idx="18" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="18">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-09bd85cd" data-idx="20" data-eid="09bd85cd" data-name="Potluck: Friends &amp; Family" data-series="0202527a94" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4713/2027-01-04t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="20" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="20" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-09bd85cd" data-idx="19" data-eid="09bd85cd" data-name="Potluck: Friends &amp; Family" data-series="0202527a94" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4713/2027-01-04t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="19" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="19" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/4713/2027-01-04t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests">Potluck: Friends &amp; Family</a></h3>
@@ -1953,15 +1935,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Potluck%3A%20Friends%20%26%20Family&dates=20270105T030000Z/20270105T050000Z&details=Lineup%3A%20Jeremiah%20Watkins.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/4713/2027-01-04t190000-0800-potluck-friends-family-with-40-comics-huge-surprise-guests&location=The%20Comedy%20Store%20%28Original%20Room%29%2C%20West%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="20">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="20">Compartir</button>
-<button class="cal-link going-btn" data-idx="20" aria-pressed="false">Voy</button><span class="going-count" data-idx="20" hidden></span><button class="cal-link regular-btn" data-series="0202527a94" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="20">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="19">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="19">Compartir</button>
+<button class="cal-link going-btn" data-idx="19" aria-pressed="false">Voy</button><span class="going-count" data-idx="19" hidden></span><button class="cal-link regular-btn" data-series="0202527a94" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="19">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-8fdec2bc" data-idx="21" data-eid="8fdec2bc" data-name="Comedian CP" data-series="09acd0a33b" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="The Comedy Store (Belly Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/5176/2027-01-04t193000-0800-comedian-cp" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="21" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="21" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-8fdec2bc" data-idx="20" data-eid="8fdec2bc" data-name="Comedian CP" data-series="09acd0a33b" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="The Comedy Store (Belly Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/5176/2027-01-04t193000-0800-comedian-cp" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="20" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="20" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/5176/2027-01-04t193000-0800-comedian-cp">Comedian CP</a></h3>
@@ -1971,15 +1953,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Comedian%20CP&dates=20270105T033000Z/20270105T053000Z&details=Lineup%3A%20Chris%20%E2%80%9CComedian%20CP%E2%80%9D%20Powell.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/5176/2027-01-04t193000-0800-comedian-cp&location=The%20Comedy%20Store%20%28Belly%20Room%29%2C%20West%20Hollywood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="21">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="21">Compartir</button>
-<button class="cal-link going-btn" data-idx="21" aria-pressed="false">Voy</button><span class="going-count" data-idx="21" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="21">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="20">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="20">Compartir</button>
+<button class="cal-link going-btn" data-idx="20" aria-pressed="false">Voy</button><span class="going-count" data-idx="20" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="20">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-95161cb2" data-idx="22" data-eid="95161cb2" data-name="The Comedy Store Presents..." data-series="5e79888c4c" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="The Comedy Store (Main Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4804/2027-01-04t200000-0800-the-comedy-store-presents" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="22" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="22" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-95161cb2" data-idx="21" data-eid="95161cb2" data-name="The Comedy Store Presents..." data-series="5e79888c4c" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="The Comedy Store (Main Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4804/2027-01-04t200000-0800-the-comedy-store-presents" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="21" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="21" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/4804/2027-01-04t200000-0800-the-comedy-store-presents">The Comedy Store Presents...</a></h3>
@@ -1989,15 +1971,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Comedy%20Store%20Presents...&dates=20270105T040000Z/20270105T060000Z&details=Lineup%3A%20David%20Spade%2C%20Iliza%20Shlesinger%2C%20Jay%20Leno%2C%20Andrew%20Santino%2C%20Alfred%20Robles.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/4804/2027-01-04t200000-0800-the-comedy-store-presents&location=The%20Comedy%20Store%20%28Main%20Room%29%2C%20West%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="22">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="22">Compartir</button>
-<button class="cal-link going-btn" data-idx="22" aria-pressed="false">Voy</button><span class="going-count" data-idx="22" hidden></span><button class="cal-link regular-btn" data-series="5e79888c4c" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="22">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="21">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="21">Compartir</button>
+<button class="cal-link going-btn" data-idx="21" aria-pressed="false">Voy</button><span class="going-count" data-idx="21" hidden></span><button class="cal-link regular-btn" data-series="5e79888c4c" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="21">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-848bd8ea" data-idx="23" data-eid="848bd8ea" data-name="First Draft Hosted by Frazer Smith" data-series="65bcc9cc7b" data-start-local="2027-01-04T21:30:00" data-cal-start="20270105T053000Z" data-cal-end="20270105T073000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4714/2027-01-04t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="23" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="23" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-848bd8ea" data-idx="22" data-eid="848bd8ea" data-name="First Draft Hosted by Frazer Smith" data-series="65bcc9cc7b" data-start-local="2027-01-04T21:30:00" data-cal-start="20270105T053000Z" data-cal-end="20270105T073000Z" data-loc="The Comedy Store (Original Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4714/2027-01-04t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="22" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="22" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/4714/2027-01-04t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith">First Draft Hosted by Frazer Smith</a></h3>
@@ -2007,15 +1989,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=First%20Draft%20Hosted%20by%20Frazer%20Smith&dates=20270105T053000Z/20270105T073000Z&details=Lineup%3A%20Frazer%20Smith.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/4714/2027-01-04t213000-0800-potluck-pop-ins-continued-hosted-by-frazer-smith&location=The%20Comedy%20Store%20%28Original%20Room%29%2C%20West%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="23">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="23">Compartir</button>
-<button class="cal-link going-btn" data-idx="23" aria-pressed="false">Voy</button><span class="going-count" data-idx="23" hidden></span><button class="cal-link regular-btn" data-series="65bcc9cc7b" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="23">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="22">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="22">Compartir</button>
+<button class="cal-link going-btn" data-idx="22" aria-pressed="false">Voy</button><span class="going-count" data-idx="22" hidden></span><button class="cal-link regular-btn" data-series="65bcc9cc7b" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="22">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-8819f4d6" data-idx="24" data-eid="8819f4d6" data-name="The Ding Dong Show" data-series="42b7519c73" data-start-local="2027-01-04T21:30:00" data-cal-start="20270105T053000Z" data-cal-end="20270105T073000Z" data-loc="The Comedy Store (Belly Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4715/2027-01-04t213000-0800-the-ding-dong-show-with-don-barris" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
-<button class="toggle" data-idx="24" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="24" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-8819f4d6" data-idx="23" data-eid="8819f4d6" data-name="The Ding Dong Show" data-series="42b7519c73" data-start-local="2027-01-04T21:30:00" data-cal-start="20270105T053000Z" data-cal-end="20270105T073000Z" data-loc="The Comedy Store (Belly Room), West Hollywood" data-url="https://thecomedystore.com/calendar/show/4715/2027-01-04t213000-0800-the-ding-dong-show-with-don-barris" data-weekly="1" data-lat="34.0952" data-lng="-118.374">
+<button class="toggle" data-idx="23" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="23" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://thecomedystore.com/calendar/show/4715/2027-01-04t213000-0800-the-ding-dong-show-with-don-barris">The Ding Dong Show</a></h3>
@@ -2025,33 +2007,33 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Ding%20Dong%20Show&dates=20270105T053000Z/20270105T073000Z&details=Lineup%3A%20Don%20Barris.%20Lineups%20change%3B%20check%20before%20you%20go.%20Tickets%20%26%20info%3A%20https%3A//thecomedystore.com/calendar/show/4715/2027-01-04t213000-0800-the-ding-dong-show-with-don-barris&location=The%20Comedy%20Store%20%28Belly%20Room%29%2C%20West%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="24">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="24">Compartir</button>
-<button class="cal-link going-btn" data-idx="24" aria-pressed="false">Voy</button><span class="going-count" data-idx="24" hidden></span><button class="cal-link regular-btn" data-series="42b7519c73" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="24">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="23">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="23">Compartir</button>
+<button class="cal-link going-btn" data-idx="23" aria-pressed="false">Voy</button><span class="going-count" data-idx="23" hidden></span><button class="cal-link regular-btn" data-series="42b7519c73" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="23">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-963d26bc" data-idx="25" data-eid="963d26bc" data-name="The Further Mis-Adventures of Cliff Booth" data-series="9cce0b670e" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="New Beverly Cinema, Fairfax" data-url="https://thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/" data-lat="34.0764" data-lng="-118.3457">
-<button class="toggle" data-idx="25" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="25" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-963d26bc" data-idx="24" data-eid="963d26bc" data-name="The Further Mis-Adventures of Cliff Booth" data-series="9cce0b670e" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="New Beverly Cinema, Fairfax" data-url="https://thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/" data-lat="34.0764" data-lng="-118.3457">
+<button class="toggle" data-idx="24" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="24" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/">The Further Mis-Adventures of Cliff Booth</a></h3>
-<div class="meta">7:30 PM · New Beverly Cinema, Fairfax · ↻ Also on other days</div>
+<div class="meta">7:30 PM · New Beverly Cinema, Fairfax · ↻ Most days</div>
 <p>Showtimes today: 7:30 PM.</p>
 <a class="tickets" href="https://thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/">Boletos e info →</a>
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Further%20Mis-Adventures%20of%20Cliff%20Booth&dates=20270105T033000Z/20270105T053000Z&details=Showtimes%20today%3A%207%3A30%20PM.%20Tickets%20%26%20info%3A%20https%3A//thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/&location=New%20Beverly%20Cinema%2C%20Fairfax" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="25">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="25">Compartir</button>
-<button class="cal-link going-btn" data-idx="25" aria-pressed="false">Voy</button><span class="going-count" data-idx="25" hidden></span><button class="cal-link regular-btn" data-series="9cce0b670e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="25">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="24">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="24">Compartir</button>
+<button class="cal-link going-btn" data-idx="24" aria-pressed="false">Voy</button><span class="going-count" data-idx="24" hidden></span><button class="cal-link regular-btn" data-series="9cce0b670e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="24">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
-<article class="event" id="e-ac431393" data-idx="26" data-eid="ac431393" data-name="Fiddler on the Roof" data-series="e7200e7550" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Academy Museum (David Geffen Theater), Mid-Wilshire" data-url="https://tickets.academymuseum.org/events/01a19e0c-3088-577f-28a8-2d7ebe7f3b52" data-lat="34.0638" data-lng="-118.3608">
-<button class="toggle" data-idx="26" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="26" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-ac431393" data-idx="25" data-eid="ac431393" data-name="Fiddler on the Roof" data-series="e7200e7550" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Academy Museum (David Geffen Theater), Mid-Wilshire" data-url="https://tickets.academymuseum.org/events/01a19e0c-3088-577f-28a8-2d7ebe7f3b52" data-lat="34.0638" data-lng="-118.3608">
+<button class="toggle" data-idx="25" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="25" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://tickets.academymuseum.org/events/01a19e0c-3088-577f-28a8-2d7ebe7f3b52">Fiddler on the Roof</a></h3>
@@ -2061,15 +2043,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiddler%20on%20the%20Roof&dates=20270105T030000Z/20270105T050000Z&details=Showtimes%20today%3A%207%3A00%20PM.%20Tickets%20%26%20info%3A%20https%3A//tickets.academymuseum.org/events/01a19e0c-3088-577f-28a8-2d7ebe7f3b52&location=Academy%20Museum%20%28David%20Geffen%20Theater%29%2C%20Mid-Wilshire" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="26">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="26">Compartir</button>
-<button class="cal-link going-btn" data-idx="26" aria-pressed="false">Voy</button><span class="going-count" data-idx="26" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="26">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="25">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="25">Compartir</button>
+<button class="cal-link going-btn" data-idx="25" aria-pressed="false">Voy</button><span class="going-count" data-idx="25" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="25">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
-<article class="event" id="e-882613f1" data-idx="27" data-eid="882613f1" data-name="Minotaur" data-series="bb7b19555e" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Vidiots, Eagle Rock" data-url="https://vidiotsfoundation.org/movies/minotaur/" data-lat="34.1349" data-lng="-118.2151">
-<button class="toggle" data-idx="27" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="27" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-882613f1" data-idx="26" data-eid="882613f1" data-name="Minotaur" data-series="bb7b19555e" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Vidiots, Eagle Rock" data-url="https://vidiotsfoundation.org/movies/minotaur/" data-lat="34.1349" data-lng="-118.2151">
+<button class="toggle" data-idx="26" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="26" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://vidiotsfoundation.org/movies/minotaur/">Minotaur</a></h3>
@@ -2079,15 +2061,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minotaur&dates=20270105T033000Z/20270105T053000Z&details=Part%20of%20Additional%20Shows%2C%20In%20the%20MUBI%20Microcinema.%20Showtimes%20today%3A%207%3A30%20PM.%20Tickets%20%26%20info%3A%20https%3A//vidiotsfoundation.org/movies/minotaur/&location=Vidiots%2C%20Eagle%20Rock" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="27">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="27">Compartir</button>
-<button class="cal-link going-btn" data-idx="27" aria-pressed="false">Voy</button><span class="going-count" data-idx="27" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="27">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="26">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="26">Compartir</button>
+<button class="cal-link going-btn" data-idx="26" aria-pressed="false">Voy</button><span class="going-count" data-idx="26" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="26">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
-<article class="event" id="e-652a8f17" data-idx="28" data-eid="652a8f17" data-name="Will Duncan Strikes Out Special Screening" data-series="f8aafb5ffd" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Brain Dead Studios, Fairfax" data-url="https://studios.wearebraindead.com/2027-01-04" data-lat="34.082" data-lng="-118.3616">
-<button class="toggle" data-idx="28" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="28" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-652a8f17" data-idx="27" data-eid="652a8f17" data-name="Will Duncan Strikes Out Special Screening" data-series="f8aafb5ffd" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Brain Dead Studios, Fairfax" data-url="https://studios.wearebraindead.com/2027-01-04" data-lat="34.082" data-lng="-118.3616">
+<button class="toggle" data-idx="27" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="27" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://studios.wearebraindead.com/2027-01-04">Will Duncan Strikes Out Special Screening</a></h3>
@@ -2097,15 +2079,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Will%20Duncan%20Strikes%20Out%20Special%20Screening&dates=20270105T030000Z/20270105T050000Z&details=Showtimes%20today%3A%207%3A00%20PM.%20Tickets%20%26%20info%3A%20https%3A//studios.wearebraindead.com/2027-01-04&location=Brain%20Dead%20Studios%2C%20Fairfax" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="28">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="28">Compartir</button>
-<button class="cal-link going-btn" data-idx="28" aria-pressed="false">Voy</button><span class="going-count" data-idx="28" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="28">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="27">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="27">Compartir</button>
+<button class="cal-link going-btn" data-idx="27" aria-pressed="false">Voy</button><span class="going-count" data-idx="27" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="27">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
-<article class="event" id="e-dfca4eef" data-idx="29" data-eid="dfca4eef" data-name="Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!" data-series="62f6672616" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Dynasty Typewriter, Westlake" data-url="https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec" data-lat="34.0605" data-lng="-118.2806">
-<button class="toggle" data-idx="29" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="29" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-dfca4eef" data-idx="28" data-eid="dfca4eef" data-name="Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!" data-series="62f6672616" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="Dynasty Typewriter, Westlake" data-url="https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec" data-lat="34.0605" data-lng="-118.2806">
+<button class="toggle" data-idx="28" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="28" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec">Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!</a></h3>
@@ -2115,105 +2097,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Benson%20Movie%20Interruption%3A%20Your%20Choice%20ft%20Jonathan%20Mangum%2C%20Bryan%20Fuller%20and%20Martha%20Kelly%21&dates=20270105T030000Z/20270105T050000Z&details=Doors%206%3A00%20pm%2C%20show%207%3A00%20PM.%20Tickets%20%26%20info%3A%20https%3A//calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec&location=Dynasty%20Typewriter%2C%20Westlake" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="29">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="29">Compartir</button>
-<button class="cal-link going-btn" data-idx="29" aria-pressed="false">Voy</button><span class="going-count" data-idx="29" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="29">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="28">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="28">Compartir</button>
+<button class="cal-link going-btn" data-idx="28" aria-pressed="false">Voy</button><span class="going-count" data-idx="28" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="28">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-134e07c0" data-idx="30" data-eid="134e07c0" data-name="MONDAY MIC CHECK | Karaoke + DJ + Artist" data-series="c8c7ac66f4" data-start-local="2027-01-04T21:00:00" data-cal-start="20270105T050000Z" data-cal-end="20270105T070000Z" data-loc="Sunset RoofTop, Hollywood" data-url="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825" data-weekly="1" data-lat="34.0984744" data-lng="-118.3220284">
-<button class="toggle" data-idx="30" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="30" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">♪</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825">MONDAY MIC CHECK | Karaoke + DJ + Artist</a></h3>
-<div class="meta">9:00 PM · Sunset RoofTop, Hollywood · ↻ Every Monday</div>
-<p>Monday nights in Hollywood just got louder with! @THEKIDPONYBOY</p>
-<a class="tickets" href="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=MONDAY%20MIC%20CHECK%20%7C%20Karaoke%20%2B%20DJ%20%2B%20Artist&dates=20270105T050000Z/20270105T070000Z&details=Monday%20nights%20in%20Hollywood%20just%20got%20louder%20with%21%20%40THEKIDPONYBOY%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825&location=Sunset%20RoofTop%2C%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="30">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="30">Compartir</button>
-<button class="cal-link going-btn" data-idx="30" aria-pressed="false">Voy</button><span class="going-count" data-idx="30" hidden></span><button class="cal-link regular-btn" data-series="c8c7ac66f4" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="30">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-1f1517d1">Azar Lawrence Salutes John Coltrane Featuring The Azar Lawrence Experience</a></div></article>
-<article class="event" id="e-aabe9fb3" data-idx="31" data-eid="aabe9fb3" data-name="Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™" data-series="b6e8866efe" data-start-local="2027-01-04T11:00:00" data-cal-start="20270104T190000Z" data-cal-end="20270104T210000Z" data-loc="Location provided after booking, Inglewood" data-url="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770" data-lat="33.9634043" data-lng="-118.3263098">
-<button class="toggle" data-idx="31" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="31" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a></h3>
-<div class="meta">11:00 AM – 2:00 PM · Location provided after booking, Inglewood</div>
-<p></p>
-<a class="tickets" href="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Italian%20Steakhouse%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270104T190000Z/20270104T210000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770&location=Location%20provided%20after%20booking%2C%20Inglewood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="31">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="31">Compartir</button>
-<button class="cal-link going-btn" data-idx="31" aria-pressed="false">Voy</button><span class="going-count" data-idx="31" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="31">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-7d2c5a85">Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
-<article class="event" id="e-d761cecc" data-idx="32" data-eid="d761cecc" data-name="Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™" data-series="7879054386" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="Location provided after booking, Mid-Wilshire" data-url="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146" data-lat="34.0661214" data-lng="-118.348881">
-<button class="toggle" data-idx="32" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="32" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a></h3>
-<div class="meta">6:00 PM – 8:30 PM · Location provided after booking, Mid-Wilshire · ↻ Also on other days</div>
-<p></p>
-<a class="tickets" href="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pizza%20With%20Pizzazz%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270105T020000Z/20270105T040000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146&location=Location%20provided%20after%20booking%2C%20Mid-Wilshire" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="32">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="32">Compartir</button>
-<button class="cal-link going-btn" data-idx="32" aria-pressed="false">Voy</button><span class="going-count" data-idx="32" hidden></span><button class="cal-link regular-btn" data-series="7879054386" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="32">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-7d2c5a85">Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
-<article class="event" id="e-116a0704" data-idx="33" data-eid="116a0704" data-name="Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™" data-series="4246f53248" data-start-local="2027-01-04T11:00:00" data-cal-start="20270104T190000Z" data-cal-end="20270104T210000Z" data-loc="Location provided after booking, Inglewood" data-url="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707" data-lat="33.9634043" data-lng="-118.3263098">
-<button class="toggle" data-idx="33" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="33" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></h3>
-<div class="meta">11:00 AM – 2:00 PM · Location provided after booking, Inglewood</div>
-<p></p>
-<a class="tickets" href="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rustic%20Southern%20Italian%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270104T190000Z/20270104T210000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707&location=Location%20provided%20after%20booking%2C%20Inglewood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="33">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="33">Compartir</button>
-<button class="cal-link going-btn" data-idx="33" aria-pressed="false">Voy</button><span class="going-count" data-idx="33" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="33">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-7d2c5a85">Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
-<article class="event" id="e-7d2c5a85" data-idx="34" data-eid="7d2c5a85" data-name="Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal™" data-series="f8e44ad216" data-start-local="2027-01-04T11:00:00" data-cal-start="20270104T190000Z" data-cal-end="20270104T210000Z" data-loc="Location provided after booking, Inglewood" data-url="https://www.eventbrite.com/e/make-pasta-with-your-honey-cooking-class-in-los-angeles-cozymealtm-tickets-2003236313740" data-lat="33.9634043" data-lng="-118.3263098">
-<button class="toggle" data-idx="34" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="34" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/make-pasta-with-your-honey-cooking-class-in-los-angeles-cozymealtm-tickets-2003236313740">Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal™</a></h3>
-<div class="meta">11:00 AM – 2:00 PM · Location provided after booking, Inglewood</div>
-<p></p>
-<a class="tickets" href="https://www.eventbrite.com/e/make-pasta-with-your-honey-cooking-class-in-los-angeles-cozymealtm-tickets-2003236313740">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Make%20Pasta%20With%20Your%20Honey%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270104T190000Z/20270104T210000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/make-pasta-with-your-honey-cooking-class-in-los-angeles-cozymealtm-tickets-2003236313740&location=Location%20provided%20after%20booking%2C%20Inglewood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="34">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="34">Compartir</button>
-<button class="cal-link going-btn" data-idx="34" aria-pressed="false">Voy</button><span class="going-count" data-idx="34" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="34">Reportar un problema</button>
-</div>
-</div>
-<div class="mlt"><span>More like this:</span><a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
-<article class="event" id="e-c09b9b62" data-idx="35" data-eid="c09b9b62" data-name="Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA" data-series="410db77b5e" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Laughing Frog Yoga, Sawtelle" data-url="https://www.eventbrite.com/e/soundbath-deep-stretch-yin-santa-monica-brentwood-west-la-tickets-734987205517" data-weekly="1" data-lat="34.0401794" data-lng="-118.46504959999999">
-<button class="toggle" data-idx="35" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="35" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-c09b9b62" data-idx="29" data-eid="c09b9b62" data-name="Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA" data-series="410db77b5e" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Laughing Frog Yoga, Sawtelle" data-url="https://www.eventbrite.com/e/soundbath-deep-stretch-yin-santa-monica-brentwood-west-la-tickets-734987205517" data-weekly="1" data-lat="34.0401794" data-lng="-118.46504959999999">
+<button class="toggle" data-idx="29" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="29" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☀</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/soundbath-deep-stretch-yin-santa-monica-brentwood-west-la-tickets-734987205517">Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA</a></h3>
@@ -2223,33 +2115,123 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Soundbath%20%2B%20Deep%20Stretch%20Yin%20%7C%20Santa%20Monica%2C%20Brentwood%2C%20West%20LA&dates=20270105T040000Z/20270105T060000Z&details=Treat%20yourself%20to%20a%20deep%20stretching%20experience%20as%20your%20body%20gets%20bathed%20in%20the%20vibrational%20frequencies%20of%20Crystal%20Bowls%2C%20Gongs%2C%20and%20chimes.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/soundbath-deep-stretch-yin-santa-monica-brentwood-west-la-tickets-734987205517&location=Laughing%20Frog%20Yoga%2C%20Sawtelle&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="35">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="35">Compartir</button>
-<button class="cal-link going-btn" data-idx="35" aria-pressed="false">Voy</button><span class="going-count" data-idx="35" hidden></span><button class="cal-link regular-btn" data-series="410db77b5e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="35">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="29">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="29">Compartir</button>
+<button class="cal-link going-btn" data-idx="29" aria-pressed="false">Voy</button><span class="going-count" data-idx="29" hidden></span><button class="cal-link regular-btn" data-series="410db77b5e" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="29">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-59c4356a">Higher Self ‍ ☮ Yoga</a></div></article>
-<article class="event" id="e-109ad394" data-idx="36" data-eid="109ad394" data-name="Make your own perfume! Metallics and Iridescents (in person)" data-series="891cf1e89b" data-start-local="2027-01-04T17:30:00" data-cal-start="20270105T013000Z" data-cal-end="20270105T033000Z" data-loc="The Institute for Art and Olfaction, Chinatown" data-url="https://www.eventbrite.com/e/make-your-own-perfume-metallics-and-iridescents-in-person-tickets-2005910602610" data-lat="34.0655425" data-lng="-118.2385835">
-<button class="toggle" data-idx="36" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="36" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<article class="event" id="e-dc61b363" data-idx="30" data-eid="dc61b363" data-name="New Year Soccer Camp" data-series="204edbd755" data-start-local="2027-01-04T09:00:00" data-cal-start="20270104T170000Z" data-cal-end="20270104T190000Z" data-loc="John Ferraro Athletic Fields, Griffith Park" data-url="https://www.eventbrite.com/e/new-year-soccer-camp-tickets-2005057480900" data-lat="34.1544751" data-lng="-118.283001">
+<button class="toggle" data-idx="30" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="30" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☕</span></div>
 <div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/make-your-own-perfume-metallics-and-iridescents-in-person-tickets-2005910602610">Make your own perfume! Metallics and Iridescents (in person)</a></h3>
-<div class="meta">5:30 PM – 8:00 PM · The Institute for Art and Olfaction, Chinatown</div>
-<p>Saskia Wilson-Brown celebrates the rainbow with a perfume-making class that explores shimmery, glimmery, iridescent metallic colors.</p>
-<a class="tickets" href="https://www.eventbrite.com/e/make-your-own-perfume-metallics-and-iridescents-in-person-tickets-2005910602610">Boletos e info →</a>
+<h3><a href="https://www.eventbrite.com/e/new-year-soccer-camp-tickets-2005057480900">New Year Soccer Camp</a></h3>
+<div class="meta">9:00 AM · John Ferraro Athletic Fields, Griffith Park</div>
+<p>Everyone is welcome ages 7-13 Girls &amp; Boys. Join us in person for Back to School NEW YEAR Soccer Camp and kick off the New Year with fun!</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-year-soccer-camp-tickets-2005057480900">Boletos e info →</a>
 
 <div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Make%20your%20own%20perfume%21%20Metallics%20and%20Iridescents%20%28in%20person%29&dates=20270105T013000Z/20270105T033000Z&details=Saskia%20Wilson-Brown%20celebrates%20the%20rainbow%20with%20a%20perfume-making%20class%20that%20explores%20shimmery%2C%20glimmery%2C%20iridescent%20metallic%20colors.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/make-your-own-perfume-metallics-and-iridescents-in-person-tickets-2005910602610&location=The%20Institute%20for%20Art%20and%20Olfaction%2C%20Chinatown" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="36">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="36">Compartir</button>
-<button class="cal-link going-btn" data-idx="36" aria-pressed="false">Voy</button><span class="going-count" data-idx="36" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="36">Reportar un problema</button>
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=New%20Year%20Soccer%20Camp&dates=20270104T170000Z/20270104T190000Z&details=Everyone%20is%20welcome%20ages%207-13%20Girls%20%26%20Boys.%20Join%20us%20in%20person%20for%20Back%20to%20School%20NEW%20YEAR%20Soccer%20Camp%20and%20kick%20off%20the%20New%20Year%20with%20fun%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/new-year-soccer-camp-tickets-2005057480900&location=John%20Ferraro%20Athletic%20Fields%2C%20Griffith%20Park" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="30">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="30">Compartir</button>
+<button class="cal-link going-btn" data-idx="30" aria-pressed="false">Voy</button><span class="going-count" data-idx="30" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="30">Reportar un problema</button>
 </div>
 </div>
-<div class="mlt"><span>More like this:</span><a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
-<article class="event" id="e-59c4356a" data-idx="37" data-eid="59c4356a" data-name="Higher Self ‍ ☮ Yoga" data-series="f892fec894" data-start-local="2027-01-04T08:30:00" data-cal-start="20270104T163000Z" data-cal-end="20270104T183000Z" data-loc="14082 Ventura Blvd, Sherman Oaks" data-url="https://www.eventbrite.com/e/higher-self-yoga-tickets-2006560697060" data-weekly="1" data-lat="34.1492061" data-lng="-118.4399852">
-<button class="toggle" data-idx="37" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="37" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+</article>
+<article class="event" id="e-134e07c0" data-idx="31" data-eid="134e07c0" data-name="MONDAY MIC CHECK | Karaoke + DJ + Artist" data-series="c8c7ac66f4" data-start-local="2027-01-04T21:00:00" data-cal-start="20270105T050000Z" data-cal-end="20270105T070000Z" data-loc="Sunset RoofTop, Hollywood" data-url="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825" data-weekly="1" data-lat="34.0984744" data-lng="-118.3220284">
+<button class="toggle" data-idx="31" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="31" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">♪</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825">MONDAY MIC CHECK | Karaoke + DJ + Artist</a></h3>
+<div class="meta">9:00 PM · Sunset RoofTop, Hollywood · ↻ Every Monday</div>
+<p>Monday nights in Hollywood just got louder with! @THEKIDPONYBOY</p>
+<a class="tickets" href="https://www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=MONDAY%20MIC%20CHECK%20%7C%20Karaoke%20%2B%20DJ%20%2B%20Artist&dates=20270105T050000Z/20270105T070000Z&details=Monday%20nights%20in%20Hollywood%20just%20got%20louder%20with%21%20%40THEKIDPONYBOY%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/monday-mic-check-karaoke-dj-artist-tickets-1998330334825&location=Sunset%20RoofTop%2C%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="31">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="31">Compartir</button>
+<button class="cal-link going-btn" data-idx="31" aria-pressed="false">Voy</button><span class="going-count" data-idx="31" hidden></span><button class="cal-link regular-btn" data-series="c8c7ac66f4" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="31">Reportar un problema</button>
+</div>
+</div>
+<div class="mlt"><span>More like this:</span><a href="#e-1f1517d1">Azar Lawrence Salutes John Coltrane Featuring The Azar Lawrence Experience</a></div></article>
+<article class="event" id="e-041be075" data-idx="32" data-eid="041be075" data-name="Los Angeles Taco Tour with To Live and Dine in LA Food Tours" data-series="15ba25294f" data-start-local="2027-01-04T12:00:00" data-cal-start="20270104T200000Z" data-cal-end="20270104T220000Z" data-loc="4624 Hollywood Blvd, East Hollywood" data-url="https://www.eventbrite.com/e/los-angeles-taco-tour-with-to-live-and-dine-in-la-food-tours-tickets-2005723449831" data-lat="34.0998506" data-lng="-118.2901865">
+<button class="toggle" data-idx="32" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="32" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">➜</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/los-angeles-taco-tour-with-to-live-and-dine-in-la-food-tours-tickets-2005723449831">Los Angeles Taco Tour with To Live and Dine in LA Food Tours</a></h3>
+<div class="meta">12:00 PM – 3:00 PM · 4624 Hollywood Blvd, East Hollywood · ↻ Also on other days <span class="occtag occ-first">Ideal primera cita</span></div>
+<p>Discover the neighborhood of Los Feliz and enjoy a variety of tacos from 5 different restaurants.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/los-angeles-taco-tour-with-to-live-and-dine-in-la-food-tours-tickets-2005723449831">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Los%20Angeles%20Taco%20Tour%20with%20To%20Live%20and%20Dine%20in%20LA%20Food%20Tours&dates=20270104T200000Z/20270104T220000Z&details=Discover%20the%20neighborhood%20of%20Los%20Feliz%20and%20enjoy%20a%20variety%20of%20tacos%20from%205%20different%20restaurants.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/los-angeles-taco-tour-with-to-live-and-dine-in-la-food-tours-tickets-2005723449831&location=4624%20Hollywood%20Blvd%2C%20East%20Hollywood" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="32">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="32">Compartir</button>
+<button class="cal-link going-btn" data-idx="32" aria-pressed="false">Voy</button><span class="going-count" data-idx="32" hidden></span><button class="cal-link regular-btn" data-series="15ba25294f" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="32">Reportar un problema</button>
+</div>
+</div>
+<div class="mlt"><span>More like this:</span><a href="#e-84a7df74">SoFi Stadium Tours</a> <a href="#e-13ed5842">Los Angeles Coliseum Historic Tours</a> <a href="#e-105d1a01">Dolby Theatre Guided Tour</a></div></article>
+<article class="event" id="e-d761cecc" data-idx="33" data-eid="d761cecc" data-name="Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™" data-series="7879054386" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="Location provided after booking, Mid-Wilshire" data-url="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146" data-lat="34.0661214" data-lng="-118.348881">
+<button class="toggle" data-idx="33" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="33" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a></h3>
+<div class="meta">6:00 PM – 8:30 PM · Location provided after booking, Mid-Wilshire · ↻ Also on other days</div>
+<p></p>
+<a class="tickets" href="https://www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pizza%20With%20Pizzazz%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270105T020000Z/20270105T040000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/pizza-with-pizzazz-cooking-class-in-los-angeles-cozymealtm-tickets-2004954254146&location=Location%20provided%20after%20booking%2C%20Mid-Wilshire" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="33">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="33">Compartir</button>
+<button class="cal-link going-btn" data-idx="33" aria-pressed="false">Voy</button><span class="going-count" data-idx="33" hidden></span><button class="cal-link regular-btn" data-series="7879054386" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="33">Reportar un problema</button>
+</div>
+</div>
+<div class="mlt"><span>More like this:</span><a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
+<article class="event" id="e-aabe9fb3" data-idx="34" data-eid="aabe9fb3" data-name="Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™" data-series="b6e8866efe" data-start-local="2027-01-04T11:00:00" data-cal-start="20270104T190000Z" data-cal-end="20270104T210000Z" data-loc="Location provided after booking, Inglewood" data-url="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770" data-lat="33.9634043" data-lng="-118.3263098">
+<button class="toggle" data-idx="34" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="34" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a></h3>
+<div class="meta">11:00 AM – 2:00 PM · Location provided after booking, Inglewood</div>
+<p></p>
+<a class="tickets" href="https://www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Italian%20Steakhouse%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270104T190000Z/20270104T210000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/italian-steakhouse-cooking-class-in-los-angeles-cozymealtm-tickets-2003236323770&location=Location%20provided%20after%20booking%2C%20Inglewood" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="34">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="34">Compartir</button>
+<button class="cal-link going-btn" data-idx="34" aria-pressed="false">Voy</button><span class="going-count" data-idx="34" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="34">Reportar un problema</button>
+</div>
+</div>
+<div class="mlt"><span>More like this:</span><a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-116a0704">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
+<article class="event" id="e-116a0704" data-idx="35" data-eid="116a0704" data-name="Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™" data-series="4246f53248" data-start-local="2027-01-04T11:00:00" data-cal-start="20270104T190000Z" data-cal-end="20270104T210000Z" data-loc="Location provided after booking, Inglewood" data-url="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707" data-lat="33.9634043" data-lng="-118.3263098">
+<button class="toggle" data-idx="35" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="35" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">✎</span></div>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707">Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal™</a></h3>
+<div class="meta">11:00 AM – 2:00 PM · Location provided after booking, Inglewood</div>
+<p></p>
+<a class="tickets" href="https://www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707">Boletos e info →</a>
+
+<div class="cal-row">
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rustic%20Southern%20Italian%20-%20Cooking%20Class%20in%20Los%20Angeles%20%7C%20Cozymeal%E2%84%A2&dates=20270104T190000Z/20270104T210000Z&details=%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/rustic-southern-italian-cooking-class-in-los-angeles-cozymealtm-tickets-2003236302707&location=Location%20provided%20after%20booking%2C%20Inglewood" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="35">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="35">Compartir</button>
+<button class="cal-link going-btn" data-idx="35" aria-pressed="false">Voy</button><span class="going-count" data-idx="35" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="35">Reportar un problema</button>
+</div>
+</div>
+<div class="mlt"><span>More like this:</span><a href="#e-d761cecc">Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal™</a> <a href="#e-aabe9fb3">Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal™</a></div></article>
+<article class="event" id="e-59c4356a" data-idx="36" data-eid="59c4356a" data-name="Higher Self ‍ ☮ Yoga" data-series="f892fec894" data-start-local="2027-01-04T08:30:00" data-cal-start="20270104T163000Z" data-cal-end="20270104T183000Z" data-loc="14082 Ventura Blvd, Sherman Oaks" data-url="https://www.eventbrite.com/e/higher-self-yoga-tickets-2006560697060" data-weekly="1" data-lat="34.1492061" data-lng="-118.4399852">
+<button class="toggle" data-idx="36" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="36" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☀</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/higher-self-yoga-tickets-2006560697060">Higher Self ‍ ☮ Yoga</a></h3>
@@ -2259,33 +2241,33 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Higher%20Self%20%E2%80%8D%20%E2%98%AE%20Yoga&dates=20270104T163000Z/20270104T183000Z&details=Elevate%20your%20yoga%20practice%20with%20Higher%20Self%20Yoga%21%20%E2%80%8DJoin%20us%20for%20a%20unique%20yoga%20session%20where%20mind%2C%20body%2C%20and%20spirit%20converge.%20All%20levels.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/higher-self-yoga-tickets-2006560697060&location=14082%20Ventura%20Blvd%2C%20Sherman%20Oaks&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="37">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="37">Compartir</button>
-<button class="cal-link going-btn" data-idx="37" aria-pressed="false">Voy</button><span class="going-count" data-idx="37" hidden></span><button class="cal-link regular-btn" data-series="f892fec894" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="37">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="36">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="36">Compartir</button>
+<button class="cal-link going-btn" data-idx="36" aria-pressed="false">Voy</button><span class="going-count" data-idx="36" hidden></span><button class="cal-link regular-btn" data-series="f892fec894" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="36">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-c09b9b62">Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA</a></div></article>
-<article class="event" id="e-e515ee4c" data-idx="38" data-eid="e515ee4c" data-name="Hoopla Open Mic Comedy Night At Lyric Hyperion" data-series="a72d63d0de" data-start-local="2027-01-04T21:00:00" data-cal-start="20270105T050000Z" data-cal-end="20270105T070000Z" data-loc="The Lyric Hyperion, Silver Lake" data-url="https://www.eventbrite.com/e/hoopla-open-mic-comedy-night-at-lyric-hyperion-tickets-2007270233302" data-weekly="1" data-lat="34.0988494" data-lng="-118.273697">
-<button class="toggle" data-idx="38" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="38" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
+<article class="event" id="e-ebd43efd" data-idx="37" data-eid="ebd43efd" data-name="Mindful Bird Walk" data-series="ac2601d753" data-start-local="2027-01-04T10:00:00" data-cal-start="20270104T180000Z" data-cal-end="20270104T200000Z" data-loc="Hollow Run Park, Chino Hills" data-url="https://www.eventbrite.com/e/mindful-bird-walk-tickets-2005623851931" data-lat="33.9643651" data-lng="-117.7252417">
+<button class="toggle" data-idx="37" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="37" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">➜</span></div>
 <div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/hoopla-open-mic-comedy-night-at-lyric-hyperion-tickets-2007270233302">Hoopla Open Mic Comedy Night At Lyric Hyperion</a></h3>
-<div class="meta">9:00 PM – 11:00 PM · The Lyric Hyperion, Silver Lake · ↻ Every Monday</div>
-<p>Get ready for LAs best open mic with the look and feel of a show. Free to watch and sign up via bucket for a set. $4 for 4 minutes.</p>
-<a class="tickets" href="https://www.eventbrite.com/e/hoopla-open-mic-comedy-night-at-lyric-hyperion-tickets-2007270233302">Boletos e info →</a>
+<h3><a href="https://www.eventbrite.com/e/mindful-bird-walk-tickets-2005623851931">Mindful Bird Walk</a></h3>
+<div class="meta">10:00 AM – 11:30 AM · Hollow Run Park, Chino Hills</div>
+<p>Foster a sense of curiosity, connection, and renewal through birdwatching, mindfulness, and nature connection practices.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/mindful-bird-walk-tickets-2005623851931">Boletos e info →</a>
 
 <div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hoopla%20Open%20Mic%20Comedy%20Night%20At%20Lyric%20Hyperion&dates=20270105T050000Z/20270105T070000Z&details=Get%20ready%20for%20LAs%20best%20open%20mic%20with%20the%20look%20and%20feel%20of%20a%20show.%20Free%20to%20watch%20and%20sign%20up%20via%20bucket%20for%20a%20set.%20%244%20for%204%20minutes.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/hoopla-open-mic-comedy-night-at-lyric-hyperion-tickets-2007270233302&location=The%20Lyric%20Hyperion%2C%20Silver%20Lake&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="38">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="38">Compartir</button>
-<button class="cal-link going-btn" data-idx="38" aria-pressed="false">Voy</button><span class="going-count" data-idx="38" hidden></span><button class="cal-link regular-btn" data-series="a72d63d0de" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="38">Reportar un problema</button>
+<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mindful%20Bird%20Walk&dates=20270104T180000Z/20270104T200000Z&details=Foster%20a%20sense%20of%20curiosity%2C%20connection%2C%20and%20renewal%20through%20birdwatching%2C%20mindfulness%2C%20and%20nature%20connection%20practices.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/mindful-bird-walk-tickets-2005623851931&location=Hollow%20Run%20Park%2C%20Chino%20Hills" target="_blank" rel="noopener">Google Calendar</a>
+<button class="cal-link ics-btn" data-idx="37">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="37">Compartir</button>
+<button class="cal-link going-btn" data-idx="37" aria-pressed="false">Voy</button><span class="going-count" data-idx="37" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="37">Reportar un problema</button>
 </div>
 </div>
-<div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-6b8ac069" data-idx="39" data-eid="6b8ac069" data-name="Lectures on Tap - A Flight Surgeon Explains: Your Body in Space" data-series="3091a2fd51" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Hollywood, Hollywood" data-url="https://www.eventbrite.com/e/lectures-on-tap-a-flight-surgeon-explains-your-body-in-space-tickets-2006881185650" data-lat="34.0895186" data-lng="-118.3315838">
-<button class="toggle" data-idx="39" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="39" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<div class="mlt"><span>More like this:</span><a href="#e-84a7df74">SoFi Stadium Tours</a> <a href="#e-13ed5842">Los Angeles Coliseum Historic Tours</a> <a href="#e-105d1a01">Dolby Theatre Guided Tour</a></div></article>
+<article class="event" id="e-6b8ac069" data-idx="38" data-eid="6b8ac069" data-name="Lectures on Tap - A Flight Surgeon Explains: Your Body in Space" data-series="3091a2fd51" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Hollywood, Hollywood" data-url="https://www.eventbrite.com/e/lectures-on-tap-a-flight-surgeon-explains-your-body-in-space-tickets-2006881185650" data-lat="34.0895186" data-lng="-118.3315838">
+<button class="toggle" data-idx="38" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="38" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">❝</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/lectures-on-tap-a-flight-surgeon-explains-your-body-in-space-tickets-2006881185650">Lectures on Tap - A Flight Surgeon Explains: Your Body in Space</a></h3>
@@ -2295,15 +2277,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lectures%20on%20Tap%20-%20A%20Flight%20Surgeon%20Explains%3A%20Your%20Body%20in%20Space&dates=20270105T033000Z/20270105T053000Z&details=Professors%2C%20experts%2C%20and%20storytellers%20giving%20thought-provoking%20lectures%20in%20LA%20bars.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/lectures-on-tap-a-flight-surgeon-explains-your-body-in-space-tickets-2006881185650&location=Hollywood%2C%20Hollywood" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="39">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="39">Compartir</button>
-<button class="cal-link going-btn" data-idx="39" aria-pressed="false">Voy</button><span class="going-count" data-idx="39" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="39">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="38">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="38">Compartir</button>
+<button class="cal-link going-btn" data-idx="38" aria-pressed="false">Voy</button><span class="going-count" data-idx="38" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="38">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-2b28347f">LA | Lucky Spark: Gym Buds &amp; Crushes</a></div></article>
-<article class="event" id="e-2b28347f" data-idx="40" data-eid="2b28347f" data-name="LA | Lucky Spark: Gym Buds &amp; Crushes" data-series="f6d410223c" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="200 N Spring St, Downtown" data-url="https://www.eventbrite.com/e/la-lucky-spark-gym-buds-crushes-tickets-2008259727907" data-lat="34.0540624" data-lng="-118.2426336">
-<button class="toggle" data-idx="40" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="40" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-2b28347f" data-idx="39" data-eid="2b28347f" data-name="LA | Lucky Spark: Gym Buds &amp; Crushes" data-series="f6d410223c" data-start-local="2027-01-04T18:00:00" data-cal-start="20270105T020000Z" data-cal-end="20270105T040000Z" data-loc="200 N Spring St, Downtown" data-url="https://www.eventbrite.com/e/la-lucky-spark-gym-buds-crushes-tickets-2008259727907" data-lat="34.0540624" data-lng="-118.2426336">
+<button class="toggle" data-idx="39" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="39" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">❝</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/la-lucky-spark-gym-buds-crushes-tickets-2008259727907">LA | Lucky Spark: Gym Buds &amp; Crushes</a></h3>
@@ -2313,15 +2295,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=LA%20%7C%20Lucky%20Spark%3A%20Gym%20Buds%20%26%20Crushes&dates=20270105T020000Z/20270105T040000Z&details=A%20private%201-on-1%20meetup%20in%20a%20public%20place%20for%20business%2C%20romance%2C%20or%20friendship.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/la-lucky-spark-gym-buds-crushes-tickets-2008259727907&location=200%20N%20Spring%20St%2C%20Downtown" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="40">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="40">Compartir</button>
-<button class="cal-link going-btn" data-idx="40" aria-pressed="false">Voy</button><span class="going-count" data-idx="40" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="40">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="39">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="39">Compartir</button>
+<button class="cal-link going-btn" data-idx="39" aria-pressed="false">Voy</button><span class="going-count" data-idx="39" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="39">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-6b8ac069">Lectures on Tap - A Flight Surgeon Explains: Your Body in Space</a></div></article>
-<article class="event" id="e-1361d91c" data-idx="41" data-eid="1361d91c" data-name="Monday Moodboard Mic" data-series="128266c821" data-start-local="2027-01-04T10:00:00" data-cal-start="20270104T180000Z" data-cal-end="20270104T200000Z" data-loc="Lyric Hyperion Theater &amp; Cafe, Silver Lake" data-url="https://www.eventbrite.com/e/monday-moodboard-mic-tickets-2007324380257" data-weekly="1" data-lat="34.098814" data-lng="-118.2736858">
-<button class="toggle" data-idx="41" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="41" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-1361d91c" data-idx="40" data-eid="1361d91c" data-name="Monday Moodboard Mic" data-series="128266c821" data-start-local="2027-01-04T10:00:00" data-cal-start="20270104T180000Z" data-cal-end="20270104T200000Z" data-loc="Lyric Hyperion Theater &amp; Cafe, Silver Lake" data-url="https://www.eventbrite.com/e/monday-moodboard-mic-tickets-2007324380257" data-weekly="1" data-lat="34.098814" data-lng="-118.2736858">
+<button class="toggle" data-idx="40" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="40" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/monday-moodboard-mic-tickets-2007324380257">Monday Moodboard Mic</a></h3>
@@ -2331,33 +2313,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Monday%20Moodboard%20Mic&dates=20270104T180000Z/20270104T200000Z&details=Monday%20Moodboard%3A%20a%20comedy%20mic%20where%20you%20test%20new%20jokes%2C%20tackle%20fresh%20topics%2C%20and%20build%20with%20other%20comics.%20Mondays%2C%2010AM%E2%80%9312PM.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/monday-moodboard-mic-tickets-2007324380257&location=Lyric%20Hyperion%20Theater%20%26%20Cafe%2C%20Silver%20Lake&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="41">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="41">Compartir</button>
-<button class="cal-link going-btn" data-idx="41" aria-pressed="false">Voy</button><span class="going-count" data-idx="41" hidden></span><button class="cal-link regular-btn" data-series="128266c821" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="41">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="40">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="40">Compartir</button>
+<button class="cal-link going-btn" data-idx="40" aria-pressed="false">Voy</button><span class="going-count" data-idx="40" hidden></span><button class="cal-link regular-btn" data-series="128266c821" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="40">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-acab6c40" data-idx="42" data-eid="acab6c40" data-name="Children&#x27;s &amp; Young Adult Writers Meet-Up" data-series="887d7d4921" data-start-local="2027-01-04T18:30:00" data-cal-start="20270105T023000Z" data-cal-end="20270105T043000Z" data-loc="Temecula Valley Entrepreneur&#x27;s Exchange, Temecula" data-url="https://www.eventbrite.com/e/childrens-young-adult-writers-meet-up-tickets-2000008376894" data-lat="33.503034" data-lng="-117.1632961">
-<button class="toggle" data-idx="42" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="42" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
-<div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☕</span></div>
-<div class="event-body">
-<h3><a href="https://www.eventbrite.com/e/childrens-young-adult-writers-meet-up-tickets-2000008376894">Children&#x27;s &amp; Young Adult Writers Meet-Up</a></h3>
-<div class="meta">6:30 PM – 8:00 PM · Temecula Valley Entrepreneur&#x27;s Exchange, Temecula</div>
-<p>Join award-winning Children’s book illustrator Amanda Morrow as she talks about the state of children’s book publishing.</p>
-<a class="tickets" href="https://www.eventbrite.com/e/childrens-young-adult-writers-meet-up-tickets-2000008376894">Boletos e info →</a>
-
-<div class="cal-row">
-<a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Children%27s%20%26%20Young%20Adult%20Writers%20Meet-Up&dates=20270105T023000Z/20270105T043000Z&details=Join%20award-winning%20Children%E2%80%99s%20book%20illustrator%20Amanda%20Morrow%20as%20she%20talks%20about%20the%20state%20of%20children%E2%80%99s%20book%20publishing.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/childrens-young-adult-writers-meet-up-tickets-2000008376894&location=Temecula%20Valley%20Entrepreneur%27s%20Exchange%2C%20Temecula" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="42">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="42">Compartir</button>
-<button class="cal-link going-btn" data-idx="42" aria-pressed="false">Voy</button><span class="going-count" data-idx="42" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="42">Reportar un problema</button>
-</div>
-</div>
-</article>
-<article class="event" id="e-24841cf9" data-idx="43" data-eid="24841cf9" data-name="New Material Night with Kevin Nealon 8:00PM" data-series="78c8f919dc" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Laugh Factory - Hollywood, Hollywood Hills West" data-url="https://www.eventbrite.com/e/new-material-night-with-kevin-nealon-800pm-tickets-2004982688193" data-lat="34.098159" data-lng="-118.364516">
-<button class="toggle" data-idx="43" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="43" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-24841cf9" data-idx="41" data-eid="24841cf9" data-name="New Material Night with Kevin Nealon 8:00PM" data-series="78c8f919dc" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Laugh Factory - Hollywood, Hollywood Hills West" data-url="https://www.eventbrite.com/e/new-material-night-with-kevin-nealon-800pm-tickets-2004982688193" data-lat="34.098159" data-lng="-118.364516">
+<button class="toggle" data-idx="41" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="41" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/new-material-night-with-kevin-nealon-800pm-tickets-2004982688193">New Material Night with Kevin Nealon 8:00PM</a></h3>
@@ -2367,15 +2331,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=New%20Material%20Night%20with%20Kevin%20Nealon%208%3A00PM&dates=20270105T040000Z/20270105T060000Z&details=Kevin%20Nealon%2C%20Nikki%20Glaser%2C%20Tiffany%20Haddish%2C%20Emily%20Catalano%2C%20and%20Kirk%20Fox%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/new-material-night-with-kevin-nealon-800pm-tickets-2004982688193&location=Laugh%20Factory%20-%20Hollywood%2C%20Hollywood%20Hills%20West" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="43">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="43">Compartir</button>
-<button class="cal-link going-btn" data-idx="43" aria-pressed="false">Voy</button><span class="going-count" data-idx="43" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="43">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="41">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="41">Compartir</button>
+<button class="cal-link going-btn" data-idx="41" aria-pressed="false">Voy</button><span class="going-count" data-idx="41" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="41">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-481b41ee" data-idx="44" data-eid="481b41ee" data-name="New Joke Night at the Hollywood Improv (The Lab)" data-series="10a1e9394f" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Hollywood Improv, Beverly Grove" data-url="https://www.eventbrite.com/e/new-joke-night-at-the-hollywood-improv-the-lab-tickets-2005243107113" data-lat="34.0834674" data-lng="-118.367408">
-<button class="toggle" data-idx="44" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="44" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-481b41ee" data-idx="42" data-eid="481b41ee" data-name="New Joke Night at the Hollywood Improv (The Lab)" data-series="10a1e9394f" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Hollywood Improv, Beverly Grove" data-url="https://www.eventbrite.com/e/new-joke-night-at-the-hollywood-improv-the-lab-tickets-2005243107113" data-lat="34.0834674" data-lng="-118.367408">
+<button class="toggle" data-idx="42" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="42" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/new-joke-night-at-the-hollywood-improv-the-lab-tickets-2005243107113">New Joke Night at the Hollywood Improv (The Lab)</a></h3>
@@ -2385,15 +2349,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=New%20Joke%20Night%20at%20the%20Hollywood%20Improv%20%28The%20Lab%29&dates=20270105T033000Z/20270105T053000Z&details=Brand%20new%20jokes%20from%20LA%27s%20best%20comics%20in%20the%20Improv%20Lab.%20RSVP%20free%20and%20we%27ll%20put%20you%20on%20the%20guest%20list.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/new-joke-night-at-the-hollywood-improv-the-lab-tickets-2005243107113&location=Hollywood%20Improv%2C%20Beverly%20Grove" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="44">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="44">Compartir</button>
-<button class="cal-link going-btn" data-idx="44" aria-pressed="false">Voy</button><span class="going-count" data-idx="44" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="44">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="42">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="42">Compartir</button>
+<button class="cal-link going-btn" data-idx="42" aria-pressed="false">Voy</button><span class="going-count" data-idx="42" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="42">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-b088d1e1" data-idx="45" data-eid="b088d1e1" data-name="Pancho&#x27;s Comedy Night" data-series="79261927c2" data-start-local="2027-01-04T20:30:00" data-cal-start="20270105T043000Z" data-cal-end="20270105T063000Z" data-loc="Pancho&#x27;s Restaurant, Manhattan Beach" data-url="https://www.eventbrite.com/e/panchos-comedy-night-tickets-2005230478340" data-weekly="1" data-lat="33.9008186" data-lng="-118.41797">
-<button class="toggle" data-idx="45" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="45" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-b088d1e1" data-idx="43" data-eid="b088d1e1" data-name="Pancho&#x27;s Comedy Night" data-series="79261927c2" data-start-local="2027-01-04T20:30:00" data-cal-start="20270105T043000Z" data-cal-end="20270105T063000Z" data-loc="Pancho&#x27;s Restaurant, Manhattan Beach" data-url="https://www.eventbrite.com/e/panchos-comedy-night-tickets-2005230478340" data-weekly="1" data-lat="33.9008186" data-lng="-118.41797">
+<button class="toggle" data-idx="43" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="43" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/panchos-comedy-night-tickets-2005230478340">Pancho&#x27;s Comedy Night</a></h3>
@@ -2403,15 +2367,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pancho%27s%20Comedy%20Night&dates=20270105T043000Z/20270105T063000Z&details=Every%20Monday%20at%208%3A30%2C%20Pancho%27s%20Restaurant%20in%20Manhattan%20Beach%20is%20home%20to%20the%20longest%20running%20bar%20comedy%20show%20in%20the%20world.%20For%20free%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/panchos-comedy-night-tickets-2005230478340&location=Pancho%27s%20Restaurant%2C%20Manhattan%20Beach&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="45">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="45">Compartir</button>
-<button class="cal-link going-btn" data-idx="45" aria-pressed="false">Voy</button><span class="going-count" data-idx="45" hidden></span><button class="cal-link regular-btn" data-series="79261927c2" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="45">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="43">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="43">Compartir</button>
+<button class="cal-link going-btn" data-idx="43" aria-pressed="false">Voy</button><span class="going-count" data-idx="43" hidden></span><button class="cal-link regular-btn" data-series="79261927c2" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="43">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-20b0292b" data-idx="46" data-eid="20b0292b" data-name="Comedy Show" data-series="346495c443" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Five Point Five Brewing Company, El Segundo" data-url="https://www.eventbrite.com/e/comedy-show-tickets-2007412075556" data-lat="33.9174592" data-lng="-118.4039526">
-<button class="toggle" data-idx="46" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="46" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-20b0292b" data-idx="44" data-eid="20b0292b" data-name="Comedy Show" data-series="346495c443" data-start-local="2027-01-04T19:30:00" data-cal-start="20270105T033000Z" data-cal-end="20270105T053000Z" data-loc="Five Point Five Brewing Company, El Segundo" data-url="https://www.eventbrite.com/e/comedy-show-tickets-2007412075556" data-lat="33.9174592" data-lng="-118.4039526">
+<button class="toggle" data-idx="44" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="44" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/comedy-show-tickets-2007412075556">Comedy Show</a></h3>
@@ -2421,15 +2385,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Comedy%20Show&dates=20270105T033000Z/20270105T053000Z&details=Five%20Point%20Five%20Brewing%20Company%20is%20bringing%20the%20best%20comedy%20to%20El%20Segundo.%20You%20dont%20want%20to%20miss%20this%21%21%20Half%20price%20drinks%20and%20great%20laughs%21%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/comedy-show-tickets-2007412075556&location=Five%20Point%20Five%20Brewing%20Company%2C%20El%20Segundo" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="46">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="46">Compartir</button>
-<button class="cal-link going-btn" data-idx="46" aria-pressed="false">Voy</button><span class="going-count" data-idx="46" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="46">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="44">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="44">Compartir</button>
+<button class="cal-link going-btn" data-idx="44" aria-pressed="false">Voy</button><span class="going-count" data-idx="44" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="44">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-31842d8d" data-idx="47" data-eid="31842d8d" data-name="LAUGH ATTIC&#x27;D at Brews Bros!" data-series="49d3dc3450" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Brews Brothers North Hollywood, North Hollywood" data-url="https://www.eventbrite.com/e/laugh-atticd-at-brews-bros-tickets-2007432398342" data-weekly="1" data-lat="34.1640823" data-lng="-118.3738382">
-<button class="toggle" data-idx="47" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="47" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-31842d8d" data-idx="45" data-eid="31842d8d" data-name="LAUGH ATTIC&#x27;D at Brews Bros!" data-series="49d3dc3450" data-start-local="2027-01-04T20:00:00" data-cal-start="20270105T040000Z" data-cal-end="20270105T060000Z" data-loc="Brews Brothers North Hollywood, North Hollywood" data-url="https://www.eventbrite.com/e/laugh-atticd-at-brews-bros-tickets-2007432398342" data-weekly="1" data-lat="34.1640823" data-lng="-118.3738382">
+<button class="toggle" data-idx="45" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="45" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">☺</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/laugh-atticd-at-brews-bros-tickets-2007432398342">LAUGH ATTIC&#x27;D at Brews Bros!</a></h3>
@@ -2439,15 +2403,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=LAUGH%20ATTIC%27D%20at%20Brews%20Bros%21&dates=20270105T040000Z/20270105T060000Z&details=JOKES%20AND%20JAPES%21%20Come%20upstairs.%20Comics%20get%207%20minutes%20if%20they%20sign%20up%20by%208.%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/laugh-atticd-at-brews-bros-tickets-2007432398342&location=Brews%20Brothers%20North%20Hollywood%2C%20North%20Hollywood&recur=RRULE%3AFREQ%3DWEEKLY" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="47">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="47">Compartir</button>
-<button class="cal-link going-btn" data-idx="47" aria-pressed="false">Voy</button><span class="going-count" data-idx="47" hidden></span><button class="cal-link regular-btn" data-series="49d3dc3450" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="47">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="45">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="45">Compartir</button>
+<button class="cal-link going-btn" data-idx="45" aria-pressed="false">Voy</button><span class="going-count" data-idx="45" hidden></span><button class="cal-link regular-btn" data-series="49d3dc3450" aria-pressed="false">Make this a regular</button><span class="leave-by"></span><button class="rep-link" type="button" data-idx="45">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-7309e428">Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA</a> <a href="#e-cf103fe6">New Joke Night ft. J.F. Harris, Mike Falzone and more TBA</a> <a href="#e-97506f03">Improv Presents: MONDERAYS with Deray Davis &amp; more</a></div></article>
-<article class="event" id="e-d8876508" data-idx="48" data-eid="d8876508" data-name="Movie Night @ Bacari W. Adams (Love Actually)" data-series="2a9872c62b" data-start-local="2027-01-04T16:30:00" data-cal-start="20270105T003000Z" data-cal-end="20270105T023000Z" data-loc="Bacari W. Adams, University Park" data-url="https://www.eventbrite.com/e/movie-night-bacari-w-adams-love-actually-tickets-2000671830301" data-lat="34.03450139999999" data-lng="-118.2834681">
-<button class="toggle" data-idx="48" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="48" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-d8876508" data-idx="46" data-eid="d8876508" data-name="Movie Night @ Bacari W. Adams (Love Actually)" data-series="2a9872c62b" data-start-local="2027-01-04T16:30:00" data-cal-start="20270105T003000Z" data-cal-end="20270105T023000Z" data-loc="Bacari W. Adams, University Park" data-url="https://www.eventbrite.com/e/movie-night-bacari-w-adams-love-actually-tickets-2000671830301" data-lat="34.03450139999999" data-lng="-118.2834681">
+<button class="toggle" data-idx="46" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="46" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/movie-night-bacari-w-adams-love-actually-tickets-2000671830301">Movie Night @ Bacari W. Adams (Love Actually)</a></h3>
@@ -2457,15 +2421,15 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Movie%20Night%20%40%20Bacari%20W.%20Adams%20%28Love%20Actually%29&dates=20270105T003000Z/20270105T023000Z&details=Join%20us%20in%20January%20for%20Bacari%20W.%20Adams%20Movie%20Nights%20~%20small%20plates%2C%20cocktails%2C%20popcorn%2C%20%26%20your%20favorite%20classic%20films%21%20See%20you%20there%21%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/movie-night-bacari-w-adams-love-actually-tickets-2000671830301&location=Bacari%20W.%20Adams%2C%20University%20Park" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="48">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="48">Compartir</button>
-<button class="cal-link going-btn" data-idx="48" aria-pressed="false">Voy</button><span class="going-count" data-idx="48" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="48">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="46">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="46">Compartir</button>
+<button class="cal-link going-btn" data-idx="46" aria-pressed="false">Voy</button><span class="going-count" data-idx="46" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="46">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
-<article class="event" id="e-021e3ad2" data-idx="49" data-eid="021e3ad2" data-name="Actors Framework · Craft+Career TV/Film · On Camera · Group Workshop/JAN" data-series="e6eced976c" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="2100 Beachwood Dr #209, Hollywood Hills" data-url="https://www.eventbrite.com/e/actors-framework-craftcareer-tvfilm-on-camera-group-workshopjan-tickets-2004157331529" data-lat="34.1086943" data-lng="-118.3209332">
-<button class="toggle" data-idx="49" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
-<button class="hide" data-idx="49" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
+<article class="event" id="e-021e3ad2" data-idx="47" data-eid="021e3ad2" data-name="Actors Framework · Craft+Career TV/Film · On Camera · Group Workshop/JAN" data-series="e6eced976c" data-start-local="2027-01-04T19:00:00" data-cal-start="20270105T030000Z" data-cal-end="20270105T050000Z" data-loc="2100 Beachwood Dr #209, Hollywood Hills" data-url="https://www.eventbrite.com/e/actors-framework-craftcareer-tvfilm-on-camera-group-workshopjan-tickets-2004157331529" data-lat="34.1086943" data-lng="-118.3209332">
+<button class="toggle" data-idx="47" aria-label="Guardar este evento" aria-pressed="false"><span class="box"></span></button>
+<button class="hide" data-idx="47" aria-label="Ocultar este evento" aria-haspopup="menu" aria-expanded="false" title="No me interesa">×</button>
 <div class="ev-th ph" aria-hidden="true"><span class="ev-ic">🎬</span></div>
 <div class="event-body">
 <h3><a href="https://www.eventbrite.com/e/actors-framework-craftcareer-tvfilm-on-camera-group-workshopjan-tickets-2004157331529">Actors Framework · Craft+Career TV/Film · On Camera · Group Workshop/JAN</a></h3>
@@ -2475,9 +2439,9 @@ document.addEventListener("DOMContentLoaded", function(){
 
 <div class="cal-row">
 <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Actors%20Framework%20%C2%B7%20Craft%2BCareer%20TV/Film%20%C2%B7%20On%20Camera%20%C2%B7%20Group%20Workshop/JAN&dates=20270105T030000Z/20270105T050000Z&details=Actors%20Framework%20%C2%B7%20Craft%2BCareer%20TV/Film%20%C2%B7%20On%20Camera%20%C2%B7%20Group%20Workshop/JAN%20Tickets%20%26%20info%3A%20https%3A//www.eventbrite.com/e/actors-framework-craftcareer-tvfilm-on-camera-group-workshopjan-tickets-2004157331529&location=2100%20Beachwood%20Dr%20%23209%2C%20Hollywood%20Hills" target="_blank" rel="noopener">Google Calendar</a>
-<button class="cal-link ics-btn" data-idx="49">Apple / Outlook</button>
-<button class="cal-link share-ev" data-idx="49">Compartir</button>
-<button class="cal-link going-btn" data-idx="49" aria-pressed="false">Voy</button><span class="going-count" data-idx="49" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="49">Reportar un problema</button>
+<button class="cal-link ics-btn" data-idx="47">Apple / Outlook</button>
+<button class="cal-link share-ev" data-idx="47">Compartir</button>
+<button class="cal-link going-btn" data-idx="47" aria-pressed="false">Voy</button><span class="going-count" data-idx="47" hidden></span><span class="leave-by"></span><button class="rep-link" type="button" data-idx="47">Reportar un problema</button>
 </div>
 </div>
 <div class="mlt"><span>More like this:</span><a href="#e-0c4466b2">Minotaur / Loveless</a> <a href="#e-4667d511">The Mist</a> <a href="#e-ad0c8948">Cinematic Void Presents COLD EYES OF FEAR</a></div></article>
@@ -2490,34 +2454,34 @@ document.addEventListener("DOMContentLoaded", function(){
 const TRAVEL_MINUTES = 30;  // default buffer before an event's start time
 const CITY = "la";
 const DATE = "2027-01-04";
-const NAMES = ["SoFi Stadium Tours", "Los Angeles Kings vs. Philadelphia Flyers", "Azar Lawrence Salutes John Coltrane Featuring The Azar Lawrence Experience", "Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA", "New Joke Night ft. J.F. Harris, Mike Falzone and more TBA", "Improv Presents: MONDERAYS with Deray Davis & more", "Deon Cole: Does This Work?", "Los Angeles Coliseum Historic Tours", "Dolby Theatre Guided Tour", "Trivia Night at Therapy at the Roar Room", "Trivia Night at The Red Lion Tavern", "Trivia Night at El Tejano Tex Mex", "Trivia Night at Brews Brothers", "Dear Mama + Coffee", "Let\u2019s Walk About It!", "Minotaur / Loveless", "The Mist", "Cinematic Void Presents COLD EYES OF FEAR", "Superbloom Comedy", "Monday Potluck Hosted by Jeremiah Watkins", "Potluck: Friends & Family", "Comedian CP", "The Comedy Store Presents...", "First Draft Hosted by Frazer Smith", "The Ding Dong Show", "The Further Mis-Adventures of Cliff Booth", "Fiddler on the Roof", "Minotaur", "Will Duncan Strikes Out Special Screening", "Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!", "MONDAY MIC CHECK | Karaoke + DJ + Artist", "Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal\u2122", "Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal\u2122", "Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal\u2122", "Make Pasta With Your Honey - Cooking Class in Los Angeles | Cozymeal\u2122", "Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA", "Make your own perfume! Metallics and Iridescents (in person)", "Higher Self \u200d \u262e Yoga", "Hoopla Open Mic Comedy Night At Lyric Hyperion", "Lectures on Tap - A Flight Surgeon Explains: Your Body in Space", "LA | Lucky Spark: Gym Buds & Crushes", "Monday Moodboard Mic", "Children's & Young Adult Writers Meet-Up", "New Material Night with Kevin Nealon 8:00PM", "New Joke Night at the Hollywood Improv (The Lab)", "Pancho's Comedy Night", "Comedy Show", "LAUGH ATTIC'D at Brews Bros!", "Movie Night @ Bacari W. Adams (Love Actually)", "Actors Framework \u00b7 Craft+Career TV/Film \u00b7 On Camera \u00b7 Group Workshop/JAN"];
-const EIDS = ["84a7df74", "c0f4a073", "1f1517d1", "7309e428", "cf103fe6", "97506f03", "9824c589", "13ed5842", "105d1a01", "f95fae76", "eb57f41e", "5a8070d7", "65122565", "591f122e", "8e04ac11", "0c4466b2", "4667d511", "ad0c8948", "01fba6b0", "fb5891d8", "09bd85cd", "8fdec2bc", "95161cb2", "848bd8ea", "8819f4d6", "963d26bc", "ac431393", "882613f1", "652a8f17", "dfca4eef", "134e07c0", "aabe9fb3", "d761cecc", "116a0704", "7d2c5a85", "c09b9b62", "109ad394", "59c4356a", "e515ee4c", "6b8ac069", "2b28347f", "1361d91c", "acab6c40", "24841cf9", "481b41ee", "b088d1e1", "20b0292b", "31842d8d", "d8876508", "021e3ad2"];  // permanent ids (index -> id)
-const VENUES = ["SoFi Stadium Tours", "Crypto.com Arena", "Blue Note Los Angeles", "Hollywood Improv (The Main Room) ", "Hollywood Improv (The Lab)", "Hollywood Improv (The Main Room) ", "Hollywood Improv (The Lab)", "Los Angeles Memorial Coliseum", "Dolby Tours", "Therapy at the Roar Room", "The Red Lion Tavern", "El Tejano Tex Mex", "Brews Brothers", "8904 Reseda Blvd", "The KINN", "Aero Theatre", "Los Feliz 3", "Los Feliz 3", "The Elysian Theater", "The Comedy Store (Original Room)", "The Comedy Store (Original Room)", "The Comedy Store (Belly Room)", "The Comedy Store (Main Room)", "The Comedy Store (Original Room)", "The Comedy Store (Belly Room)", "New Beverly Cinema", "Academy Museum (David Geffen Theater)", "Vidiots", "Brain Dead Studios", "Dynasty Typewriter", "Sunset RoofTop", "Location provided after booking", "Location provided after booking", "Location provided after booking", "Location provided after booking", "Laughing Frog Yoga", "The Institute for Art and Olfaction", "14082 Ventura Blvd", "The Lyric Hyperion", "Hollywood", "200 N Spring St", "Lyric Hyperion Theater & Cafe", "Temecula Valley Entrepreneur's Exchange", "Laugh Factory - Hollywood", "Hollywood Improv", "Pancho's Restaurant", "Five Point Five Brewing Company", "Brews Brothers North Hollywood", "Bacari W. Adams", "2100 Beachwood Dr #209"];
-const SERIES = ["6092514afc", "30b073adde", "0121051111", "a6ce0d64e0", "44c41d0788", "1f3536858c", "54ddf7cf54", "d481ad7c02", "ea734f5041", "626fda1c36", "8747c62e16", "d014ede9f9", "5f5557ab19", "6ab1ae4d9a", "16f49fbc56", "295cdcccb1", "6b8c2df822", "1b96894600", "2765e0700e", "2ed073a95a", "0202527a94", "09acd0a33b", "5e79888c4c", "65bcc9cc7b", "42b7519c73", "9cce0b670e", "e7200e7550", "bb7b19555e", "f8aafb5ffd", "62f6672616", "c8c7ac66f4", "b6e8866efe", "7879054386", "4246f53248", "f8e44ad216", "410db77b5e", "891cf1e89b", "f892fec894", "a72d63d0de", "3091a2fd51", "f6d410223c", "128266c821", "887d7d4921", "78c8f919dc", "10a1e9394f", "79261927c2", "346495c443", "49d3dc3450", "2a9872c62b", "e6eced976c"];  // same show + place on any day
-const FAM = ["sofi stadium tours: stadium tour", "", "", "", "", "", "", "los angeles memorial coliseum: historic tour", "dolby tours: guided tour", "therapy at the roar room: trivia night", "the red lion tavern: trivia night", "el tejano tex mex: trivia night", "brews brothers: trivia night", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "sunset rooftop: rooftop night", "cozymeal: cooking class", "cozymeal: cooking class", "", "", "laughing frog yoga: yoga class", "", "", "", "", "", "lyric hyperion theater & cafe: open mic", "temecula valley entrepreneur's exchange: networking meetup", "", "", "", "", "", "", ""];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
+const NAMES = ["SoFi Stadium Tours", "Los Angeles Kings vs. Philadelphia Flyers", "Azar Lawrence Salutes John Coltrane Featuring The Azar Lawrence Experience", "Tonight at the Improv ft.Nikki Glaser, Anthony Jeselnik, Tiffany Haddish, Jay Leno, Brian Monarch, Heather Pasternak and More TBA", "New Joke Night ft. J.F. Harris, Mike Falzone and more TBA", "Improv Presents: MONDERAYS with Deray Davis & more", "Deon Cole: Does This Work?", "Los Angeles Coliseum Historic Tours", "Dolby Theatre Guided Tour", "Trivia Night at Therapy at the Roar Room", "Trivia Night at The Red Lion Tavern", "Trivia Night at Brews Brothers", "Dear Mama + Coffee", "Let\u2019s Walk About It!", "Minotaur / Loveless", "The Mist", "Cinematic Void Presents COLD EYES OF FEAR", "Superbloom Comedy", "Monday Potluck Hosted by Jeremiah Watkins", "Potluck: Friends & Family", "Comedian CP", "The Comedy Store Presents...", "First Draft Hosted by Frazer Smith", "The Ding Dong Show", "The Further Mis-Adventures of Cliff Booth", "Fiddler on the Roof", "Minotaur", "Will Duncan Strikes Out Special Screening", "Benson Movie Interruption: Your Choice ft Jonathan Mangum, Bryan Fuller and Martha Kelly!", "Soundbath + Deep Stretch Yin | Santa Monica, Brentwood, West LA", "New Year Soccer Camp", "MONDAY MIC CHECK | Karaoke + DJ + Artist", "Los Angeles Taco Tour with To Live and Dine in LA Food Tours", "Pizza With Pizzazz - Cooking Class in Los Angeles | Cozymeal\u2122", "Italian Steakhouse - Cooking Class in Los Angeles | Cozymeal\u2122", "Rustic Southern Italian - Cooking Class in Los Angeles | Cozymeal\u2122", "Higher Self \u200d \u262e Yoga", "Mindful Bird Walk", "Lectures on Tap - A Flight Surgeon Explains: Your Body in Space", "LA | Lucky Spark: Gym Buds & Crushes", "Monday Moodboard Mic", "New Material Night with Kevin Nealon 8:00PM", "New Joke Night at the Hollywood Improv (The Lab)", "Pancho's Comedy Night", "Comedy Show", "LAUGH ATTIC'D at Brews Bros!", "Movie Night @ Bacari W. Adams (Love Actually)", "Actors Framework \u00b7 Craft+Career TV/Film \u00b7 On Camera \u00b7 Group Workshop/JAN"];
+const EIDS = ["84a7df74", "c0f4a073", "1f1517d1", "7309e428", "cf103fe6", "97506f03", "9824c589", "13ed5842", "105d1a01", "f95fae76", "eb57f41e", "65122565", "591f122e", "8e04ac11", "0c4466b2", "4667d511", "ad0c8948", "01fba6b0", "fb5891d8", "09bd85cd", "8fdec2bc", "95161cb2", "848bd8ea", "8819f4d6", "963d26bc", "ac431393", "882613f1", "652a8f17", "dfca4eef", "c09b9b62", "dc61b363", "134e07c0", "041be075", "d761cecc", "aabe9fb3", "116a0704", "59c4356a", "ebd43efd", "6b8ac069", "2b28347f", "1361d91c", "24841cf9", "481b41ee", "b088d1e1", "20b0292b", "31842d8d", "d8876508", "021e3ad2"];  // permanent ids (index -> id)
+const VENUES = ["SoFi Stadium Tours", "Crypto.com Arena", "Blue Note Los Angeles", "Hollywood Improv (The Main Room) ", "Hollywood Improv (The Lab)", "Hollywood Improv (The Main Room) ", "Hollywood Improv (The Lab)", "Los Angeles Memorial Coliseum", "Dolby Tours", "Therapy at the Roar Room", "The Red Lion Tavern", "Brews Brothers", "8904 Reseda Blvd", "The KINN", "Aero Theatre", "Los Feliz 3", "Los Feliz 3", "The Elysian Theater", "The Comedy Store (Original Room)", "The Comedy Store (Original Room)", "The Comedy Store (Belly Room)", "The Comedy Store (Main Room)", "The Comedy Store (Original Room)", "The Comedy Store (Belly Room)", "New Beverly Cinema", "Academy Museum (David Geffen Theater)", "Vidiots", "Brain Dead Studios", "Dynasty Typewriter", "Laughing Frog Yoga", "John Ferraro Athletic Fields", "Sunset RoofTop", "4624 Hollywood Blvd", "Location provided after booking", "Location provided after booking", "Location provided after booking", "14082 Ventura Blvd", "Hollow Run Park", "Hollywood", "200 N Spring St", "Lyric Hyperion Theater & Cafe", "Laugh Factory - Hollywood", "Hollywood Improv", "Pancho's Restaurant", "Five Point Five Brewing Company", "Brews Brothers North Hollywood", "Bacari W. Adams", "2100 Beachwood Dr #209"];
+const SERIES = ["6092514afc", "30b073adde", "0121051111", "a6ce0d64e0", "44c41d0788", "1f3536858c", "54ddf7cf54", "d481ad7c02", "ea734f5041", "626fda1c36", "8747c62e16", "5f5557ab19", "6ab1ae4d9a", "16f49fbc56", "295cdcccb1", "6b8c2df822", "1b96894600", "2765e0700e", "2ed073a95a", "0202527a94", "09acd0a33b", "5e79888c4c", "65bcc9cc7b", "42b7519c73", "9cce0b670e", "e7200e7550", "bb7b19555e", "f8aafb5ffd", "62f6672616", "410db77b5e", "204edbd755", "c8c7ac66f4", "15ba25294f", "7879054386", "b6e8866efe", "4246f53248", "f892fec894", "ac2601d753", "3091a2fd51", "f6d410223c", "128266c821", "78c8f919dc", "10a1e9394f", "79261927c2", "346495c443", "49d3dc3450", "2a9872c62b", "e6eced976c"];  // same show + place on any day
+const FAM = ["sofi stadium tours: stadium tour", "", "", "", "", "", "", "los angeles memorial coliseum: historic tour", "dolby tours: guided tour", "therapy at the roar room: trivia night", "the red lion tavern: trivia night", "brews brothers: trivia night", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "laughing frog yoga: yoga class", "", "sunset rooftop: rooftop night", "to live and dine in la food tours: food tour", "cozymeal: cooking class", "cozymeal: cooking class", "", "", "", "", "", "lyric hyperion theater & cafe: open mic", "", "", "", "", "", "", ""];  // organiser + kind ("the dram shop: happy hour"), ingest/quality.py
 // weekend page: each event's own day (ticks are saved on that day, so the day pages show them too)
 const EDATE = null;
 const EDAYS = EDATE ? [...new Set(EDATE)] : null;
-const RECUR = ["Also on other days", "", "", "", "", "Every Monday", "Also on other days", "Also on other days", "Every Monday", "Every Monday", "Every Monday", "Also on other days", "Every Monday", "", "", "", "", "", "Every Monday", "", "Every Monday", "", "Every Monday", "Every Monday", "Every Monday", "Also on other days", "", "", "", "", "Every Monday", "", "Also on other days", "", "", "Every Monday", "", "Every Monday", "Every Monday", "", "", "Every Monday", "", "", "", "Every Monday", "", "Every Monday", "", ""];
-const KIDS = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false];
-const PRICES = ["", "", "$18.91", "$132.34", "$8.24", "$24.19", "$24.19", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+const RECUR = ["Also on other days", "", "", "", "", "Every Monday", "Also on other days", "Also on other days", "Every Monday", "Every Monday", "Every Monday", "Every Monday", "", "", "", "", "", "Every Monday", "", "Every Monday", "", "Every Monday", "Every Monday", "Every Monday", "Most days", "", "", "", "", "Every Monday", "", "Every Monday", "Also on other days", "Also on other days", "", "", "Every Monday", "", "", "", "Every Monday", "", "", "Every Monday", "", "Every Monday", "", ""];
+const KIDS = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+const PRICES = ["", "", "$18.91", "$132.34", "$8.24", "$24.19", "$24.19", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
 // how good each event is for anyone (1-10, null = not scored) + why, and its flags (ingest/quality.py)
-const QUAL = [4, null, null, null, 5, 7, 7, 5, 4, 4, 4, 4, 4, null, null, null, null, null, 5, null, 5, null, 9, 7, 6, 6, null, 5, null, null, 4, 3, 3, null, null, 3, null, 3, 4, null, null, 4, 2, null, 5, 5, 4, 4, null, null];
-const WHY = ["Behind-the-scenes access to SoFi's suites, clubs, and locker rooms.", "", "", "", "Mike Falzone and J.F. Harris test new material in The Lab.", "Deray Davis headlines a phone-free Improv Main Room show.", "Deon Cole's Does This Work? stand-up hour at Hollywood Improv.", "Walking tour of the historic Coliseum, covering Olympic history and renovations.", "Behind-the-scenes walk through the Oscars venue.", "Weekly Geeks Who Drink trivia at the Roar Room in Glendale.", "Weekly Geeks Who Drink trivia at the Red Lion Tavern in Silver Lake.", "Weekly Geeks Who Drink trivia at El Tejano in North Hollywood.", "Weekly Geeks Who Drink trivia at Brews Brothers in North Hollywood.", "", "", "", "", "", "", "", "", "", "Marc Maron, Jay Leno and Natasha Leggero share one Main Room bill.", "Mary Lynn Rajskub among a stand-up lineup at the Original Room.", "Don Barris hosts the late-night Ding Dong Show in the Belly Room.", "Cliff Booth spinoff screened at Tarantino's repertory New Beverly.", "", "Screening in Vidiots' MUBI microcinema at 5:30 and 9pm.", "", "", "Weekly rooftop karaoke and DJ night hosted by a local artist.", "", "", "", "", "", "", "", "Late-night open mic at Lyric Hyperion, free to watch.", "", "", "Weekly Monday comedy mic for testing fresh jokes with other comics.", "", "", "Unreleased sets from LA comics in the Improv's Lab room.", "Free Monday stand-up at a Manhattan Beach restaurant, billed as longest-running.", "Brewery comedy night in El Segundo, no named performers.", "Open-mic comedy upstairs; comics sign up for seven minutes.", "", ""];
-const FLAGS = ["service", "", "", "", "", "", "", "", "", "", "", "", "", "", "members_only", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "class_slot", "class_slot", "", "", "class_slot", "", "class_slot", "", "", "", "", "networking", "", "", "", "", "", "", ""];
+const QUAL = [4, null, null, null, 5, 7, 7, 5, 4, 4, 4, 4, null, null, null, null, null, 5, null, 5, null, 9, 7, 6, 6, null, 5, null, null, 3, null, 4, 4, 3, 3, null, 3, null, null, null, 4, null, 5, 5, 4, 4, null, null];
+const WHY = ["Behind-the-scenes access to SoFi's suites, clubs, and locker rooms.", "", "", "", "Mike Falzone and J.F. Harris test new material in The Lab.", "Deray Davis headlines a phone-free Improv Main Room show.", "Deon Cole's Does This Work? stand-up hour at Hollywood Improv.", "Walking tour of the historic Coliseum, covering Olympic history and renovations.", "Behind-the-scenes walk through the Oscars venue.", "Weekly Geeks Who Drink trivia at the Roar Room in Glendale.", "Weekly Geeks Who Drink trivia at the Red Lion Tavern in Silver Lake.", "Weekly Geeks Who Drink trivia at Brews Brothers in North Hollywood.", "", "", "", "", "", "", "", "", "", "Marc Maron, Jay Leno and Natasha Leggero share one Main Room bill.", "Mary Lynn Rajskub among a stand-up lineup at the Original Room.", "Don Barris hosts the late-night Ding Dong Show in the Belly Room.", "Cliff Booth spinoff screened at Tarantino's repertory New Beverly.", "", "Screening in Vidiots' MUBI microcinema at 5:30 and 9pm.", "", "", "", "", "Weekly rooftop karaoke and DJ night hosted by a local artist.", "Taco tour through Los Feliz with five different restaurants.", "", "", "", "", "", "", "", "Weekly Monday comedy mic for testing fresh jokes with other comics.", "", "Unreleased sets from LA comics in the Improv's Lab room.", "Free Monday stand-up at a Manhattan Beach restaurant, billed as longest-running.", "Brewery comedy night in El Segundo, no named performers.", "Open-mic comedy upstairs; comics sign up for seven minutes.", "", ""];
+const FLAGS = ["service", "", "", "", "", "", "", "", "", "", "", "", "", "members_only", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "class_slot", "", "", "", "class_slot", "class_slot", "", "class_slot", "", "", "", "", "", "", "", "", "", "", ""];
 // false = the ticket link is dead or reported (ingest/linkcheck.py); reports on this page can add more
-const LINKOK = [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true];
+const LINKOK = [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true];
 // for the personal ranking (site/build_site.py RANK_JS, ingest/ranking.py): numeric price (null = unknown),
 // a big box-office listing, topics; and each event's picture (ingest/images.py) with its credit
-const PRICEN = [null, null, 18.91, 132.34, 8.24, 24.19, 24.19, null, null, null, null, null, null, 0.0, 0.0, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
-const BIGTIX = [true, true, true, false, false, false, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-const TOPICS = [["stadium tours", "sports", "behind the scenes"], [], [], [], ["stand-up", "new material", "small room"], ["stand-up comedy", "phone-free", "comedy club"], ["comedy", "stand-up", "comedy club"], ["history", "sports", "architecture"], ["film", "architecture", "tours"], ["trivia", "pub", "games"], ["trivia", "pub", "games"], ["trivia", "pub", "games"], ["trivia", "pub", "games"], [], [], [], [], [], ["comedy", "late night", "alt venue"], [], ["stand-up", "comedy showcase", "friends"], [], ["stand-up", "comedy", "headliners"], ["stand-up", "comedy showcase", "new material"], ["stand-up", "comedy", "late night"], ["tarantino", "spinoff film", "repertory cinema"], [], ["indie film", "microcinema", "screening"], [], [], ["karaoke", "dj", "nightlife"], ["cooking class", "italian", "steakhouse"], ["pizza", "cooking class", "booking"], [], [], ["yoga", "sound bath", "wellness"], [], ["yoga", "fitness", "wellness"], ["comedy", "open mic", "bar"], [], [], ["comedy", "open mic", "standup"], ["children's books", "publishing", "networking"], [], ["stand-up", "new material", "showcase"], ["stand-up", "free", "weekly"], ["brewery", "stand-up", "comedy"], ["open mic", "comedy", "bar show"], [], []];
-const IMGS = ["https://s1.ticketm.net/dam/a/1ca/a786b2df-b237-49d7-823f-2822199c91ca_1451501_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/1a3/2aa92b52-6ecd-441f-bd55-60b834c7e1a3_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/028/04cc4a5e-c9f1-4419-b191-9f5920a8a028_152771_TABLET_LANDSCAPE_16_9.jpg", "", "", "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/a7c/7e43124b-f341-4d3f-8ea2-31b86cacda7c_1767791_TABLET_LANDSCAPE_16_9.jpg", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
-const ICREDIT = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
+const PRICEN = [null, null, 18.91, 132.34, 8.24, 24.19, 24.19, null, null, null, null, null, 0.0, 0.0, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
+const BIGTIX = [true, true, true, false, false, false, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+const TOPICS = [["stadium tours", "sports", "behind the scenes"], [], [], [], ["stand-up", "new material", "small room"], ["stand-up comedy", "phone-free", "comedy club"], ["comedy", "stand-up", "comedy club"], ["history", "sports", "architecture"], ["film", "architecture", "tours"], ["trivia", "pub", "games"], ["trivia", "pub", "games"], ["trivia", "pub", "games"], [], [], [], [], [], ["comedy", "late night", "alt venue"], [], ["stand-up", "comedy showcase", "friends"], [], ["stand-up", "comedy", "headliners"], ["stand-up", "comedy showcase", "new material"], ["stand-up", "comedy", "late night"], ["tarantino", "spinoff film", "repertory cinema"], [], ["indie film", "microcinema", "screening"], [], [], ["yoga", "sound bath", "wellness"], [], ["karaoke", "dj", "nightlife"], ["food tour", "tacos", "los feliz"], ["pizza", "cooking class", "booking"], ["cooking class", "italian", "steakhouse"], [], ["yoga", "fitness", "wellness"], [], [], [], ["comedy", "open mic", "standup"], [], ["stand-up", "new material", "showcase"], ["stand-up", "free", "weekly"], ["brewery", "stand-up", "comedy"], ["open mic", "comedy", "bar show"], [], []];
+const IMGS = ["https://s1.ticketm.net/dam/a/1ca/a786b2df-b237-49d7-823f-2822199c91ca_1451501_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/1a3/2aa92b52-6ecd-441f-bd55-60b834c7e1a3_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/028/04cc4a5e-c9f1-4419-b191-9f5920a8a028_152771_TABLET_LANDSCAPE_16_9.jpg", "", "", "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_TABLET_LANDSCAPE_16_9.jpg", "https://s1.ticketm.net/dam/a/a7c/7e43124b-f341-4d3f-8ea2-31b86cacda7c_1767791_TABLET_LANDSCAPE_16_9.jpg", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+const ICREDIT = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
 const CAT_ICON = {"Music": "♪", "Comedy": "☺", "Talks": "❝", "Theater": "🎭", "Film": "🎬", "Arts & Play": "✦", "Food & Drink": "🍷", "Classes & Workshops": "✎", "Tours": "➜", "Meetups & Mixers": "☕", "Tech": "⌘", "Fitness & Outdoors": "☀", "Trivia & Games": "?", "Sports": "⚑"};
 const CURRENCY_SIGN = "$";
-const DATEV = ["", "", "", "", "", "out", "out", "first", "first", "", "", "", "", "", "", "", "", "", "", "", "", "", "out", "out", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];  // date idea: "first" / "out" / "special" / "" (ingest/occasion.py)
-const SINGLE = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // a singles event (Meet someone)
+const DATEV = ["", "", "", "", "", "out", "out", "first", "first", "", "", "", "", "", "", "", "", "", "", "", "", "out", "out", "", "", "", "", "", "", "", "", "", "first", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];  // date idea: "first" / "out" / "special" / "" (ingest/occasion.py)
+const SINGLE = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // a singles event (Meet someone)
 // a photo's credit: the tiny i on a picture opens "Photo: <by> · <licence>", linked to its file page
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest(".ph-cr"), old = document.getElementById("phPop");
@@ -2776,18 +2740,18 @@ document.addEventListener("click", e => {
 });
 addEventListener("hashchange", () => revealCard(cardFor(location.hash)));
 addEventListener("load", () => setTimeout(() => revealCard(cardFor(location.hash)), 300));
-const CATS = ["Tours", "Sports", "Music", "Comedy", "Comedy", "Comedy", "Comedy", "Tours", "Tours", "Trivia & Games", "Trivia & Games", "Trivia & Games", "Trivia & Games", "Food & Drink", "Tours", "Film", "Film", "Film", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Film", "Film", "Film", "Film", "Comedy", "Music", "Classes & Workshops", "Classes & Workshops", "Classes & Workshops", "Classes & Workshops", "Fitness & Outdoors", "Classes & Workshops", "Fitness & Outdoors", "Comedy", "Talks", "Talks", "Comedy", "Meetups & Mixers", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Film", "Film"];
-const FREE = [false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-const HOODS = ["Inglewood", "Westlake", "Hollywood", "Beverly Grove", "Beverly Grove", "Beverly Grove", "Beverly Grove", "Exposition Park", "Hollywood", "Glendale", "Silver Lake", "North Hollywood", "North Hollywood", "Northridge", "Venice", "Santa Monica", "Los Feliz", "Los Feliz", "Echo Park", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "Fairfax", "Mid-Wilshire", "Eagle Rock", "Fairfax", "Westlake", "Hollywood", "Inglewood", "Mid-Wilshire", "Inglewood", "Inglewood", "Sawtelle", "Chinatown", "Sherman Oaks", "Silver Lake", "Hollywood", "Downtown", "Silver Lake", "Temecula", "Hollywood Hills West", "Beverly Grove", "Manhattan Beach", "El Segundo", "North Hollywood", "University Park", "Hollywood Hills"];
-const NEARBY = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0];  // 1: an event in a nearby town (ingest/geo_scope.py), shown only with "Include nearby areas"
+const CATS = ["Tours", "Sports", "Music", "Comedy", "Comedy", "Comedy", "Comedy", "Tours", "Tours", "Trivia & Games", "Trivia & Games", "Trivia & Games", "Food & Drink", "Tours", "Film", "Film", "Film", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Film", "Film", "Film", "Film", "Comedy", "Fitness & Outdoors", "Meetups & Mixers", "Music", "Tours", "Classes & Workshops", "Classes & Workshops", "Classes & Workshops", "Fitness & Outdoors", "Tours", "Talks", "Talks", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Comedy", "Film", "Film"];
+const FREE = [false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+const HOODS = ["Inglewood", "Westlake", "Hollywood", "Beverly Grove", "Beverly Grove", "Beverly Grove", "Beverly Grove", "Exposition Park", "Hollywood", "Glendale", "Silver Lake", "North Hollywood", "Northridge", "Venice", "Santa Monica", "Los Feliz", "Los Feliz", "Echo Park", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "West Hollywood", "Fairfax", "Mid-Wilshire", "Eagle Rock", "Fairfax", "Westlake", "Sawtelle", "Griffith Park", "Hollywood", "East Hollywood", "Mid-Wilshire", "Inglewood", "Inglewood", "Sherman Oaks", "Chino Hills", "Hollywood", "Downtown", "Silver Lake", "Hollywood Hills West", "Beverly Grove", "Manhattan Beach", "El Segundo", "North Hollywood", "University Park", "Hollywood Hills"];
+const NEARBY = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  // 1: an event in a nearby town (ingest/geo_scope.py), shown only with "Include nearby areas"
 function hoodShort(h){ var p = String(h || "").split("-"); return p.length >= 3 ? p[0].trim() : (h || ""); }  // display only (hood_short)
-const SRCS = ["ticketmaster", "ticketmaster", "ticketweb", "venue", "venue", "ticketweb", "ticketweb", "ticketmaster", "ticketmaster", "geekswhodrink", "geekswhodrink", "geekswhodrink", "geekswhodrink", "luma", "luma", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite"];  // where each event is listed: "eventbrite", "luma" ... "venue" (its link's site, source_of)
+const SRCS = ["ticketmaster", "ticketmaster", "ticketweb", "venue", "venue", "ticketweb", "ticketweb", "ticketmaster", "ticketmaster", "geekswhodrink", "geekswhodrink", "geekswhodrink", "luma", "luma", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "venue", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite", "eventbrite"];  // where each event is listed: "eventbrite", "luma" ... "venue" (its link's site, source_of)
 const SRC_LABEL = {"eventbrite": "Eventbrite", "luma": "Luma", "ticketmaster": "Ticketmaster", "ticketweb": "TicketWeb", "universe": "Universe", "dice": "DICE", "nycparks": "NYC Parks", "geekswhodrink": "Geeks Who Drink", "venue": "Sitios de los locales"};
-const AREA_GROUP = ["South Bay", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "South L.A.", "Central L.A.", "Verdugos", "Central L.A.", "San Fernando Valley", "San Fernando Valley", "San Fernando Valley", "Westside", "Westside", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Northeast L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "South Bay", "Central L.A.", "South Bay", "South Bay", "Westside", "Central L.A.", "San Fernando Valley", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Riverside County", "Central L.A.", "Central L.A.", "South Bay", "South Bay", "San Fernando Valley", "South L.A.", "Central L.A."];  // each event's borough / region ("" = no neighbourhood)
+const AREA_GROUP = ["South Bay", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "South L.A.", "Central L.A.", "Verdugos", "Central L.A.", "San Fernando Valley", "San Fernando Valley", "Westside", "Westside", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Northeast L.A.", "Central L.A.", "Central L.A.", "Westside", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "South Bay", "South Bay", "San Fernando Valley", "San Bernardino County", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "Central L.A.", "South Bay", "South Bay", "San Fernando Valley", "South L.A.", "Central L.A."];  // each event's borough / region ("" = no neighbourhood)
 const AREA_ORDER = ["Central L.A.", "Westside", "Northeast L.A.", "Eastside", "South L.A.", "San Fernando Valley", "Verdugos", "San Gabriel Valley", "South Bay", "Harbor", "Southeast", "Santa Monica Mountains", "Pomona Valley", "Northwest County", "Antelope Valley", "Angeles Forest", "Orange County", "Ventura County", "Riverside County", "San Bernardino County", "Otros lugares"];
 const TZ = "America/Los_Angeles";
-const STARTS = [540, 1140, 1140, 1155, 1170, 1290, 1290, null, null, 1080, 1140, 1155, 1080, 600, 840, 1170, 1320, 1140, 1230, 1080, 1140, 1170, 1200, 1290, 1290, 1170, 1140, 1170, 1140, 1140, 1260, 660, 1080, 660, 660, 1200, 1050, 510, 1260, 1170, 1080, 600, 1110, 1200, 1170, 1230, 1170, 1200, 990, 1140];   // minutes since midnight, or null
-const ENDS = [null, null, null, null, null, null, null, null, null, null, null, null, null, 720, 885, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 840, 1230, 840, 840, 1260, 1200, 570, 1380, 1290, 1200, 720, 1200, 1290, 1260, 1350, 1260, 1295, 1140, 1320];       // from end_time, or null (-> start + 2h)
+const STARTS = [540, 1140, 1140, 1155, 1170, 1290, 1290, null, null, 1080, 1140, 1080, 600, 840, 1170, 1320, 1140, 1230, 1080, 1140, 1170, 1200, 1290, 1290, 1170, 1140, 1170, 1140, 1140, 1200, 540, 1260, 720, 1080, 660, 660, 510, 600, 1170, 1080, 600, 1200, 1170, 1230, 1170, 1200, 990, 1140];   // minutes since midnight, or null
+const ENDS = [null, null, null, null, null, null, null, null, null, null, null, null, 720, 885, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 1260, null, null, 900, 1230, 840, 840, 570, 690, 1290, 1200, 720, 1290, 1260, 1350, 1260, 1295, 1140, 1320];       // from end_time, or null (-> start + 2h)
 const KEY = "tonight-picks-" + CITY + "-" + DATE;
 let picks = new Set(EDAYS ? EDAYS.flatMap(d => loadIds("tonight-picks-" + CITY + "-" + d)) : loadIds(KEY));
 function render() {
